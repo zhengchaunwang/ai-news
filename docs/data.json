@@ -1,128 +1,192 @@
 {
   "newsData": [
     {
+      "date": "2026-11-29",
+      "dateLabel": "11月29日",
+      "id": "d29",
+      "items": [
+        {
+          "id": "1dc8a24ab49b",
+          "title": "腾讯AI赛马：WorkBuddy已立",
+          "desc": "腾讯AI赛马：WorkBuddy已立",
+          "source": "量子位",
+          "date": "2026-11-29",
+          "dateLabel": "11月29日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/11/513721.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "7b14fde4e686",
+          "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+          "desc": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+          "source": "量子位",
+          "date": "2026-11-29",
+          "dateLabel": "11月29日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/11/513695.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "b310b7532b58",
+          "title": "机器人也有“三折叠”了！明年量产进家庭",
+          "desc": "机器人也有“三折叠”了！明年量产进家庭",
+          "source": "量子位",
+          "date": "2026-11-29",
+          "dateLabel": "11月29日",
+          "tags": [
+            "research"
+          ],
+          "url": "https://www.qbitai.com/2026/11/513654.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "ce060513f554",
+          "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+          "desc": "让安全训练持续获得新的挑战与反馈",
+          "source": "量子位",
+          "date": "2026-11-29",
+          "dateLabel": "11月29日",
+          "tags": [
+            "research",
+            "policy",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/11/513642.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "436a01d8fc48",
+          "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+          "desc": "怕是要被Claude给搅黄了",
+          "source": "量子位",
+          "date": "2026-11-29",
+          "dateLabel": "11月29日",
+          "tags": [
+            "model"
+          ],
+          "url": "https://www.qbitai.com/2026/11/513627.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "5e2f866aed9d",
+          "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+          "desc": "马斯克：亟需反内鬼机制",
+          "source": "量子位",
+          "date": "2026-11-29",
+          "dateLabel": "11月29日",
+          "tags": [
+            "model",
+            "research"
+          ],
+          "url": "https://www.qbitai.com/2026/11/513611.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "5ff79181e482",
+          "title": "VAIO 更新 S13 和 Pro PG 笔记本：英特尔 Wildcat Lake 平台、重量不到 1kg",
+          "desc": "IT之家 11 月 29 日消息，VAIO 最近在日本市场更新 S13 和 Pro PG 系列笔记本电脑。新品均采用英特尔 Wildcat Lake 平台，配备 13.3 英寸屏幕，重量不到 1kg。IT之家了解到，VAIO S13 提供酷睿 3 304、酷睿 5 320 和酷睿 7 350 处理器，最高可选配 32GB 板载 LPDDR5X 内存和 1TB SSD。面向商务市场的 Pro PG ",
+          "source": "IT之家",
+          "date": "2026-11-29",
+          "dateLabel": "11月29日",
+          "tags": [
+            "model"
+          ],
+          "url": "https://www.ithome.com/1/034/162.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/11/b4275bdb-9da9-4cc6-a408-3957a4b5436b.png",
+          "color": "#d97706"
+        },
+        {
+          "id": "54ddf2da39be",
+          "title": "日本拟修改人工智能法：要求企业防范 AI 失控，违者将受处罚",
+          "desc": "IT之家 11 月 29 日消息，据共同社报道，日本政府日前敲定了《人工智能法》修正案的概要。修正案的核心内容是对开发和运营高性能 AI 的企业，强制要求采取安全保障措施并报告重大事故，对不遵守者新设处罚规则，此举旨在应对 AI 出现偏离预期的失控等威胁。IT之家获悉，处罚对象将是在日本国内拥有一定数量用户、提供可能引发重大事故的高性能 AI 服务的企业。AI 使用者并不在处罚范围内，详细标准待后",
+          "source": "IT之家",
+          "date": "2026-11-29",
+          "dateLabel": "11月29日",
+          "tags": [
+            "policy",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/034/152.htm",
+          "image": "",
+          "color": "#d97706"
+        }
+      ]
+    },
+    {
       "date": "2026-11-28",
       "dateLabel": "11月28日",
       "id": "d28",
       "items": [
         {
-          "id": "76ecd1468244",
-          "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-          "desc": "这种大模型现做的即时交互工具，能不能来一波知识付费？",
+          "id": "3b05353d7f6f",
+          "title": "200亿美元…史上最贵AI自媒体",
+          "desc": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
+          "source": "量子位",
+          "date": "2026-11-28",
+          "dateLabel": "11月28日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/11/513577.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "3f4ce0457ddc",
+          "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+          "desc": "这两天转投Gemini的有福了！",
           "source": "量子位",
           "date": "2026-11-28",
           "dateLabel": "11月28日",
           "tags": [
             "model"
           ],
-          "url": "https://www.qbitai.com/2026/11/513428.html",
+          "url": "https://www.qbitai.com/2026/11/513555.html",
           "image": "",
           "color": "#7c3aed"
         },
         {
-          "id": "99b3c4a1ca01",
-          "title": "999 → 789 元：苹果 AirPods 5 降噪耳机京东久违发车",
-          "desc": "今日京东自营 AirPods 大促加码，AirPods 5 支持主动降噪，官方定价 999 元，长续航 + 无线充电盒版定价 1149 元。今日 PLUS 国补后低至 789 元起，此优惠限账号：京东 Apple AirPods 5 支持主动降噪国补后 789 元直达链接京东 Apple AirPods 5 搭配无线充电盒 增强续航国补后 917 元直达链接AirPods 京东保价 7 天，一周内",
-          "source": "IT之家",
-          "date": "2026-11-28",
-          "dateLabel": "11月28日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.ithome.com/1/033/930.htm",
-          "image": "https://img14.360buyimg.com/pop/jfs/t1/508991/23/5637/15808/6aa1af6bF62a0b555/00833203207564db.jpg",
-          "color": "#d97706"
-        },
-        {
-          "id": "309e2fd21b26",
-          "title": "将星闪联接、端侧 AI、超高清音视频融入开源鸿蒙，上海海思介绍 Hi-OHOS 平台",
-          "desc": "IT之家 11 月 28 日消息，2026 开源鸿蒙技术大会今日在南京举行。此次大会上，上海海思重点介绍了基于开源鸿蒙构建的统一 OS 平台 —— Hi-OHOS。官方表示，重构百亿 IoT 终端，需要一套系统原生的能力：有联接 —— 分布式软总线结合星闪硬总线，兑现设备跨品牌跨品类互联互通；有计算 ——AI 能力内建于系统框架，轻量终端也具备完整 AI 能力；有感知 —— 系统级框架统一适配视觉",
-          "source": "IT之家",
-          "date": "2026-11-28",
-          "dateLabel": "11月28日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.ithome.com/1/033/928.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/11/db055532-caf4-48a4-a672-352ae93736fe.jpg?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
-        },
-        {
-          "id": "ba81c71f5177",
-          "title": "《黑神话：悟空》制作人冯骥发 8000 字长文谈“后 AI 时代”：如果有一天没有任何工作需要人了，人该怎么办？",
-          "desc": "IT之家 11 月 28 日消息，11 月 27 日，游戏科学创始人、《黑神话：悟空》制作人冯骥在其个人公众号“冯骥 Yocar”发表了一篇名为《后 AI 时代最重要的问题》的长文，全文约 8000 字。文章发出后，引发全网热议。冯骥在文章开篇提出了一个问题：当人工智能（AI）在生产端大规模取代人类劳动后，整个社会应该如何看待人的价值？他认为，这就是后 AI 时代最重要的问题，没有之一。在他看来，",
-          "source": "IT之家",
-          "date": "2026-11-28",
-          "dateLabel": "11月28日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/033/927.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/11/8b76104d-a30f-44fd-b111-f549e9ff62e2.png",
-          "color": "#d97706"
-        },
-        {
-          "id": "4d8665583d98",
-          "title": "雅砻江公司与华为获联合国“全球可持续工业 AI 解决方案奖”，方案落地于全球最大水光互补电站",
-          "desc": "IT之家 11 月 28 日消息，据华为数字能源分享，在联合国工业发展组织 60 周年纪念活动期间，雅砻江流域水电开发有限公司（简称“雅砻江公司”）与华为联合打造的“AI 赋能绿色能源方案”荣获“2026 年全球可持续工业 AI 解决方案奖”。▲ 雅砻江公司与华为联合荣获“2026 年全球可持续工业 AI 解决方案奖”据介绍，该奖项由联合国工业发展组织（UNIDO）、联合国贸易和发展会议（UNCT",
-          "source": "IT之家",
-          "date": "2026-11-28",
-          "dateLabel": "11月28日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.ithome.com/1/033/914.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/11/2b5e2452-a426-45df-a71b-5d62e7c9f364.png",
-          "color": "#d97706"
-        },
-        {
-          "id": "57fbb19ffef8",
-          "title": "何小鹏：机器人交付后，预计首年实现良好盈利",
-          "desc": "IT之家 11 月 28 日消息，小鹏集团董事长、CEO 何小鹏在 2026 广州车展期间的活动中谈到了小鹏机器人。他表示，机器人作为小鹏的生态产品，交付后首年预计实现良好盈利。技术上，机器人产品 IRON 已实现全身运控与视听感知打通，触觉是主要攻关难点，压力、扭力等触觉能力有望今明两年取得突破，期待明年科技日展示新进展。此外，产品设计已兼顾海外多语言、安全、隐私合规要求，将先在国内交付，再拓展",
-          "source": "IT之家",
-          "date": "2026-11-28",
-          "dateLabel": "11月28日",
-          "tags": [
-            "research",
-            "policy",
-            "cn"
-          ],
-          "url": "https://www.ithome.com/1/033/912.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/11/c437f932-b7aa-4ae9-97c3-1a2b60e59e38.jpg?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
-        },
-        {
-          "id": "4e4d09cfd5b0",
-          "title": "长城皮卡 300 万全球用户大会明日举行，27 款长城山海炮亮相发布",
-          "desc": "IT之家 11 月 28 日消息，长城炮今日宣布，长城皮卡 300 万全球用户大会暨 27 款长城山海炮亮相发布将于 11 月 29 日广州车展举行。该车此前已经完成了工信部申报，整体设计基本延续在售车型，外观采用黑化设计。车辆升级为 Coffee OS 3 智能座舱，配备 Coffee GPT 大模型。此外智享版车型还将拥有高速 NOA 领航辅助能力。规格方面，IT之家获悉该车长宽高依然为 54",
-          "source": "IT之家",
+          "id": "1c50bd5c7b39",
+          "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+          "desc": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
+          "source": "量子位",
           "date": "2026-11-28",
           "dateLabel": "11月28日",
           "tags": [
             "model",
-            "business"
+            "research",
+            "business",
+            "cn"
           ],
-          "url": "https://www.ithome.com/1/033/911.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/11/c57aec22-0f22-474e-b136-bf88d092eded.jpg",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2026/11/513535.html",
+          "image": "",
+          "color": "#7c3aed"
         },
         {
-          "id": "7018c015c69c",
-          "title": "马斯克：谷歌已表示有兴趣从 SpaceX 租用更多算力",
-          "desc": "IT之家 11 月 28 日消息，马斯克在 X 上透露，目前尚不确定哪家客户会采购更多算力，但谷歌已表示有兴趣从 SpaceX 租用更多算力。马斯克表示，面向高带宽训练配置的大规模连续算力集群，其租赁价格正在走高，有时甚至大幅上涨。而小规模算力（约 5,000 张 GPU 以内）的租金则在下滑。总体来看，SpaceX 算力的单张 GPU 平均租赁价格正呈上升趋势。IT之家注意到，据纽约时报报道，马",
-          "source": "IT之家",
+          "id": "fe9823b01208",
+          "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
+          "desc": "这还只是热身",
+          "source": "量子位",
           "date": "2026-11-28",
           "dateLabel": "11月28日",
           "tags": [
-            "research",
             "business"
           ],
-          "url": "https://www.ithome.com/1/033/898.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/11/69d21dff-421a-4940-aea2-d9f8ec4ee62c.jpg?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2026/11/513507.html",
+          "image": "",
+          "color": "#7c3aed"
         }
       ]
     },
@@ -2542,27 +2606,6 @@
           "color": "#7c3aed"
         }
       ]
-    },
-    {
-      "date": "2026-10-26",
-      "dateLabel": "10月26日",
-      "id": "d26",
-      "items": [
-        {
-          "id": "c5f139d41282",
-          "title": "（更新）Meta 宣布至多 975 亿美元重大融资计划，为人工智能等业务筹集资金",
-          "desc": "10 月 29 日更新Meta 在当地时间 27 日将 A 类普通股远期出售的金额提升至 250 亿美元，股权融资潜在总规模同步提升。原文IT之家 10 月 26 日消息，Meta 美国当地时间今日宣布了总额至多 950 亿美元（IT之家注：现汇率约合 6,343.57 亿元人民币）的重大融资计划，为企业核心业务和新兴人工智能领域的持续发展提供资金支持。这 950 亿美元分为多个部分，包括 225",
-          "source": "IT之家",
-          "date": "2026-10-26",
-          "dateLabel": "10月26日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/018/144.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/10/3d14550e-ccfc-4f68-b4ef-37b3d823df6c.jpg",
-          "color": "#d97706"
-        }
-      ]
     }
   ],
   "sourcesData": [
@@ -2588,6 +2631,6 @@
       "region": "cn"
     }
   ],
-  "updateTime": "2026-11-28 17:46",
-  "totalNews": 160
+  "updateTime": "2026-11-29 17:50",
+  "totalNews": 163
 }
