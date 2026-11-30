@@ -1,126 +1,148 @@
 {
   "newsData": [
     {
+      "date": "2026-11-30",
+      "dateLabel": "11月30日",
+      "id": "d30",
+      "items": [
+        {
+          "id": "a7b925654c0d",
+          "title": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
+          "desc": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
+          "source": "量子位",
+          "date": "2026-11-30",
+          "dateLabel": "11月30日",
+          "tags": [
+            "research",
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/11/513919.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "f4fcf48837be",
+          "title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
+          "desc": "覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。",
+          "source": "量子位",
+          "date": "2026-11-30",
+          "dateLabel": "11月30日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/11/513915.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "02cc1a3ef9c3",
+          "title": "从”万物智行”迈向”智生万身”!2027中国AIoT 产业年会探索AIoT 3.0破局新路径",
+          "desc": "11月27日，由智次方·物联网智库主办的“2027中国AIoT产业年会暨创新私董会”在深圳柏悦酒店举行。",
+          "source": "量子位",
+          "date": "2026-11-30",
+          "dateLabel": "11月30日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/11/513878.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "8b2cf07c5ade",
+          "title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座",
+          "desc": "加速布局国产化推理服务新赛道",
+          "source": "量子位",
+          "date": "2026-11-30",
+          "dateLabel": "11月30日",
+          "tags": [
+            "research",
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/11/513872.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "a565f901ec08",
+          "title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
+          "desc": "无须传统仿真器或真机，练好后直接部署",
+          "source": "量子位",
+          "date": "2026-11-30",
+          "dateLabel": "11月30日",
+          "tags": [
+            "research",
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/11/513865.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "112c90cc2d28",
+          "title": "马斯克围观“Claude攻破RSA”，反转了",
+          "desc": "500万围观Claude“破RSA-2048”，结果A社又耍了把猴",
+          "source": "量子位",
+          "date": "2026-11-30",
+          "dateLabel": "11月30日",
+          "tags": [
+            "model"
+          ],
+          "url": "https://www.qbitai.com/2026/11/513838.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "c42bb608e9b0",
+          "title": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
+          "desc": "AI在数学领域开无双了……",
+          "source": "量子位",
+          "date": "2026-11-30",
+          "dateLabel": "11月30日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/11/513824.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "a3aae02c02ae",
+          "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
+          "desc": "11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源",
+          "source": "量子位",
+          "date": "2026-11-30",
+          "dateLabel": "11月30日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/11/513820.html",
+          "image": "",
+          "color": "#7c3aed"
+        }
+      ]
+    },
+    {
       "date": "2026-11-29",
       "dateLabel": "11月29日",
       "id": "d29",
       "items": [
         {
-          "id": "1dc8a24ab49b",
-          "title": "腾讯AI赛马：WorkBuddy已立",
-          "desc": "腾讯AI赛马：WorkBuddy已立",
-          "source": "量子位",
-          "date": "2026-11-29",
-          "dateLabel": "11月29日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/513721.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "7b14fde4e686",
-          "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
-          "desc": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+          "id": "ff1f137cfbeb",
+          "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+          "desc": "辍学并加入AI实验室",
           "source": "量子位",
           "date": "2026-11-29",
           "dateLabel": "11月29日",
           "tags": [
             "business"
           ],
-          "url": "https://www.qbitai.com/2026/11/513695.html",
+          "url": "https://www.qbitai.com/2026/11/513767.html",
           "image": "",
           "color": "#7c3aed"
-        },
-        {
-          "id": "b310b7532b58",
-          "title": "机器人也有“三折叠”了！明年量产进家庭",
-          "desc": "机器人也有“三折叠”了！明年量产进家庭",
-          "source": "量子位",
-          "date": "2026-11-29",
-          "dateLabel": "11月29日",
-          "tags": [
-            "research"
-          ],
-          "url": "https://www.qbitai.com/2026/11/513654.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "ce060513f554",
-          "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
-          "desc": "让安全训练持续获得新的挑战与反馈",
-          "source": "量子位",
-          "date": "2026-11-29",
-          "dateLabel": "11月29日",
-          "tags": [
-            "research",
-            "policy",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/513642.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "436a01d8fc48",
-          "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
-          "desc": "怕是要被Claude给搅黄了",
-          "source": "量子位",
-          "date": "2026-11-29",
-          "dateLabel": "11月29日",
-          "tags": [
-            "model"
-          ],
-          "url": "https://www.qbitai.com/2026/11/513627.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "5e2f866aed9d",
-          "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
-          "desc": "马斯克：亟需反内鬼机制",
-          "source": "量子位",
-          "date": "2026-11-29",
-          "dateLabel": "11月29日",
-          "tags": [
-            "model",
-            "research"
-          ],
-          "url": "https://www.qbitai.com/2026/11/513611.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "5ff79181e482",
-          "title": "VAIO 更新 S13 和 Pro PG 笔记本：英特尔 Wildcat Lake 平台、重量不到 1kg",
-          "desc": "IT之家 11 月 29 日消息，VAIO 最近在日本市场更新 S13 和 Pro PG 系列笔记本电脑。新品均采用英特尔 Wildcat Lake 平台，配备 13.3 英寸屏幕，重量不到 1kg。IT之家了解到，VAIO S13 提供酷睿 3 304、酷睿 5 320 和酷睿 7 350 处理器，最高可选配 32GB 板载 LPDDR5X 内存和 1TB SSD。面向商务市场的 Pro PG ",
-          "source": "IT之家",
-          "date": "2026-11-29",
-          "dateLabel": "11月29日",
-          "tags": [
-            "model"
-          ],
-          "url": "https://www.ithome.com/1/034/162.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/11/b4275bdb-9da9-4cc6-a408-3957a4b5436b.png",
-          "color": "#d97706"
-        },
-        {
-          "id": "54ddf2da39be",
-          "title": "日本拟修改人工智能法：要求企业防范 AI 失控，违者将受处罚",
-          "desc": "IT之家 11 月 29 日消息，据共同社报道，日本政府日前敲定了《人工智能法》修正案的概要。修正案的核心内容是对开发和运营高性能 AI 的企业，强制要求采取安全保障措施并报告重大事故，对不遵守者新设处罚规则，此举旨在应对 AI 出现偏离预期的失控等威胁。IT之家获悉，处罚对象将是在日本国内拥有一定数量用户、提供可能引发重大事故的高性能 AI 服务的企业。AI 使用者并不在处罚范围内，详细标准待后",
-          "source": "IT之家",
-          "date": "2026-11-29",
-          "dateLabel": "11月29日",
-          "tags": [
-            "policy",
-            "cn"
-          ],
-          "url": "https://www.ithome.com/1/034/152.htm",
-          "image": "",
-          "color": "#d97706"
         }
       ]
     },
@@ -2481,131 +2503,6 @@
           "color": "#7c3aed"
         }
       ]
-    },
-    {
-      "date": "2026-10-27",
-      "dateLabel": "10月27日",
-      "id": "d27",
-      "items": [
-        {
-          "id": "19de2cb5d592",
-          "title": "不藏了！人形机器人全开源动真格，从机械结构一路拆到运动算法",
-          "desc": "人形机器人全套图纸开源！从关节到算法，下载就能自己造。",
-          "source": "量子位",
-          "date": "2026-10-27",
-          "dateLabel": "10月27日",
-          "tags": [
-            "research",
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/10/505865.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "29733a0e4c45",
-          "title": "印奇把4D雷达也端到端了",
-          "desc": "毫米波雷达，AI算力10TOPS",
-          "source": "量子位",
-          "date": "2026-10-27",
-          "dateLabel": "10月27日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/10/505852.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "b5f0d29d88f0",
-          "title": "乔布斯的皮克斯，狂赞中国物理AI数据终端",
-          "desc": "顶尖智能汽车玩家的终局，不会停在智能汽车",
-          "source": "量子位",
-          "date": "2026-10-27",
-          "dateLabel": "10月27日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/10/505830.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "c53a52ab5aea",
-          "title": "Physical RSI第一站！便利店打工“人”自己进化，物理AI飞轮启动了",
-          "desc": "无人在环进店实测啃下长尾场景",
-          "source": "量子位",
-          "date": "2026-10-27",
-          "dateLabel": "10月27日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/10/505799.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "017f3151068f",
-          "title": "KV Cache被压成常数！OCR开源新王：页数没上限，缓存砍96%",
-          "desc": "OCR 3.0时代，来了",
-          "source": "量子位",
-          "date": "2026-10-27",
-          "dateLabel": "10月27日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/10/505773.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "4783723088c6",
-          "title": "GPT-6.1 Terra首批网友实测来了！1折价格获得Astra级电脑操作能力",
-          "desc": "同一天，OpenAI还甩出3项AI科学新发现",
-          "source": "量子位",
-          "date": "2026-10-27",
-          "dateLabel": "10月27日",
-          "tags": [
-            "model"
-          ],
-          "url": "https://www.qbitai.com/2026/10/505719.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "65d851e049b2",
-          "title": "国产AI 3D大模型Hi3D来了！开源可商用，PK干掉GPT-6",
-          "desc": "还是专业的模型做专业的事情",
-          "source": "量子位",
-          "date": "2026-10-27",
-          "dateLabel": "10月27日",
-          "tags": [
-            "model",
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/10/505694.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "576e9005fb95",
-          "title": "做能源与算力的“搭桥人”：达卯科技以能源大脑定义算电协同 | CPE 2026",
-          "desc": "破解绿电直连项目落地僵局",
-          "source": "量子位",
-          "date": "2026-10-27",
-          "dateLabel": "10月27日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/10/505687.html",
-          "image": "",
-          "color": "#7c3aed"
-        }
-      ]
     }
   ],
   "sourcesData": [
@@ -2631,6 +2528,6 @@
       "region": "cn"
     }
   ],
-  "updateTime": "2026-11-29 17:50",
-  "totalNews": 163
+  "updateTime": "2026-11-30 19:01",
+  "totalNews": 156
 }
