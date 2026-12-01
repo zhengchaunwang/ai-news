@@ -1,6 +1,131 @@
 {
   "newsData": [
     {
+      "date": "2026-12-01",
+      "dateLabel": "12月1日",
+      "id": "d01",
+      "items": [
+        {
+          "id": "187a808c804f",
+          "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+          "desc": "“造车不是主要瓶颈了”",
+          "source": "量子位",
+          "date": "2026-12-01",
+          "dateLabel": "12月1日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/514312.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "995e22e516e3",
+          "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
+          "desc": "技术红利正在向建模之外的制作链条扩散。",
+          "source": "量子位",
+          "date": "2026-12-01",
+          "dateLabel": "12月1日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/514272.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "dd01de7cd9a7",
+          "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+          "desc": "车上做决定和车下改模型，可以沿着同一条记录往回查",
+          "source": "量子位",
+          "date": "2026-12-01",
+          "dateLabel": "12月1日",
+          "tags": [
+            "model",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/514239.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "725a90a6b8db",
+          "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+          "desc": "用更少的Token，兑现更强的智能。",
+          "source": "量子位",
+          "date": "2026-12-01",
+          "dateLabel": "12月1日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/514193.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "157426ac6892",
+          "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+          "desc": "梗图、论文、CAD工程图全能重绘，还能拆开改",
+          "source": "量子位",
+          "date": "2026-12-01",
+          "dateLabel": "12月1日",
+          "tags": [
+            "model",
+            "research",
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/514133.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "8f5a640ad1e7",
+          "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+          "desc": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
+          "source": "量子位",
+          "date": "2026-12-01",
+          "dateLabel": "12月1日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/514127.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "564d7e5d4dc3",
+          "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+          "desc": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题",
+          "source": "量子位",
+          "date": "2026-12-01",
+          "dateLabel": "12月1日",
+          "tags": [
+            "model",
+            "research"
+          ],
+          "url": "https://www.qbitai.com/2026/12/514115.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "71e6f2ce12e5",
+          "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
+          "desc": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场",
+          "source": "量子位",
+          "date": "2026-12-01",
+          "dateLabel": "12月1日",
+          "tags": [
+            "model"
+          ],
+          "url": "https://www.qbitai.com/2026/12/514071.html",
+          "image": "",
+          "color": "#7c3aed"
+        }
+      ]
+    },
+    {
       "date": "2026-11-30",
       "dateLabel": "11月30日",
       "id": "d30",
@@ -2425,84 +2550,6 @@
           "color": "#7c3aed"
         }
       ]
-    },
-    {
-      "date": "2026-10-28",
-      "dateLabel": "10月28日",
-      "id": "d28",
-      "items": [
-        {
-          "id": "b87320418d22",
-          "title": "【图片中转测试，未发布】工程能力一键复用，专心卷新能力！轮子造一次就够了｜详解FluxVLA Engine技术报告",
-          "desc": "让基建作为常驻buff",
-          "source": "量子位",
-          "date": "2026-10-28",
-          "dateLabel": "10月28日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/10/506194.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "3a76e694ae0f",
-          "title": "工程能力一键复用，专心卷新能力！轮子造一次就够了｜详解FluxVLA Engine技术报告",
-          "desc": "让基建作为常驻buff",
-          "source": "量子位",
-          "date": "2026-10-28",
-          "dateLabel": "10月28日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/10/506098.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "80e5b8f48432",
-          "title": "威卡：用数据集链接具身智能和工程机械",
-          "desc": "威卡：为工程机械的智能化与少人化，提供一条被验证的路径",
-          "source": "量子位",
-          "date": "2026-10-28",
-          "dateLabel": "10月28日",
-          "tags": [
-            "research"
-          ],
-          "url": "https://www.qbitai.com/2026/10/506063.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "c53e08c735e4",
-          "title": "19个项目18个成功，6个GPCR靶点全获命中！国产AI制药再破技术天花板",
-          "desc": "精度达AlphaFold 3两倍，分子之心拿下高难度抗体设计",
-          "source": "量子位",
-          "date": "2026-10-28",
-          "dateLabel": "10月28日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/10/506055.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "00368a5a2497",
-          "title": "0营收估值200亿美元，具身版OpenAI又融10亿美元",
-          "desc": "斯坦福伯克利宗师组团，贝索斯红杉抢着送钱",
-          "source": "量子位",
-          "date": "2026-10-28",
-          "dateLabel": "10月28日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/10/506042.html",
-          "image": "",
-          "color": "#7c3aed"
-        }
-      ]
     }
   ],
   "sourcesData": [
@@ -2528,6 +2575,6 @@
       "region": "cn"
     }
   ],
-  "updateTime": "2026-11-30 19:01",
-  "totalNews": 156
+  "updateTime": "2026-12-02 02:36",
+  "totalNews": 159
 }
