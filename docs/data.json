@@ -1,6 +1,132 @@
 {
   "newsData": [
     {
+      "date": "2026-12-02",
+      "dateLabel": "12月2日",
+      "id": "d02",
+      "items": [
+        {
+          "id": "0333c230d977",
+          "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+          "desc": "万亿参数，2200 Token/s",
+          "source": "量子位",
+          "date": "2026-12-02",
+          "dateLabel": "12月2日",
+          "tags": [
+            "model",
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/514404.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "3f83ca178716",
+          "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+          "desc": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+          "source": "量子位",
+          "date": "2026-12-02",
+          "dateLabel": "12月2日",
+          "tags": [
+            "research",
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/514400.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "8536cac31612",
+          "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
+          "desc": "12月9日，锁定MEET2027智能未来大会",
+          "source": "量子位",
+          "date": "2026-12-02",
+          "dateLabel": "12月2日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/514391.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "dbbd1f9fc43b",
+          "title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
+          "desc": "李斌：蔚来在国内还有翻倍空间",
+          "source": "量子位",
+          "date": "2026-12-02",
+          "dateLabel": "12月2日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/514369.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "171d7bfc168d",
+          "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+          "desc": "明年要把72颗Rubin送进太空",
+          "source": "量子位",
+          "date": "2026-12-02",
+          "dateLabel": "12月2日",
+          "tags": [
+            "model",
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/514331.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "09404d20455d",
+          "title": "美国无方向盘无踏板自动驾驶车辆联邦法规即将落地，特斯拉 Cybercab 合规路径将明确",
+          "desc": "IT之家 12 月 3 日消息，针对没有方向盘和踏板的车辆的美国联邦法规，可能不久后就会正式落地。美国国家公路交通安全管理局（NHTSA）局长乔纳森 · 莫里森（Jonathan Morrison）在该局近期举办的自动驾驶系统研讨会中表示，机构内的工程师和法务人员正在推进最终版本的法规，“不久之后就能出台，希望能尽快落地”。现行不少美国联邦机动车安全标准，都默认车辆配备手动操控装置。正如莫里森所说",
+          "source": "IT之家",
+          "date": "2026-12-02",
+          "dateLabel": "12月2日",
+          "tags": [
+            "policy"
+          ],
+          "url": "https://www.ithome.com/1/036/072.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/a5d39743-189a-48a3-8b6b-10fa5c14c40c.jpg?x-bce-process=image/format,f_auto",
+          "color": "#d97706"
+        },
+        {
+          "id": "1ec5c2c0482d",
+          "title": "谷歌酝酿重塑搜索业务：定位升级“个人知识 AI 管家”，越用越懂你、还能替你办事",
+          "desc": "IT之家 12 月 3 日消息，科技媒体 Business Insider 昨日（12 月 2 日）发布博文，披露了一份谷歌内部路线图，透露谷歌正酝酿重塑其核心搜索业务，将定位升级为“个人知识管家”。报道称谷歌搜索负责人莉兹 · 里德于 10 月向部分员工展示该路线图，规划了 2027 年及以后的发展路线，目标是将搜索从查找信息的工具，转变为更主动、更了解用户，并能代替用户完成任务的智能平台。IT",
+          "source": "IT之家",
+          "date": "2026-12-02",
+          "dateLabel": "12月2日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/036/070.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/fca6b5d7-fb4e-44c8-b2cb-b03acaaf874e.png",
+          "color": "#d97706"
+        },
+        {
+          "id": "b36b1c9e488e",
+          "title": "微软 Xbox 推出多项开发者重磅更新，零售主机可直接转为开发机",
+          "desc": "IT之家 12 月 3 日消息，微软公布了面向 Xbox 平台的一系列全新开发者功能更新，包括取消游戏提交的前期审核环节、零售版主机可转为开发套件、免费版跨平台 PlayFab 工具，以及一套全新的测试系统，能够安全地向测试玩家和评测人员分发游戏抢先体验版本。其他优化还有：手动命令行部署流程升级，更便于自动化操作；成就规则更新；AMD FSR 4.1.2 以及 FSR 4.1.2 Lite 超分技",
+          "source": "IT之家",
+          "date": "2026-12-02",
+          "dateLabel": "12月2日",
+          "tags": [
+            "research",
+            "policy"
+          ],
+          "url": "https://www.ithome.com/1/036/069.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/c77c0a08-750a-48c8-9d93-4f783b7d83e9.jpg?x-bce-process=image/format,f_auto",
+          "color": "#d97706"
+        }
+      ]
+    },
+    {
       "date": "2026-12-01",
       "dateLabel": "12月1日",
       "id": "d01",
@@ -76,50 +202,6 @@
             "cn"
           ],
           "url": "https://www.qbitai.com/2026/12/514133.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "8f5a640ad1e7",
-          "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
-          "desc": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
-          "source": "量子位",
-          "date": "2026-12-01",
-          "dateLabel": "12月1日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/12/514127.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "564d7e5d4dc3",
-          "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
-          "desc": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题",
-          "source": "量子位",
-          "date": "2026-12-01",
-          "dateLabel": "12月1日",
-          "tags": [
-            "model",
-            "research"
-          ],
-          "url": "https://www.qbitai.com/2026/12/514115.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "71e6f2ce12e5",
-          "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
-          "desc": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场",
-          "source": "量子位",
-          "date": "2026-12-01",
-          "dateLabel": "12月1日",
-          "tags": [
-            "model"
-          ],
-          "url": "https://www.qbitai.com/2026/12/514071.html",
           "image": "",
           "color": "#7c3aed"
         }
@@ -2485,71 +2567,6 @@
           "color": "#7c3aed"
         }
       ]
-    },
-    {
-      "date": "2026-10-29",
-      "dateLabel": "10月29日",
-      "id": "d29",
-      "items": [
-        {
-          "id": "cad737b6bed2",
-          "title": "STEPX Neo 发布两周即迎首次升级，智能体能力持续释放",
-          "desc": "阶跃终端旗下大模型原生智能体手机 STEPX Neo 在发布两周后即迎来首次升级",
-          "source": "量子位",
-          "date": "2026-10-29",
-          "dateLabel": "10月29日",
-          "tags": [
-            "model",
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/10/506554.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "717210a53b97",
-          "title": "中国MaaS市场TOP2，商汤大装置再度蝉联",
-          "desc": "在大模型私有化市场，商汤大装置以9.4%的市场份额，再次稳居第二位",
-          "source": "量子位",
-          "date": "2026-10-29",
-          "dateLabel": "10月29日",
-          "tags": [
-            "model",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/10/506550.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "9621cefac008",
-          "title": "AI安全是AI规模化应用“加速器”",
-          "desc": "AI安全不是AI发展的“刹车片”，而是AI高质量发展的“加速器”。",
-          "source": "量子位",
-          "date": "2026-10-29",
-          "dateLabel": "10月29日",
-          "tags": [
-            "policy"
-          ],
-          "url": "https://www.qbitai.com/2026/10/506544.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "c48da3091fdd",
-          "title": "奥特曼和Dario同台唱rap！Genspark新视频Agent上线，零基础也能拍短剧",
-          "desc": "All in one、任何人都能用",
-          "source": "量子位",
-          "date": "2026-10-29",
-          "dateLabel": "10月29日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/10/506478.html",
-          "image": "",
-          "color": "#7c3aed"
-        }
-      ]
     }
   ],
   "sourcesData": [
@@ -2575,6 +2592,6 @@
       "region": "cn"
     }
   ],
-  "updateTime": "2026-12-02 02:36",
-  "totalNews": 159
+  "updateTime": "2026-12-03 07:51",
+  "totalNews": 160
 }
