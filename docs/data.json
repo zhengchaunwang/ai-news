@@ -1,10 +1,319 @@
 {
   "newsData": [
     {
+      "date": "2026-12-04",
+      "dateLabel": "12月4日",
+      "id": "d04",
+      "items": [
+        {
+          "id": "b1ae5ee098df",
+          "title": "马斯克：特斯拉 Optimus 人形机器人预计 2027 年 Q4 规模化生产",
+          "desc": "IT之家 12 月 4 日消息，特斯拉 CEO 埃隆 · 马斯克于当地时间周四表示，他预计通用型 Optimus 人形机器人将在“大约一年后”上市。马斯克在特斯拉 2026 年度股东大会上表示，从长远来看，Optimus 人形机器人预计将占特斯拉收入的 80%。“我认为这也是未来令人惊叹的一部分。谁不想拥有自己的个人 C-3PO 或 R2-D2 呢？我觉得每个人都会想要这样的东西，”他强调说。（I",
+          "source": "IT之家",
+          "date": "2026-12-04",
+          "dateLabel": "12月4日",
+          "tags": [
+            "research",
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/036/794.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/4/ff5d6ac3-9f59-4fd1-b9ae-9b8b211a76bc.png?x-bce-process=image/auto-orient,o_1",
+          "color": "#d97706"
+        },
+        {
+          "id": "5a9b701b41bc",
+          "title": "阿里开源 Qwen4-35B-A3B 模型：每次推理仅激活 3B，部分能力可媲美千亿参数 Qwen3.8-Flash",
+          "desc": "IT之家 12 月 4 日消息，阿里千问大模型今天（4 日）上午宣布正式开源 Qwen4-35B-A3B。其采用 Qwen4 新一代架构，原生多模态，支持百万上下文。新模型性能增强，推理速度更快，每次推理仅激活 3B，部分能力即可媲美千亿参数的 Qwen3.8-Flash，并在大多数评测中超过了海外同等参数规模的 Inkling2 Mini 和稠密模型 Qwen3.8-27B 等热门中小尺寸模型。",
+          "source": "IT之家",
+          "date": "2026-12-04",
+          "dateLabel": "12月4日",
+          "tags": [
+            "model",
+            "research",
+            "business",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/036/777.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/0485d60f-7d32-4ff3-b4fb-4004206e879e.png",
+          "color": "#d97706"
+        },
+        {
+          "id": "9eb7fffc9726",
+          "title": "JPR 报告 2026Q3 全球桌面独显出货量：AMD 蚕食英伟达份额，环比涨 0.65 个百分点",
+          "desc": "IT之家 12 月 4 日消息，市场调查机构 Jon Peddie Research 于 11 月 30 日发布博文，报道称 2026 年第三季度全球桌面独立显卡出货量为 1,120 万块，同比下降 6.6%、环比下降 9.9%。该机构指出通常情况下，历年第 3 季度桌面独立显卡市场都会迎来增长，但 2026 却是个例外。其中主要原因是 AI 需求持续占用存储器和零部件供应，推高了显卡及整机价格，",
+          "source": "IT之家",
+          "date": "2026-12-04",
+          "dateLabel": "12月4日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/036/748.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/3056e562-f5a9-4215-a5d9-50e62be81027.png?x-bce-process=image/format,f_auto",
+          "color": "#d97706"
+        },
+        {
+          "id": "0df46ec96a17",
+          "title": "AMD 发布适用于 Polaris / Vega GPU 的 26.12.1 驱动，修复异常写入问题",
+          "desc": "IT之家 12 月 4 日消息，AMD 现已发布针对 Polaris (GCN 4.0)、Vega (GCN 5.0) 架构 GPU 的 AMD Software: Adrenalin Edition 26.12.1 驱动程序。这一版本修复了两项问题：在 Radeon RX 400 / 500 系列显卡产品和 Radeon RX Vega / Radeon VII 显卡产品上，系统空闲时可能会出现",
+          "source": "IT之家",
+          "date": "2026-12-04",
+          "dateLabel": "12月4日",
+          "tags": [
+            "research",
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/036/746.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/ee3760df-280d-4d17-aabb-0c03a7eaedb3.jpg",
+          "color": "#d97706"
+        },
+        {
+          "id": "787bd0d9babd",
+          "title": "华为最薄智能手表 WATCH Air 首销：6.9 毫米超薄机身，2499 元起（国补后 2124.2 元起）",
+          "desc": "IT之家 12 月 4 日消息，华为旗下超薄智能手表华为 WATCH Air 将于今天 10:08 正式发售。该产品以 6.9 毫米超薄机身、高亮钛合金一体化设计以及完整的运动健康能力为核心卖点，官方将其定位为“薄，且强”的新品类智能手表，也是华为迄今为止厚度最薄的智能手表，售价 2499 元起（国补后 2124.2 元起）。京东 HUAWEI 华为 WATCH Air2499 元直达链接IT之家",
+          "source": "IT之家",
+          "date": "2026-12-04",
+          "dateLabel": "12月4日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/036/745.htm",
+          "image": "https://img14.360buyimg.com/pop/jfs/t1/586993/20/13399/125375/6b06b32eF4250369d/00835a05a04cfda4.jpg",
+          "color": "#d97706"
+        },
+        {
+          "id": "9f87ee890b14",
+          "title": "华为 Mate 90 Air 手机发售：薄至 6.58mm、麒麟 9020 处理器，4999 元起（国补后 4499 元起）",
+          "desc": "IT之家 12 月 4 日消息，华为旗下 Mate 90 Air 手机将于今天 10:08 正式发售，新品主打大屏幕 + 轻薄设计，提供皓月银、玫瑰金、曜石黑三种配色，搭载麒麟 9020 处理器，售价 4999 元起，IT之家整理价格信息如下：12GB+256GB：4999 元，国补后 4499 元12GB+512GB：5999 元，国补后 5499 元京东华为 Mate 90 Air 4999 ",
+          "source": "IT之家",
+          "date": "2026-12-04",
+          "dateLabel": "12月4日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/036/743.htm",
+          "image": "https://img14.360buyimg.com/pop/jfs/t1/579005/28/13849/86841/6b053ecdFe8de71a9/00835a05a07ba145.jpg",
+          "color": "#d97706"
+        },
+        {
+          "id": "5894cd87cb65",
+          "title": "2027 款 HMD 102 4G 功能机曝光：1.77 英寸彩屏、QVGA 摄像头",
+          "desc": "IT之家 12 月 4 日消息，消息源 smashx_60 现已曝光了 2027 款 HMD 102 4G 功能机。IT之家注意到，新款机型带回了经典的 Nokia Pure 风格字体，同时取消了确认键上的“AI”标记。手机正面配备一块 1.77 英寸 LCD 面板，背面配备 QVGA 摄像头。规格方面，该机内置 1000mAh 可拆卸电池。同时拥有手电筒、双 SIM 卡、FM 收音机等特性。",
+          "source": "IT之家",
+          "date": "2026-12-04",
+          "dateLabel": "12月4日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/036/738.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/ad96b2a9-15cf-4cb9-88d5-b67046a1a9aa.png",
+          "color": "#d97706"
+        },
+        {
+          "id": "ed7622cc98d8",
+          "title": "Anthropic 将于 12 月 21 日纳入纳斯达克 100 指数",
+          "desc": "IT之家 12 月 4 日消息，当地时间 12 月 3 日，纳斯达克宣布，人工智能公司 Anthropic 将成为纳斯达克 100 指数成分股，纳入安排将与指数年度 12 月调整同步进行，并于 12 月 21 日开盘前生效。此次纳入依据纳斯达克 100 指数编制规则中的快速纳入机制，适用于符合相关资格要求的新上市公司。按照既定实施安排，Anthropic 将与 12 月年度成分股调整同步纳入指数。",
+          "source": "IT之家",
+          "date": "2026-12-04",
+          "dateLabel": "12月4日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/036/735.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/10/a5398a76-6db8-4cbf-813a-dfec19636dab.jpg?x-bce-process=image/format,f_auto",
+          "color": "#d97706"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "12月3日",
+      "id": "d03",
+      "items": [
+        {
+          "id": "4b965f910966",
+          "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+          "desc": "AI数据行业的游戏规则变了",
+          "source": "量子位",
+          "date": "2026-12-03",
+          "dateLabel": "12月3日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/514545.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "91c47cd9d560",
+          "title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
+          "desc": "魏牌迈向全动力布局",
+          "source": "量子位",
+          "date": "2026-12-03",
+          "dateLabel": "12月3日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/514540.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "f96ed187e3f6",
+          "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
+          "desc": "跻身300B量级第一梯队",
+          "source": "量子位",
+          "date": "2026-12-03",
+          "dateLabel": "12月3日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/514531.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "b9c50eabc8f5",
+          "title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
+          "desc": "异构智能计算联合实验室在浙江杭州正式揭牌",
+          "source": "量子位",
+          "date": "2026-12-03",
+          "dateLabel": "12月3日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/514527.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "c7159379058c",
+          "title": "谷歌最强医疗 AI 模型：MedGemma 2 登场，查漏补缺辅助医生看病",
+          "desc": "IT之家 12 月 4 日消息，谷歌昨日（12 月 3 日）发布公告，面向医疗场景推出开源人工智能模型 MedGemma 2，希望成为医院和开发者可灵活定制的“临床助手”，帮助医生更高效地查阅病历、整理信息、核对指南并作出判断。MedGemma 2 基于 Gemma 4 构建，并引入更丰富的临床知识。开发者可基于它打造医疗应用，让医生在诊疗过程中查询电子病历、识别可能遗漏的信息、计算临床评分，并获",
+          "source": "IT之家",
+          "date": "2026-12-03",
+          "dateLabel": "12月3日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/036/705.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/bdc92683-9529-4be3-bb33-f650128847d7.png",
+          "color": "#d97706"
+        },
+        {
+          "id": "f384488e11d9",
+          "title": "多人撤离射击游戏《ARC Raiders》加入微软 XGP 订阅服务：XGPP / XGPU / PC Game Pass 会员可免费游玩",
+          "desc": "IT之家 12 月 4 日消息，开发商 Embark Studios 宣布旗下多人撤离射击游戏《ARC Raiders》已加入 XBOX Game Pass 和 PC Game Pass 订阅服务，订阅了 XBOX Game Pass Ultimate、XBOX Game Pass Premium 以及 PC Game Pass 的用户现已可以免费游玩本作，无需额外购买。值得注意的是，此前几天公布",
+          "source": "IT之家",
+          "date": "2026-12-03",
+          "dateLabel": "12月3日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/036/704.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/acced3a4-de86-4631-9982-e9a12be6c7b9.png",
+          "color": "#d97706"
+        },
+        {
+          "id": "3dfa3582ee26",
+          "title": "Anthropic 上市为加州带来 10 亿美元税收收入，相当于该州下一财年预算赤字一半",
+          "desc": "IT之家 12 月 4 日消息，据彭博社报道，Anthropic 上市为加州带来 10 亿美元（IT之家注：现汇率约合 66.75 亿元人民币）税收收入。当地时间 3 日，加州立法分析办公室（LAO）发布报告称，这笔收入来自 Anthropic 上个月创下历史纪录的 IPO 所产生的个人所得税。此次 IPO 不仅为加州财政带来 10 亿美元收入，也为纽约市贡献了 6,000 万美元（现汇率约合 4",
+          "source": "IT之家",
+          "date": "2026-12-03",
+          "dateLabel": "12月3日",
+          "tags": [
+            "business",
+            "policy"
+          ],
+          "url": "https://www.ithome.com/1/036/699.htm",
+          "image": "",
+          "color": "#d97706"
+        },
+        {
+          "id": "63480e7945dc",
+          "title": "路透社：亚马逊 / 微软最赚钱的云业务在欧洲恐将列入“守门人”，面临最严监管",
+          "desc": "IT之家 12 月 4 日消息，路透社于 12 月 2 日发布博文，援引 2 名知情人士消息，称欧盟委员会已完成对亚马逊和微软云服务的调查，并计划将其纳入到《数字市场法案》（DMA）下的“守门人”分类中。IT之家查询公开资料，“守门人”是指欧盟认定的、在数字市场中具有强大市场影响力的大型平台。这类平台通常提供“核心平台服务”，例如搜索引擎、应用商店、即时通讯、在线市场、广告服务和操作系统等。由于大",
+          "source": "IT之家",
+          "date": "2026-12-03",
+          "dateLabel": "12月3日",
+          "tags": [
+            "business",
+            "policy"
+          ],
+          "url": "https://www.ithome.com/1/036/697.htm",
+          "image": "",
+          "color": "#d97706"
+        }
+      ]
+    },
+    {
       "date": "2026-12-02",
       "dateLabel": "12月2日",
       "id": "d02",
       "items": [
+        {
+          "id": "e59d3c1642ad",
+          "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+          "desc": "人类不在，AI先替老马小播（ber）一会儿～",
+          "source": "量子位",
+          "date": "2026-12-02",
+          "dateLabel": "12月2日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/514522.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "1b1f5a7a618c",
+          "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
+          "desc": "一次性看懂中国人工智能的全貌",
+          "source": "量子位",
+          "date": "2026-12-02",
+          "dateLabel": "12月2日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/514512.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "7a58c461a7f5",
+          "title": "啥？连影视飓风也开始做benchmark了？",
+          "desc": "啥？连影视飓风也开始做benchmark了？",
+          "source": "量子位",
+          "date": "2026-12-02",
+          "dateLabel": "12月2日",
+          "tags": [
+            "research"
+          ],
+          "url": "https://www.qbitai.com/2026/12/514496.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "6aaaea7d3d0e",
+          "title": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
+          "desc": "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会",
+          "source": "量子位",
+          "date": "2026-12-02",
+          "dateLabel": "12月2日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/514476.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
         {
           "id": "0333c230d977",
           "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
@@ -35,94 +344,6 @@
           "url": "https://www.qbitai.com/2026/12/514400.html",
           "image": "",
           "color": "#7c3aed"
-        },
-        {
-          "id": "8536cac31612",
-          "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
-          "desc": "12月9日，锁定MEET2027智能未来大会",
-          "source": "量子位",
-          "date": "2026-12-02",
-          "dateLabel": "12月2日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/12/514391.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "dbbd1f9fc43b",
-          "title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
-          "desc": "李斌：蔚来在国内还有翻倍空间",
-          "source": "量子位",
-          "date": "2026-12-02",
-          "dateLabel": "12月2日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/12/514369.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "171d7bfc168d",
-          "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
-          "desc": "明年要把72颗Rubin送进太空",
-          "source": "量子位",
-          "date": "2026-12-02",
-          "dateLabel": "12月2日",
-          "tags": [
-            "model",
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/12/514331.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "09404d20455d",
-          "title": "美国无方向盘无踏板自动驾驶车辆联邦法规即将落地，特斯拉 Cybercab 合规路径将明确",
-          "desc": "IT之家 12 月 3 日消息，针对没有方向盘和踏板的车辆的美国联邦法规，可能不久后就会正式落地。美国国家公路交通安全管理局（NHTSA）局长乔纳森 · 莫里森（Jonathan Morrison）在该局近期举办的自动驾驶系统研讨会中表示，机构内的工程师和法务人员正在推进最终版本的法规，“不久之后就能出台，希望能尽快落地”。现行不少美国联邦机动车安全标准，都默认车辆配备手动操控装置。正如莫里森所说",
-          "source": "IT之家",
-          "date": "2026-12-02",
-          "dateLabel": "12月2日",
-          "tags": [
-            "policy"
-          ],
-          "url": "https://www.ithome.com/1/036/072.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/a5d39743-189a-48a3-8b6b-10fa5c14c40c.jpg?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
-        },
-        {
-          "id": "1ec5c2c0482d",
-          "title": "谷歌酝酿重塑搜索业务：定位升级“个人知识 AI 管家”，越用越懂你、还能替你办事",
-          "desc": "IT之家 12 月 3 日消息，科技媒体 Business Insider 昨日（12 月 2 日）发布博文，披露了一份谷歌内部路线图，透露谷歌正酝酿重塑其核心搜索业务，将定位升级为“个人知识管家”。报道称谷歌搜索负责人莉兹 · 里德于 10 月向部分员工展示该路线图，规划了 2027 年及以后的发展路线，目标是将搜索从查找信息的工具，转变为更主动、更了解用户，并能代替用户完成任务的智能平台。IT",
-          "source": "IT之家",
-          "date": "2026-12-02",
-          "dateLabel": "12月2日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/036/070.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/fca6b5d7-fb4e-44c8-b2cb-b03acaaf874e.png",
-          "color": "#d97706"
-        },
-        {
-          "id": "b36b1c9e488e",
-          "title": "微软 Xbox 推出多项开发者重磅更新，零售主机可直接转为开发机",
-          "desc": "IT之家 12 月 3 日消息，微软公布了面向 Xbox 平台的一系列全新开发者功能更新，包括取消游戏提交的前期审核环节、零售版主机可转为开发套件、免费版跨平台 PlayFab 工具，以及一套全新的测试系统，能够安全地向测试玩家和评测人员分发游戏抢先体验版本。其他优化还有：手动命令行部署流程升级，更便于自动化操作；成就规则更新；AMD FSR 4.1.2 以及 FSR 4.1.2 Lite 超分技",
-          "source": "IT之家",
-          "date": "2026-12-02",
-          "dateLabel": "12月2日",
-          "tags": [
-            "research",
-            "policy"
-          ],
-          "url": "https://www.ithome.com/1/036/069.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/c77c0a08-750a-48c8-9d93-4f783b7d83e9.jpg?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
         }
       ]
     },
@@ -2479,94 +2700,6 @@
           "color": "#7c3aed"
         }
       ]
-    },
-    {
-      "date": "2026-10-31",
-      "dateLabel": "10月31日",
-      "id": "d31",
-      "items": [
-        {
-          "id": "093600badaec",
-          "title": "刚刚，DeepSeek重磅开源：Agent底座架构！",
-          "desc": "AI已经自己找到Bug并提交PR",
-          "source": "量子位",
-          "date": "2026-10-31",
-          "dateLabel": "10月31日",
-          "tags": [
-            "model",
-            "research",
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/10/506904.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "35bb852b95d1",
-          "title": "你的8G iPad里有12G内存！库克走了但他的刀法追着我砍",
-          "desc": "苹果“牛奶倒河里”式操作翻红",
-          "source": "量子位",
-          "date": "2026-10-31",
-          "dateLabel": "10月31日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/10/506884.html",
-          "image": "",
-          "color": "#7c3aed"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-30",
-      "dateLabel": "10月30日",
-      "id": "d30",
-      "items": [
-        {
-          "id": "9151a03abc80",
-          "title": "榜一，拿来吧你！智元这波双模型杀穿多榜榜单",
-          "desc": "xs，还要给机器人打绩效",
-          "source": "量子位",
-          "date": "2026-10-30",
-          "dateLabel": "10月30日",
-          "tags": [
-            "research"
-          ],
-          "url": "https://www.qbitai.com/2026/10/506819.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "9e1bfdbeb2bf",
-          "title": "AI零帧起手写算子，反超DeepSeek人类手写巅峰：快了9.8%！",
-          "desc": "之前还连登昇腾三榜第一",
-          "source": "量子位",
-          "date": "2026-10-30",
-          "dateLabel": "10月30日",
-          "tags": [
-            "model",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/10/506785.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "6bca5271cd15",
-          "title": "“超能模式”重磅登场！联想天禧AI 4.5全端升级，三大场景打造“职场超能搭档”",
-          "desc": "10月30日，联想天禧AI 4.5迎来AIPC端正式发布。",
-          "source": "量子位",
-          "date": "2026-10-30",
-          "dateLabel": "10月30日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/10/506779.html",
-          "image": "",
-          "color": "#7c3aed"
-        }
-      ]
     }
   ],
   "sourcesData": [
@@ -2592,6 +2725,6 @@
       "region": "cn"
     }
   ],
-  "updateTime": "2026-12-03 07:51",
-  "totalNews": 160
+  "updateTime": "2026-12-04 10:50",
+  "totalNews": 169
 }
