@@ -1,128 +1,190 @@
 {
   "newsData": [
     {
+      "date": "2026-12-05",
+      "dateLabel": "12月5日",
+      "id": "d05",
+      "items": [
+        {
+          "id": "feecfff397c0",
+          "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+          "desc": "MiniCPM5-15B-A2.5B，了解一下~",
+          "source": "量子位",
+          "date": "2026-12-05",
+          "dateLabel": "12月5日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/515458.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "506a9d1de8d4",
+          "title": "最新研究：失眠怕不是缺维D了",
+          "desc": "想睡个好觉，原来咱还得关心下维D补的够不够。",
+          "source": "量子位",
+          "date": "2026-12-05",
+          "dateLabel": "12月5日",
+          "tags": [
+            "research"
+          ],
+          "url": "https://www.qbitai.com/2026/12/515422.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "39a20045dfde",
+          "title": "Claude之父：黄仁勋是个贪婪的人",
+          "desc": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。",
+          "source": "量子位",
+          "date": "2026-12-05",
+          "dateLabel": "12月5日",
+          "tags": [
+            "model"
+          ],
+          "url": "https://www.qbitai.com/2026/12/515393.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "ea49adfdca41",
+          "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
+          "desc": "机器的身体可以被丢进火炉，但本事得留下来。",
+          "source": "量子位",
+          "date": "2026-12-05",
+          "dateLabel": "12月5日",
+          "tags": [
+            "research"
+          ],
+          "url": "https://www.qbitai.com/2026/12/515122.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "e6142d962de8",
+          "title": "克雷数学研究所：糟了，当初也妹说这100万难题大奖必须发给人啊",
+          "desc": "AI解题就像直接抄答案",
+          "source": "量子位",
+          "date": "2026-12-05",
+          "dateLabel": "12月5日",
+          "tags": [
+            "research"
+          ],
+          "url": "https://www.qbitai.com/2026/12/515109.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "995745bce338",
+          "title": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
+          "desc": "同一块英伟达板子，开源手搓反杀官方TensorRT？",
+          "source": "量子位",
+          "date": "2026-12-05",
+          "dateLabel": "12月5日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/515097.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "ffcf6d04676d",
+          "title": "阿里千问 AI 眼镜 N1 系列 OTA 1.8.0 版本推送，新增通话 / 媒体录音等",
+          "desc": "IT之家 12 月 5 日消息，千问 AI 眼镜官方微博 12 月 5 日宣布，千问 AI 眼镜 N1 系列开始推送 OTA 1.8.0 版本，官方称本次升级带来四大核心体验进阶，千问 AI 穿戴 App 同步更新至 1.15.0。IT之家注意到，影像能力是本次升级的重点之一，具体变化如下：视频超级夜景：联合高通定制超级夜景算法，视频录制时智能抑制夜景噪点，画面更干净、细节更清晰。官方注：AI 画",
+          "source": "IT之家",
+          "date": "2026-12-05",
+          "dateLabel": "12月5日",
+          "tags": [
+            "research",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/037/503.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/d1eb305d-6906-45cd-a6b0-5fa26a5bd179.png",
+          "color": "#d97706"
+        },
+        {
+          "id": "254285c4d3b0",
+          "title": "OpenAI 声称攻克四维光滑庞加莱猜想，六篇论文 465 页数学证明仍待独立验证",
+          "desc": "IT之家 12 月 5 日消息，OpenAI 在其公开数学研究仓库中发布了一组关于四维光滑庞加莱猜想的预印本论文，声称利用内部 AI 模型构造出了该猜想的反例。其中，论文《利用霍瓦诺夫同调检测奇异四维球面》（Exotic four-spheres detected by Khovanov homology）提出了一系列光滑同伦四维球面，并试图证明它们虽然与标准四维球面具有相同的拓扑结构，却无法通过",
+          "source": "IT之家",
+          "date": "2026-12-05",
+          "dateLabel": "12月5日",
+          "tags": [
+            "research",
+            "business",
+            "policy"
+          ],
+          "url": "https://www.ithome.com/1/037/501.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/854e300e-384a-4454-9bd8-f73908167320.jpg",
+          "color": "#d97706"
+        }
+      ]
+    },
+    {
       "date": "2026-12-04",
       "dateLabel": "12月4日",
       "id": "d04",
       "items": [
         {
-          "id": "b1ae5ee098df",
-          "title": "马斯克：特斯拉 Optimus 人形机器人预计 2027 年 Q4 规模化生产",
-          "desc": "IT之家 12 月 4 日消息，特斯拉 CEO 埃隆 · 马斯克于当地时间周四表示，他预计通用型 Optimus 人形机器人将在“大约一年后”上市。马斯克在特斯拉 2026 年度股东大会上表示，从长远来看，Optimus 人形机器人预计将占特斯拉收入的 80%。“我认为这也是未来令人惊叹的一部分。谁不想拥有自己的个人 C-3PO 或 R2-D2 呢？我觉得每个人都会想要这样的东西，”他强调说。（I",
-          "source": "IT之家",
-          "date": "2026-12-04",
-          "dateLabel": "12月4日",
-          "tags": [
-            "research",
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/036/794.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/4/ff5d6ac3-9f59-4fd1-b9ae-9b8b211a76bc.png?x-bce-process=image/auto-orient,o_1",
-          "color": "#d97706"
-        },
-        {
-          "id": "5a9b701b41bc",
-          "title": "阿里开源 Qwen4-35B-A3B 模型：每次推理仅激活 3B，部分能力可媲美千亿参数 Qwen3.8-Flash",
-          "desc": "IT之家 12 月 4 日消息，阿里千问大模型今天（4 日）上午宣布正式开源 Qwen4-35B-A3B。其采用 Qwen4 新一代架构，原生多模态，支持百万上下文。新模型性能增强，推理速度更快，每次推理仅激活 3B，部分能力即可媲美千亿参数的 Qwen3.8-Flash，并在大多数评测中超过了海外同等参数规模的 Inkling2 Mini 和稠密模型 Qwen3.8-27B 等热门中小尺寸模型。",
-          "source": "IT之家",
-          "date": "2026-12-04",
-          "dateLabel": "12月4日",
-          "tags": [
-            "model",
-            "research",
-            "business",
-            "cn"
-          ],
-          "url": "https://www.ithome.com/1/036/777.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/0485d60f-7d32-4ff3-b4fb-4004206e879e.png",
-          "color": "#d97706"
-        },
-        {
-          "id": "9eb7fffc9726",
-          "title": "JPR 报告 2026Q3 全球桌面独显出货量：AMD 蚕食英伟达份额，环比涨 0.65 个百分点",
-          "desc": "IT之家 12 月 4 日消息，市场调查机构 Jon Peddie Research 于 11 月 30 日发布博文，报道称 2026 年第三季度全球桌面独立显卡出货量为 1,120 万块，同比下降 6.6%、环比下降 9.9%。该机构指出通常情况下，历年第 3 季度桌面独立显卡市场都会迎来增长，但 2026 却是个例外。其中主要原因是 AI 需求持续占用存储器和零部件供应，推高了显卡及整机价格，",
-          "source": "IT之家",
+          "id": "d34af43e0a71",
+          "title": "25位导师集结！港科大（广州）全奖博士招生中，含AI多个前沿方向",
+          "desc": "全日制博士生可获18万/年助学金",
+          "source": "量子位",
           "date": "2026-12-04",
           "dateLabel": "12月4日",
           "tags": [
             "business"
           ],
-          "url": "https://www.ithome.com/1/036/748.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/3056e562-f5a9-4215-a5d9-50e62be81027.png?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2026/12/515055.html",
+          "image": "",
+          "color": "#7c3aed"
         },
         {
-          "id": "0df46ec96a17",
-          "title": "AMD 发布适用于 Polaris / Vega GPU 的 26.12.1 驱动，修复异常写入问题",
-          "desc": "IT之家 12 月 4 日消息，AMD 现已发布针对 Polaris (GCN 4.0)、Vega (GCN 5.0) 架构 GPU 的 AMD Software: Adrenalin Edition 26.12.1 驱动程序。这一版本修复了两项问题：在 Radeon RX 400 / 500 系列显卡产品和 Radeon RX Vega / Radeon VII 显卡产品上，系统空闲时可能会出现",
-          "source": "IT之家",
-          "date": "2026-12-04",
-          "dateLabel": "12月4日",
-          "tags": [
-            "research",
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/036/746.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/ee3760df-280d-4d17-aabb-0c03a7eaedb3.jpg",
-          "color": "#d97706"
-        },
-        {
-          "id": "787bd0d9babd",
-          "title": "华为最薄智能手表 WATCH Air 首销：6.9 毫米超薄机身，2499 元起（国补后 2124.2 元起）",
-          "desc": "IT之家 12 月 4 日消息，华为旗下超薄智能手表华为 WATCH Air 将于今天 10:08 正式发售。该产品以 6.9 毫米超薄机身、高亮钛合金一体化设计以及完整的运动健康能力为核心卖点，官方将其定位为“薄，且强”的新品类智能手表，也是华为迄今为止厚度最薄的智能手表，售价 2499 元起（国补后 2124.2 元起）。京东 HUAWEI 华为 WATCH Air2499 元直达链接IT之家",
-          "source": "IT之家",
+          "id": "997e026ecfa7",
+          "title": "撕碎算力封锁！深度实测MiniMax M4：3T开源旗舰硬刚硅谷",
+          "desc": "终于放大招了",
+          "source": "量子位",
           "date": "2026-12-04",
           "dateLabel": "12月4日",
           "tags": [
             "business",
             "cn"
           ],
-          "url": "https://www.ithome.com/1/036/745.htm",
-          "image": "https://img14.360buyimg.com/pop/jfs/t1/586993/20/13399/125375/6b06b32eF4250369d/00835a05a04cfda4.jpg",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2026/12/515034.html",
+          "image": "",
+          "color": "#7c3aed"
         },
         {
-          "id": "9f87ee890b14",
-          "title": "华为 Mate 90 Air 手机发售：薄至 6.58mm、麒麟 9020 处理器，4999 元起（国补后 4499 元起）",
-          "desc": "IT之家 12 月 4 日消息，华为旗下 Mate 90 Air 手机将于今天 10:08 正式发售，新品主打大屏幕 + 轻薄设计，提供皓月银、玫瑰金、曜石黑三种配色，搭载麒麟 9020 处理器，售价 4999 元起，IT之家整理价格信息如下：12GB+256GB：4999 元，国补后 4499 元12GB+512GB：5999 元，国补后 5499 元京东华为 Mate 90 Air 4999 ",
-          "source": "IT之家",
-          "date": "2026-12-04",
-          "dateLabel": "12月4日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.ithome.com/1/036/743.htm",
-          "image": "https://img14.360buyimg.com/pop/jfs/t1/579005/28/13849/86841/6b053ecdFe8de71a9/00835a05a07ba145.jpg",
-          "color": "#d97706"
-        },
-        {
-          "id": "5894cd87cb65",
-          "title": "2027 款 HMD 102 4G 功能机曝光：1.77 英寸彩屏、QVGA 摄像头",
-          "desc": "IT之家 12 月 4 日消息，消息源 smashx_60 现已曝光了 2027 款 HMD 102 4G 功能机。IT之家注意到，新款机型带回了经典的 Nokia Pure 风格字体，同时取消了确认键上的“AI”标记。手机正面配备一块 1.77 英寸 LCD 面板，背面配备 QVGA 摄像头。规格方面，该机内置 1000mAh 可拆卸电池。同时拥有手电筒、双 SIM 卡、FM 收音机等特性。",
-          "source": "IT之家",
+          "id": "c30859482608",
+          "title": "坏了，现在连OpenAI也融不到钱了。。。",
+          "desc": "坏了，现在连OpenAI也融不到钱了。。。",
+          "source": "量子位",
           "date": "2026-12-04",
           "dateLabel": "12月4日",
           "tags": [
             "business"
           ],
-          "url": "https://www.ithome.com/1/036/738.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/ad96b2a9-15cf-4cb9-88d5-b67046a1a9aa.png",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2026/12/515022.html",
+          "image": "",
+          "color": "#7c3aed"
         },
         {
-          "id": "ed7622cc98d8",
-          "title": "Anthropic 将于 12 月 21 日纳入纳斯达克 100 指数",
-          "desc": "IT之家 12 月 4 日消息，当地时间 12 月 3 日，纳斯达克宣布，人工智能公司 Anthropic 将成为纳斯达克 100 指数成分股，纳入安排将与指数年度 12 月调整同步进行，并于 12 月 21 日开盘前生效。此次纳入依据纳斯达克 100 指数编制规则中的快速纳入机制，适用于符合相关资格要求的新上市公司。按照既定实施安排，Anthropic 将与 12 月年度成分股调整同步纳入指数。",
-          "source": "IT之家",
+          "id": "1a3f927bba7a",
+          "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+          "desc": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+          "source": "量子位",
           "date": "2026-12-04",
           "dateLabel": "12月4日",
           "tags": [
-            "business"
+            "model"
           ],
-          "url": "https://www.ithome.com/1/036/735.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/10/a5398a76-6db8-4cbf-813a-dfec19636dab.jpg?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2026/12/515018.html",
+          "image": "",
+          "color": "#7c3aed"
         }
       ]
     },
@@ -2621,85 +2683,6 @@
           "color": "#7c3aed"
         }
       ]
-    },
-    {
-      "date": "2026-11-01",
-      "dateLabel": "11月1日",
-      "id": "d01",
-      "items": [
-        {
-          "id": "80ae0990087b",
-          "title": "三年前布局，今年爆火丨西湖大学成立新中心",
-          "desc": "西湖世界模型研究中心成立",
-          "source": "量子位",
-          "date": "2026-11-01",
-          "dateLabel": "11月1日",
-          "tags": [
-            "research"
-          ],
-          "url": "https://www.qbitai.com/2026/11/507076.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "9a6d4b1990b5",
-          "title": "Claude紧急叫停！暗改Harness禁止逆向游戏",
-          "desc": "Claude紧急叫停！暗改Harness禁止逆向游戏",
-          "source": "量子位",
-          "date": "2026-11-01",
-          "dateLabel": "11月1日",
-          "tags": [
-            "model"
-          ],
-          "url": "https://www.qbitai.com/2026/11/507038.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "421db8b0f130",
-          "title": "清华姚期智团队新作：代数世界模型，让AI像牛顿一样思考",
-          "desc": "让AI像牛顿一样思考",
-          "source": "量子位",
-          "date": "2026-11-01",
-          "dateLabel": "11月1日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/507031.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "4bdf1718a292",
-          "title": "老牌便利店机器人售货折戟：实验室锤炼上万次，货架前还是摔瓶子",
-          "desc": "这事还是想得太简单了",
-          "source": "量子位",
-          "date": "2026-11-01",
-          "dateLabel": "11月1日",
-          "tags": [
-            "research"
-          ],
-          "url": "https://www.qbitai.com/2026/11/506990.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "b456d89afc7e",
-          "title": "Jev新成果，再次引爆开源",
-          "desc": "再次“性价比屠夫”",
-          "source": "量子位",
-          "date": "2026-11-01",
-          "dateLabel": "11月1日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/506922.html",
-          "image": "",
-          "color": "#7c3aed"
-        }
-      ]
     }
   ],
   "sourcesData": [
@@ -2725,6 +2708,6 @@
       "region": "cn"
     }
   ],
-  "updateTime": "2026-12-04 10:50",
-  "totalNews": 169
+  "updateTime": "2026-12-05 18:11",
+  "totalNews": 168
 }
