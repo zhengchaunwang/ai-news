@@ -1,10 +1,195 @@
 {
   "newsData": [
     {
+      "date": "2026-12-06",
+      "dateLabel": "12月6日",
+      "id": "d06",
+      "items": [
+        {
+          "id": "537e936756e3",
+          "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+          "desc": "Agent框架也有苦涩的教训",
+          "source": "量子位",
+          "date": "2026-12-06",
+          "dateLabel": "12月6日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/515599.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "1aa8bc94acf1",
+          "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+          "desc": "皮衣换成了夹克，没变的是面临的危机。",
+          "source": "量子位",
+          "date": "2026-12-06",
+          "dateLabel": "12月6日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/515585.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "8fa532240b4e",
+          "title": "马斯克：Colossus 2 数据中心 IT 电力容量将在约 30 天内翻倍",
+          "desc": "IT之家 12 月 6 日消息，马斯克在 X 上发文称，SpaceX 的 Colossus 2 数据中心 IT 电力容量将在约 30 天内增至目前的两倍。根据其转发的消息，Colossus 2 目前是全球最大的 AI 数据中心，IT 电力容量达 1246 兆瓦，超过亚马逊位于新卡莱尔园区的 1037 兆瓦和 OpenAI 位于阿比林的“星际之门”数据中心的 824 兆瓦。据此推算，Colossus",
+          "source": "IT之家",
+          "date": "2026-12-06",
+          "dateLabel": "12月6日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/037/720.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/ea041852-047f-4942-9d43-25a90e4c1591.jpg?x-bce-process=image/format,f_auto",
+          "color": "#d97706"
+        },
+        {
+          "id": "8d7d2ab9a20f",
+          "title": "《堡垒之夜》德雷克演唱会吸引超 1900 万玩家同时在线，刷新数字演唱会世界纪录",
+          "desc": "IT之家 12 月 6 日消息，据游戏媒体 IGN 今天报道，Epic Games 旗下游戏《堡垒之夜》近日举办歌手德雷克（Drake）主题演唱会“Out of Time”，吸引超 1900 万名玩家参与，创下数字演唱会历史新纪录。IT之家从原报道获悉，此次演唱会是《堡垒之夜》当前章节的收官活动。在此前公布 Captain X 的真实身份为德雷克后，这位知名说唱歌手登场，为玩家带来《Hotline",
+          "source": "IT之家",
+          "date": "2026-12-06",
+          "dateLabel": "12月6日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/037/718.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/fcf0d94b-e9cb-4c61-b127-f5c2e28e4d98.jpg",
+          "color": "#d97706"
+        },
+        {
+          "id": "dc0ad74495fc",
+          "title": "小鹏悠游 Robotaxi 本月正式对公众开放，获 L4 级自动驾驶示范运营资质",
+          "desc": "IT之家 12 月 6 日消息，12 月 5 日，小鹏 12 周年司庆家年华在广州小鹏科技园举办，活动宣布「小鹏悠游」将于本月面向社会开放运营。据介绍，活动当天，小鹏 Robotaxi 车队专程接送「十年 X」员工及家属来到司庆现场，让与企业长期同行的员工和家人共同体验小鹏自动驾驶的最新成果。依托量产辅助驾驶积累的模型、数据、端侧算力与整车工程能力，小鹏 Robotaxi 实现了快速突破：从主驾有",
+          "source": "IT之家",
+          "date": "2026-12-06",
+          "dateLabel": "12月6日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/037/713.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/10/3ef17252-f69d-4894-aa00-c68f5e671cec.jpg",
+          "color": "#d97706"
+        },
+        {
+          "id": "015eeab56e0a",
+          "title": "16+512G 7999 → 3899 元：华为 Pura 80 Pro+ 新低，配一英寸高动态主摄",
+          "desc": "华为 Pura 80 系列手机 2025 年 6 月 11 日发布，Pro + 起售价 7999 元，支持天通卫星通信。今日京东直降至 3899 元：京东 HUAWEI Pura 80 Pro+16GB+512GB 折后 3899 元直达链接搭载 麒麟 9020 芯片（与刚刚发布的华为 Mate 90 Air 采用同一芯片，90 Air 现售 4999 元），其他亮点如下。影像5000 万 1 英",
+          "source": "IT之家",
+          "date": "2026-12-06",
+          "dateLabel": "12月6日",
+          "tags": [
+            "model",
+            "business",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/037/712.htm",
+          "image": "https://img14.360buyimg.com/pop/jfs/t1/312021/34/8697/23299/68491927Fd03ff1e7/ff1c95dbf72cdf0d.png",
+          "color": "#d97706"
+        },
+        {
+          "id": "3dca298d4062",
+          "title": "微软宣布加快 Edge 浏览器向后量子密码学过渡进程，2027 年 3 月 15 日起停止信任 ECDSA P-256 CA 密钥",
+          "desc": "IT之家 12 月 6 日消息，当地时间 12 月 4 日，微软宣布加快 Edge 浏览器的后量子密码学（post-quantum cryptography，PQC）过渡时间表。自 2027 年 3 月 15 日起，Edge 计划停止信任证书颁发机构（CA）证书中的 ECDSA P-256 (secp256r1) 密钥。IT之家注意到，这一时间点与谷歌此前为 Chrome 浏览器设定的截止日期相同",
+          "source": "IT之家",
+          "date": "2026-12-06",
+          "dateLabel": "12月6日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/037/709.htm",
+          "image": "",
+          "color": "#d97706"
+        },
+        {
+          "id": "73c00fe60574",
+          "title": "Purism 确认 RISC-V 智能手机 Librem 5 v2 升级进迭时空 K3 芯片，价格不变",
+          "desc": "IT之家 12 月 6 日消息，自由软硬件制造商 Purism 当地时间本月 3 日宣布，其开发中的 RISC-V + Linux 智能手机 Librem 5 v2 将采用进迭时空 (SpacemiT) K3 芯片，定价保持 1,599 美元（IT之家注：现汇率约合 10,691 元人民币）。Purism 此前计划在 Librem 5 v2 上搭载进迭时空的 K1。更新的 K3 SoC 拥有架构层",
+          "source": "IT之家",
+          "date": "2026-12-06",
+          "dateLabel": "12月6日",
+          "tags": [
+            "research",
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/037/705.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/697d1b37-9b36-436f-af3c-90eeb6758811.jpg",
+          "color": "#d97706"
+        }
+      ]
+    },
+    {
       "date": "2026-12-05",
       "dateLabel": "12月5日",
       "id": "d05",
       "items": [
+        {
+          "id": "59d6d0ab59ce",
+          "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+          "desc": "循环放进编码器，真的更有用吗？",
+          "source": "量子位",
+          "date": "2026-12-05",
+          "dateLabel": "12月5日",
+          "tags": [
+            "model",
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/515552.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "397c5bb79b26",
+          "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+          "desc": "Anthropic公开历代Claude训练底牌",
+          "source": "量子位",
+          "date": "2026-12-05",
+          "dateLabel": "12月5日",
+          "tags": [
+            "model",
+            "research",
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/515539.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "2263ea75a8df",
+          "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+          "desc": "1999年，Agent就得有记忆了",
+          "source": "量子位",
+          "date": "2026-12-05",
+          "dateLabel": "12月5日",
+          "tags": [
+            "research",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/515519.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "bb3271f6fc06",
+          "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+          "desc": "两条技术路线，寻找四维空间的反例",
+          "source": "量子位",
+          "date": "2026-12-05",
+          "dateLabel": "12月5日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/515507.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
         {
           "id": "feecfff397c0",
           "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
@@ -61,66 +246,6 @@
           "url": "https://www.qbitai.com/2026/12/515122.html",
           "image": "",
           "color": "#7c3aed"
-        },
-        {
-          "id": "e6142d962de8",
-          "title": "克雷数学研究所：糟了，当初也妹说这100万难题大奖必须发给人啊",
-          "desc": "AI解题就像直接抄答案",
-          "source": "量子位",
-          "date": "2026-12-05",
-          "dateLabel": "12月5日",
-          "tags": [
-            "research"
-          ],
-          "url": "https://www.qbitai.com/2026/12/515109.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "995745bce338",
-          "title": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
-          "desc": "同一块英伟达板子，开源手搓反杀官方TensorRT？",
-          "source": "量子位",
-          "date": "2026-12-05",
-          "dateLabel": "12月5日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/12/515097.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "ffcf6d04676d",
-          "title": "阿里千问 AI 眼镜 N1 系列 OTA 1.8.0 版本推送，新增通话 / 媒体录音等",
-          "desc": "IT之家 12 月 5 日消息，千问 AI 眼镜官方微博 12 月 5 日宣布，千问 AI 眼镜 N1 系列开始推送 OTA 1.8.0 版本，官方称本次升级带来四大核心体验进阶，千问 AI 穿戴 App 同步更新至 1.15.0。IT之家注意到，影像能力是本次升级的重点之一，具体变化如下：视频超级夜景：联合高通定制超级夜景算法，视频录制时智能抑制夜景噪点，画面更干净、细节更清晰。官方注：AI 画",
-          "source": "IT之家",
-          "date": "2026-12-05",
-          "dateLabel": "12月5日",
-          "tags": [
-            "research",
-            "cn"
-          ],
-          "url": "https://www.ithome.com/1/037/503.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/d1eb305d-6906-45cd-a6b0-5fa26a5bd179.png",
-          "color": "#d97706"
-        },
-        {
-          "id": "254285c4d3b0",
-          "title": "OpenAI 声称攻克四维光滑庞加莱猜想，六篇论文 465 页数学证明仍待独立验证",
-          "desc": "IT之家 12 月 5 日消息，OpenAI 在其公开数学研究仓库中发布了一组关于四维光滑庞加莱猜想的预印本论文，声称利用内部 AI 模型构造出了该猜想的反例。其中，论文《利用霍瓦诺夫同调检测奇异四维球面》（Exotic four-spheres detected by Khovanov homology）提出了一系列光滑同伦四维球面，并试图证明它们虽然与标准四维球面具有相同的拓扑结构，却无法通过",
-          "source": "IT之家",
-          "date": "2026-12-05",
-          "dateLabel": "12月5日",
-          "tags": [
-            "research",
-            "business",
-            "policy"
-          ],
-          "url": "https://www.ithome.com/1/037/501.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/854e300e-384a-4454-9bd8-f73908167320.jpg",
-          "color": "#d97706"
         }
       ]
     },
@@ -2661,28 +2786,6 @@
           "color": "#7c3aed"
         }
       ]
-    },
-    {
-      "date": "2026-11-02",
-      "dateLabel": "11月2日",
-      "id": "d02",
-      "items": [
-        {
-          "id": "9c731c0b72d8",
-          "title": "顶级AI翻车的活儿，被这个新出的免费国产AI接住了！",
-          "desc": "商汤SenseNova 6.8 Flash",
-          "source": "量子位",
-          "date": "2026-11-02",
-          "dateLabel": "11月2日",
-          "tags": [
-            "model",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/507277.html",
-          "image": "",
-          "color": "#7c3aed"
-        }
-      ]
     }
   ],
   "sourcesData": [
@@ -2708,6 +2811,6 @@
       "region": "cn"
     }
   ],
-  "updateTime": "2026-12-05 18:11",
-  "totalNews": 168
+  "updateTime": "2026-12-06 17:52",
+  "totalNews": 175
 }
