@@ -1,6 +1,133 @@
 {
   "newsData": [
     {
+      "date": "2026-12-07",
+      "dateLabel": "12月7日",
+      "id": "d07",
+      "items": [
+        {
+          "id": "ca7dd6d97497",
+          "title": "评测，正在成为端侧AI的“最后一公里”",
+          "desc": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能",
+          "source": "量子位",
+          "date": "2026-12-07",
+          "dateLabel": "12月7日",
+          "tags": [
+            "research",
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/515814.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "43cf67b6b9fc",
+          "title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
+          "desc": "算力基础设施发展迎来基于RSI的第三次跃迁",
+          "source": "量子位",
+          "date": "2026-12-07",
+          "dateLabel": "12月7日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/515803.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "aa3fabe56668",
+          "title": "就在周三！MEET2027就要来了！",
+          "desc": "抓紧时间，AI圈一年一度绝对不容错过的科技盛宴这周三就要来了！",
+          "source": "量子位",
+          "date": "2026-12-07",
+          "dateLabel": "12月7日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/515731.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "73571f2c58e4",
+          "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+          "desc": "还有福利可以领取",
+          "source": "量子位",
+          "date": "2026-12-07",
+          "dateLabel": "12月7日",
+          "tags": [
+            "model",
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/515753.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "6ee6c8257668",
+          "title": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
+          "desc": "奥特曼：我根本没派活",
+          "source": "量子位",
+          "date": "2026-12-07",
+          "dateLabel": "12月7日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/515687.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "749617662081",
+          "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
+          "desc": "模型、数据、训练框架都开源了",
+          "source": "量子位",
+          "date": "2026-12-07",
+          "dateLabel": "12月7日",
+          "tags": [
+            "model",
+            "research",
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/515669.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "436ec1c2ab45",
+          "title": "从looped到回环：脸谱心智发布回环模型基准LoopBench",
+          "desc": "大规模回环DiT视频生成模型即将发布",
+          "source": "量子位",
+          "date": "2026-12-07",
+          "dateLabel": "12月7日",
+          "tags": [
+            "model",
+            "research",
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/515661.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "1f7161fec82b",
+          "title": "用不完的Token别浪费！现在可以拿去攻克世纪数学难题了",
+          "desc": "千禧年七大难题在ShoaI开启全网直播",
+          "source": "量子位",
+          "date": "2026-12-07",
+          "dateLabel": "12月7日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/515631.html",
+          "image": "",
+          "color": "#7c3aed"
+        }
+      ]
+    },
+    {
       "date": "2026-12-06",
       "dateLabel": "12月6日",
       "id": "d06",
@@ -19,108 +146,6 @@
           "url": "https://www.qbitai.com/2026/12/515599.html",
           "image": "",
           "color": "#7c3aed"
-        },
-        {
-          "id": "1aa8bc94acf1",
-          "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
-          "desc": "皮衣换成了夹克，没变的是面临的危机。",
-          "source": "量子位",
-          "date": "2026-12-06",
-          "dateLabel": "12月6日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/12/515585.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "8fa532240b4e",
-          "title": "马斯克：Colossus 2 数据中心 IT 电力容量将在约 30 天内翻倍",
-          "desc": "IT之家 12 月 6 日消息，马斯克在 X 上发文称，SpaceX 的 Colossus 2 数据中心 IT 电力容量将在约 30 天内增至目前的两倍。根据其转发的消息，Colossus 2 目前是全球最大的 AI 数据中心，IT 电力容量达 1246 兆瓦，超过亚马逊位于新卡莱尔园区的 1037 兆瓦和 OpenAI 位于阿比林的“星际之门”数据中心的 824 兆瓦。据此推算，Colossus",
-          "source": "IT之家",
-          "date": "2026-12-06",
-          "dateLabel": "12月6日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/037/720.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/ea041852-047f-4942-9d43-25a90e4c1591.jpg?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
-        },
-        {
-          "id": "8d7d2ab9a20f",
-          "title": "《堡垒之夜》德雷克演唱会吸引超 1900 万玩家同时在线，刷新数字演唱会世界纪录",
-          "desc": "IT之家 12 月 6 日消息，据游戏媒体 IGN 今天报道，Epic Games 旗下游戏《堡垒之夜》近日举办歌手德雷克（Drake）主题演唱会“Out of Time”，吸引超 1900 万名玩家参与，创下数字演唱会历史新纪录。IT之家从原报道获悉，此次演唱会是《堡垒之夜》当前章节的收官活动。在此前公布 Captain X 的真实身份为德雷克后，这位知名说唱歌手登场，为玩家带来《Hotline",
-          "source": "IT之家",
-          "date": "2026-12-06",
-          "dateLabel": "12月6日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/037/718.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/fcf0d94b-e9cb-4c61-b127-f5c2e28e4d98.jpg",
-          "color": "#d97706"
-        },
-        {
-          "id": "dc0ad74495fc",
-          "title": "小鹏悠游 Robotaxi 本月正式对公众开放，获 L4 级自动驾驶示范运营资质",
-          "desc": "IT之家 12 月 6 日消息，12 月 5 日，小鹏 12 周年司庆家年华在广州小鹏科技园举办，活动宣布「小鹏悠游」将于本月面向社会开放运营。据介绍，活动当天，小鹏 Robotaxi 车队专程接送「十年 X」员工及家属来到司庆现场，让与企业长期同行的员工和家人共同体验小鹏自动驾驶的最新成果。依托量产辅助驾驶积累的模型、数据、端侧算力与整车工程能力，小鹏 Robotaxi 实现了快速突破：从主驾有",
-          "source": "IT之家",
-          "date": "2026-12-06",
-          "dateLabel": "12月6日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.ithome.com/1/037/713.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/10/3ef17252-f69d-4894-aa00-c68f5e671cec.jpg",
-          "color": "#d97706"
-        },
-        {
-          "id": "015eeab56e0a",
-          "title": "16+512G 7999 → 3899 元：华为 Pura 80 Pro+ 新低，配一英寸高动态主摄",
-          "desc": "华为 Pura 80 系列手机 2025 年 6 月 11 日发布，Pro + 起售价 7999 元，支持天通卫星通信。今日京东直降至 3899 元：京东 HUAWEI Pura 80 Pro+16GB+512GB 折后 3899 元直达链接搭载 麒麟 9020 芯片（与刚刚发布的华为 Mate 90 Air 采用同一芯片，90 Air 现售 4999 元），其他亮点如下。影像5000 万 1 英",
-          "source": "IT之家",
-          "date": "2026-12-06",
-          "dateLabel": "12月6日",
-          "tags": [
-            "model",
-            "business",
-            "cn"
-          ],
-          "url": "https://www.ithome.com/1/037/712.htm",
-          "image": "https://img14.360buyimg.com/pop/jfs/t1/312021/34/8697/23299/68491927Fd03ff1e7/ff1c95dbf72cdf0d.png",
-          "color": "#d97706"
-        },
-        {
-          "id": "3dca298d4062",
-          "title": "微软宣布加快 Edge 浏览器向后量子密码学过渡进程，2027 年 3 月 15 日起停止信任 ECDSA P-256 CA 密钥",
-          "desc": "IT之家 12 月 6 日消息，当地时间 12 月 4 日，微软宣布加快 Edge 浏览器的后量子密码学（post-quantum cryptography，PQC）过渡时间表。自 2027 年 3 月 15 日起，Edge 计划停止信任证书颁发机构（CA）证书中的 ECDSA P-256 (secp256r1) 密钥。IT之家注意到，这一时间点与谷歌此前为 Chrome 浏览器设定的截止日期相同",
-          "source": "IT之家",
-          "date": "2026-12-06",
-          "dateLabel": "12月6日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/037/709.htm",
-          "image": "",
-          "color": "#d97706"
-        },
-        {
-          "id": "73c00fe60574",
-          "title": "Purism 确认 RISC-V 智能手机 Librem 5 v2 升级进迭时空 K3 芯片，价格不变",
-          "desc": "IT之家 12 月 6 日消息，自由软硬件制造商 Purism 当地时间本月 3 日宣布，其开发中的 RISC-V + Linux 智能手机 Librem 5 v2 将采用进迭时空 (SpacemiT) K3 芯片，定价保持 1,599 美元（IT之家注：现汇率约合 10,691 元人民币）。Purism 此前计划在 Librem 5 v2 上搭载进迭时空的 K1。更新的 K3 SoC 拥有架构层",
-          "source": "IT之家",
-          "date": "2026-12-06",
-          "dateLabel": "12月6日",
-          "tags": [
-            "research",
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/037/705.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/697d1b37-9b36-436f-af3c-90eeb6758811.jpg",
-          "color": "#d97706"
         }
       ]
     },
@@ -2665,127 +2690,6 @@
           "color": "#7c3aed"
         }
       ]
-    },
-    {
-      "date": "2026-11-03",
-      "dateLabel": "11月3日",
-      "id": "d03",
-      "items": [
-        {
-          "id": "260ea7035913",
-          "title": "机器人干活，AI当厂长！这家巨头要造下一代自主智能仓",
-          "desc": "AI接管调度运营，仓库越干越聪明",
-          "source": "量子位",
-          "date": "2026-11-03",
-          "dateLabel": "11月3日",
-          "tags": [
-            "research"
-          ],
-          "url": "https://www.qbitai.com/2026/11/507507.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "85ee1a141e25",
-          "title": "智己LS8纯电版背后：8年研发底盘，两大厂联合开发电池",
-          "desc": "两位CTO，关起门来吵架",
-          "source": "量子位",
-          "date": "2026-11-03",
-          "dateLabel": "11月3日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/11/507473.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "230ce5a2b4ad",
-          "title": "模型谁都买得到，拉开差距的是AI生产力系统",
-          "desc": "AI的下一程是生产力系统之争",
-          "source": "量子位",
-          "date": "2026-11-03",
-          "dateLabel": "11月3日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/11/507448.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "200d9eab512a",
-          "title": "纯语音Personal Agent来了！或许，这就是乔布斯心中的Siri",
-          "desc": "终于，有了一个可以触摸的起点",
-          "source": "量子位",
-          "date": "2026-11-03",
-          "dateLabel": "11月3日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/11/507419.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "9b024cbd9930",
-          "title": "苹果被曝的新产品，中国央企8个月前已装进公共卫生间",
-          "desc": "TeleAI智慧看护助手",
-          "source": "量子位",
-          "date": "2026-11-03",
-          "dateLabel": "11月3日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/507410.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "d3281d95af7b",
-          "title": "AI数据平台OceanBase获世界互联网大会杰出贡献奖",
-          "desc": "11月3日上午，2026世界互联网大会在浙江乌镇开幕。",
-          "source": "量子位",
-          "date": "2026-11-03",
-          "dateLabel": "11月3日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/11/507405.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "bd7ee187ba59",
-          "title": "小米斩获乌镇峰会双料大奖：小米集团获“杰出贡献奖”，小米具身基座模型获“领先科技奖”",
-          "desc": "11月3日，小米方面披露，小米集团获得2026世界互联网大会“杰出贡献奖”创新突破类奖项",
-          "source": "量子位",
-          "date": "2026-11-03",
-          "dateLabel": "11月3日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/507396.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "4fd47c2078de",
-          "title": "A社紧急修改招股书！RSI我们快要控制不住了",
-          "desc": "单季狂揽1130亿人民币，但...",
-          "source": "量子位",
-          "date": "2026-11-03",
-          "dateLabel": "11月3日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/11/507382.html",
-          "image": "",
-          "color": "#7c3aed"
-        }
-      ]
     }
   ],
   "sourcesData": [
@@ -2811,6 +2715,6 @@
       "region": "cn"
     }
   ],
-  "updateTime": "2026-12-06 17:52",
-  "totalNews": 175
+  "updateTime": "2026-12-07 18:58",
+  "totalNews": 168
 }
