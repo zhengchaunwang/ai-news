@@ -1,6 +1,131 @@
 {
   "newsData": [
     {
+      "date": "2026-12-08",
+      "dateLabel": "12月8日",
+      "id": "d08",
+      "items": [
+        {
+          "id": "66351159eb0b",
+          "title": "倒计时1天！明天一起MEET2027！",
+          "desc": "就在明天，不见不散！",
+          "source": "量子位",
+          "date": "2026-12-08",
+          "dateLabel": "12月8日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/515992.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "a866d5317721",
+          "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
+          "desc": "守护从终端到边缘的核心数据资产",
+          "source": "量子位",
+          "date": "2026-12-08",
+          "dateLabel": "12月8日",
+          "tags": [
+            "business",
+            "policy",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/515980.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "d503709650b3",
+          "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+          "desc": "87美元搓出复杂3D大作",
+          "source": "量子位",
+          "date": "2026-12-08",
+          "dateLabel": "12月8日",
+          "tags": [
+            "model"
+          ],
+          "url": "https://www.qbitai.com/2026/12/515954.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "e45cf7c66050",
+          "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+          "desc": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
+          "source": "量子位",
+          "date": "2026-12-08",
+          "dateLabel": "12月8日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/515936.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "520d6606030b",
+          "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
+          "desc": "45秒直出、70个全模态参考",
+          "source": "量子位",
+          "date": "2026-12-08",
+          "dateLabel": "12月8日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/515917.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "f92e07cf682e",
+          "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+          "desc": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
+          "source": "量子位",
+          "date": "2026-12-08",
+          "dateLabel": "12月8日",
+          "tags": [
+            "research",
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/515914.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "cf9bebb14834",
+          "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
+          "desc": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作",
+          "source": "量子位",
+          "date": "2026-12-08",
+          "dateLabel": "12月8日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/515904.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "c72e55ef1de0",
+          "title": "比亚迪11月销量超50万辆创新高 连续7个月同比增长",
+          "desc": "比亚迪当月新能源汽车销量达500170辆，同比增长4.16%，连续7个月实现单月销量同比增长",
+          "source": "量子位",
+          "date": "2026-12-08",
+          "dateLabel": "12月8日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/515899.html",
+          "image": "",
+          "color": "#7c3aed"
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "dateLabel": "12月7日",
       "id": "d07",
@@ -2668,28 +2793,6 @@
           "color": "#7c3aed"
         }
       ]
-    },
-    {
-      "date": "2026-11-04",
-      "dateLabel": "11月4日",
-      "id": "d04",
-      "items": [
-        {
-          "id": "ba0358826489",
-          "title": "百度无人车搞出“黑客帝国”！世界模型实时推演全局，跑一天抵三年",
-          "desc": "连路人都有自己的想法",
-          "source": "量子位",
-          "date": "2026-11-04",
-          "dateLabel": "11月4日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/507647.html",
-          "image": "",
-          "color": "#7c3aed"
-        }
-      ]
     }
   ],
   "sourcesData": [
@@ -2715,6 +2818,6 @@
       "region": "cn"
     }
   ],
-  "updateTime": "2026-12-07 18:58",
-  "totalNews": 168
+  "updateTime": "2026-12-08 20:48",
+  "totalNews": 175
 }
