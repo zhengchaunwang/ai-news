@@ -1,125 +1,164 @@
 {
   "newsData": [
     {
+      "date": "2026-12-09",
+      "dateLabel": "12月9日",
+      "id": "d09",
+      "items": [
+        {
+          "id": "7bb75c34f3df",
+          "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
+          "desc": "技术闭环始终取决于核心业务场景。",
+          "source": "量子位",
+          "date": "2026-12-09",
+          "dateLabel": "12月9日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/516191.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "b1f7ac626e01",
+          "title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
+          "desc": "构建智能的前沿，以及用智能去构建的前沿",
+          "source": "量子位",
+          "date": "2026-12-09",
+          "dateLabel": "12月9日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/516185.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "109ec4f4180a",
+          "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+          "desc": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。",
+          "source": "量子位",
+          "date": "2026-12-09",
+          "dateLabel": "12月9日",
+          "tags": [
+            "model",
+            "research",
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/516163.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "be8889a52e99",
+          "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+          "desc": "全球大模型代码能力强弱分化明显",
+          "source": "量子位",
+          "date": "2026-12-09",
+          "dateLabel": "12月9日",
+          "tags": [
+            "model",
+            "research",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/516148.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "f8f916f29c6f",
+          "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
+          "desc": "代码能力专项TOP10 国模仅剩MiniMax M4",
+          "source": "量子位",
+          "date": "2026-12-09",
+          "dateLabel": "12月9日",
+          "tags": [
+            "model",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/516144.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "f4105f970a46",
+          "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+          "desc": "SkyAudio 将声音理解、生成与编辑连接到具体创作流程中",
+          "source": "量子位",
+          "date": "2026-12-09",
+          "dateLabel": "12月9日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/516116.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "7ff94b0f93ea",
+          "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+          "desc": "MEET2027智能未来大会",
+          "source": "量子位",
+          "date": "2026-12-09",
+          "dateLabel": "12月9日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/516096.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "3fcb44205f7c",
+          "title": "千问创作上线HappyWan，首次生成限时免费",
+          "desc": "千问创作首发上线阿里新一代视频生成大模型HappyWan",
+          "source": "量子位",
+          "date": "2026-12-09",
+          "dateLabel": "12月9日",
+          "tags": [
+            "model",
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/516091.html",
+          "image": "",
+          "color": "#7c3aed"
+        }
+      ]
+    },
+    {
       "date": "2026-12-08",
       "dateLabel": "12月8日",
       "id": "d08",
       "items": [
         {
-          "id": "66351159eb0b",
-          "title": "倒计时1天！明天一起MEET2027！",
-          "desc": "就在明天，不见不散！",
+          "id": "d3086fabb3fe",
+          "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+          "desc": "把中国智算实战经验带向全球",
+          "source": "量子位",
+          "date": "2026-12-08",
+          "dateLabel": "12月8日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/516051.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "5256eacf9c74",
+          "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
+          "desc": "站到人与AI第一次交换意图的入口",
           "source": "量子位",
           "date": "2026-12-08",
           "dateLabel": "12月8日",
           "tags": [
             "business"
           ],
-          "url": "https://www.qbitai.com/2026/12/515992.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "a866d5317721",
-          "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
-          "desc": "守护从终端到边缘的核心数据资产",
-          "source": "量子位",
-          "date": "2026-12-08",
-          "dateLabel": "12月8日",
-          "tags": [
-            "business",
-            "policy",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/12/515980.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "d503709650b3",
-          "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
-          "desc": "87美元搓出复杂3D大作",
-          "source": "量子位",
-          "date": "2026-12-08",
-          "dateLabel": "12月8日",
-          "tags": [
-            "model"
-          ],
-          "url": "https://www.qbitai.com/2026/12/515954.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "e45cf7c66050",
-          "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
-          "desc": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
-          "source": "量子位",
-          "date": "2026-12-08",
-          "dateLabel": "12月8日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/12/515936.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "520d6606030b",
-          "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
-          "desc": "45秒直出、70个全模态参考",
-          "source": "量子位",
-          "date": "2026-12-08",
-          "dateLabel": "12月8日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/12/515917.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "f92e07cf682e",
-          "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
-          "desc": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
-          "source": "量子位",
-          "date": "2026-12-08",
-          "dateLabel": "12月8日",
-          "tags": [
-            "research",
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/12/515914.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "cf9bebb14834",
-          "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
-          "desc": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作",
-          "source": "量子位",
-          "date": "2026-12-08",
-          "dateLabel": "12月8日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/12/515904.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "c72e55ef1de0",
-          "title": "比亚迪11月销量超50万辆创新高 连续7个月同比增长",
-          "desc": "比亚迪当月新能源汽车销量达500170辆，同比增长4.16%，连续7个月实现单月销量同比增长",
-          "source": "量子位",
-          "date": "2026-12-08",
-          "dateLabel": "12月8日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/12/515899.html",
+          "url": "https://www.qbitai.com/2026/12/516032.html",
           "image": "",
           "color": "#7c3aed"
         }
@@ -2744,55 +2783,6 @@
           "color": "#7c3aed"
         }
       ]
-    },
-    {
-      "date": "2026-11-05",
-      "dateLabel": "11月5日",
-      "id": "d05",
-      "items": [
-        {
-          "id": "589df108f36b",
-          "title": "孩子的人生大事，你要怎样的AI？海亮科服把AI生涯规划带给更多家庭",
-          "desc": "基础规划免费！",
-          "source": "量子位",
-          "date": "2026-11-05",
-          "dateLabel": "11月5日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/11/507919.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "97d90cc0f3a0",
-          "title": "三条AI技术路线终将合流？智象创始人梅涛提出智能体化的世界模型",
-          "desc": "走向“智能体化世界模型”。",
-          "source": "量子位",
-          "date": "2026-11-05",
-          "dateLabel": "11月5日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/11/507834.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "d62fe033c2b9",
-          "title": "拼多多让年轻人造草莓工厂，170天后“答案”熟了",
-          "desc": "拼多多把农创赛搬出了PPT。",
-          "source": "量子位",
-          "date": "2026-11-05",
-          "dateLabel": "11月5日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/11/507823.html",
-          "image": "",
-          "color": "#7c3aed"
-        }
-      ]
     }
   ],
   "sourcesData": [
@@ -2818,6 +2808,6 @@
       "region": "cn"
     }
   ],
-  "updateTime": "2026-12-08 20:48",
-  "totalNews": 175
+  "updateTime": "2026-12-09 22:15",
+  "totalNews": 174
 }
