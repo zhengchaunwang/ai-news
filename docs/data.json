@@ -1,10 +1,166 @@
 {
   "newsData": [
     {
+      "date": "2026-12-10",
+      "dateLabel": "12月10日",
+      "id": "d10",
+      "items": [
+        {
+          "id": "7de2bf50c42b",
+          "title": "海内外同芯：曝华为 Pura X Max 阔折叠手机全球版搭载麒麟 9030 Pro 芯片",
+          "desc": "IT之家 12 月 10 日消息，华为今日在海外市场推出 Pura X Max 阔折叠手机的全球版。华为全球官网显示，这款手机预装 EMUI 16.0 系统，单 SIM 卡和双 SIM 卡型号均支持 5G 通信，并提供冰晶白、午夜黑、波尔多红等配色，但处理器等信息配置暂未公布。综合外媒 GSMArena 和 Notebookcheck 报道，华为 Pura X Max 阔折叠手机全球版也搭载了麒麟",
+          "source": "IT之家",
+          "date": "2026-12-10",
+          "dateLabel": "12月10日",
+          "tags": [
+            "model",
+            "business",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/040/197.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/3b787afe-fbe5-4103-a0b4-9d017d74fa2c.jpg?x-bce-process=image/format,f_auto",
+          "color": "#d97706"
+        },
+        {
+          "id": "ca6c7ffec5dd",
+          "title": "宇树科技王兴兴：个人非常看好太空算力，它能让人类文明真正变成星际文明",
+          "desc": "IT之家 12 月 10 日消息，据每日经济新闻报道，12 月 10 日，在杭州举办的国际人工智能开放创新会议上，宇树科技创始人、董事长兼首席执行官王兴兴表示，个人非常看好太空算力。王兴兴认为，它（太空算力）解决的问题不只是“算力”本身，最大的意义在于，它能让人类文明真正变成星际文明。王兴兴相信，未来几年，人类真的可以发射一台纯粹用于算力的火箭、一艘飞船，飞出太阳系、飞到银河系之外。人类的肉体也许",
+          "source": "IT之家",
+          "date": "2026-12-10",
+          "dateLabel": "12月10日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/040/196.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/bdd28ae3-1f53-4861-9f3a-1b1b6f702738.jpg",
+          "color": "#d97706"
+        },
+        {
+          "id": "8d97559391d1",
+          "title": "从包豪斯运动到 Windows Phone：微软 Metro UI 设计纪录片正式公布",
+          "desc": "IT之家 12 月 10 日消息，大卫 ·V· 金博尔（David V. Kimball）现已正式公布微软 Metro UI 纪录片《Metro：The Documentary》，该纪录片主要对多名微软前设计师进行采访，回顾了这套设计语言从诞生到影响整个微软产品生态的过程。IT之家参考纪录片获悉，Metro UI 的设计理念可以追溯到 20 世纪 20 年代的德国包豪斯设计运动。包豪斯主张去除不必",
+          "source": "IT之家",
+          "date": "2026-12-10",
+          "dateLabel": "12月10日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/040/192.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/2e496d98-7d43-4e5c-b284-5a549eb7c52d.png",
+          "color": "#d97706"
+        },
+        {
+          "id": "4b258015958d",
+          "title": "AI 购物也能货比三家：苹果 Siri 联合创始人拟制定 AI 购物智能体开放协议，希望能帮消费者争取到最优惠的价格",
+          "desc": "IT之家 12 月 10 日消息，Siri 联合创始人汤姆 · 格鲁伯（Tom Gruber）正与 AI 企业家本 · 维戈达（Ben Vigoda）合作成立非营利组织 Agentic Ecommerce Commons，计划制定一套面向 AI 购物智能体的开放通信协议，希望让 AI 智能体在网购过程中更好地维护消费者利益，帮助用户识别虚假商品信息、筛选可靠商家并争取更合适的交易条件。据《连线》（",
+          "source": "IT之家",
+          "date": "2026-12-10",
+          "dateLabel": "12月10日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/040/189.htm",
+          "image": "",
+          "color": "#d97706"
+        },
+        {
+          "id": "366ecacebe03",
+          "title": "技嘉董事长叶培城回应英伟达 Blackwell 服务器不小心流入上海：合约明确禁止转运，违规将依法追责",
+          "desc": "IT之家 12 月 10 日消息，技嘉董事长叶培城今日出席技嘉旗下技钢科技 GAIFA 算力中心启用暨技算力正式营运记者会时，谈到了有关英伟达受管制 AI 芯片疑似经第三地流入中国的争议。他表示，技嘉将进一步加强客户审核机制，未来必须完成事先送审、事先审核，确认通过后才会安排服务器生产和发货。他强调，公司与客户签订的合约明确禁止产品转运，若发现客户违规，公司将依法依约追究责任。他还表示，技嘉一直按",
+          "source": "IT之家",
+          "date": "2026-12-10",
+          "dateLabel": "12月10日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/040/187.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/147fad5f-80b1-4417-bd1f-f328fb2fb600.jpg",
+          "color": "#d97706"
+        },
+        {
+          "id": "fae58c16082b",
+          "title": "微软提醒 Edge 用户：Manifest V2 扩展程序将于 2027 年 4 月底前全面停用",
+          "desc": "IT之家 12 月 10 日消息，微软再次提醒 Microsoft Edge 用户，Edge 浏览器对 Manifest V2（MV2）扩展程序的支持即将结束，并将逐步转向 Manifest V3（MV3）。微软今日在 Microsoft 365 管理中心发布了编号为 MC1585913 的通知，确认相关调整将从 2027 年 1 月开始分阶段推行，预计于 2027 年 4 月底前完成。根据微软通",
+          "source": "IT之家",
+          "date": "2026-12-10",
+          "dateLabel": "12月10日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/040/183.htm",
+          "image": "",
+          "color": "#d97706"
+        },
+        {
+          "id": "7081f14c3179",
+          "title": "谷歌、三星合作智能眼镜登陆美韩市场：支持 Gemini，售 395 美元起",
+          "desc": "IT之家 12 月 10 日消息，谷歌与三星电子联合推出的智能眼镜于当地时间 12 月 10 日正式上市，首发市场包括美国和韩国。整机重约 41 克，不同款式的实际重量略有差异。该产品由谷歌、三星与眼镜品牌 Warby Parker、Gentle Monster 合作开发，内置谷歌 Gemini 人工智能助手，提供语音交互、实时翻译、导航及视觉识别等功能。其中 Warby Parker 系列仅在美",
+          "source": "IT之家",
+          "date": "2026-12-10",
+          "dateLabel": "12月10日",
+          "tags": [
+            "model",
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/040/182.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/11a735c7-171c-400e-a8cc-4d74f7722ef5.jpg?x-bce-process=image/format,f_auto",
+          "color": "#d97706"
+        },
+        {
+          "id": "ae7b22c75b86",
+          "title": "亚马逊计划 2027 年起推出新款移动设备，搭载 Alexa",
+          "desc": "IT之家 12 月 10 日消息，亚马逊设备与 Alexa 部门负责人帕诺斯 · 帕奈（Panos Panay）近日向彭博社透露，公司计划从 2027 年起推出一系列由 Alexa 驱动的新款移动设备。帕奈透露，亚马逊正在开发多种类型的便携式硬件，满足不同用户喜好。这类设备将以 Alexa+ AI 助手为基础，将 AI 的推理能力和任务执行能力带到移动设备。帕奈预计，2027 年至 2029 年期",
+          "source": "IT之家",
+          "date": "2026-12-10",
+          "dateLabel": "12月10日",
+          "tags": [
+            "research",
+            "business",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/040/179.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/175b189f-0e0f-4c68-94af-770decc92693.png",
+          "color": "#d97706"
+        }
+      ]
+    },
+    {
       "date": "2026-12-09",
       "dateLabel": "12月9日",
       "id": "d09",
       "items": [
+        {
+          "id": "736f2cf7ebe1",
+          "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
+          "desc": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。",
+          "source": "量子位",
+          "date": "2026-12-09",
+          "dateLabel": "12月9日",
+          "tags": [
+            "research",
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/516225.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "6efa87dfff2f",
+          "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+          "desc": "白菜价满血MiniMax H3",
+          "source": "量子位",
+          "date": "2026-12-09",
+          "dateLabel": "12月9日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/516214.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
         {
           "id": "7bb75c34f3df",
           "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
@@ -92,37 +248,6 @@
             "business"
           ],
           "url": "https://www.qbitai.com/2026/12/516116.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "7ff94b0f93ea",
-          "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
-          "desc": "MEET2027智能未来大会",
-          "source": "量子位",
-          "date": "2026-12-09",
-          "dateLabel": "12月9日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/12/516096.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "3fcb44205f7c",
-          "title": "千问创作上线HappyWan，首次生成限时免费",
-          "desc": "千问创作首发上线阿里新一代视频生成大模型HappyWan",
-          "source": "量子位",
-          "date": "2026-12-09",
-          "dateLabel": "12月9日",
-          "tags": [
-            "model",
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/12/516091.html",
           "image": "",
           "color": "#7c3aed"
         }
@@ -2748,41 +2873,6 @@
           "color": "#7c3aed"
         }
       ]
-    },
-    {
-      "date": "2026-11-06",
-      "dateLabel": "11月6日",
-      "id": "d06",
-      "items": [
-        {
-          "id": "d7c7bb323505",
-          "title": "A\\三大内部模型曝光！领先Opus5.5三个月，RSI缩短80%实验时间",
-          "desc": "Dario刚喊减速…",
-          "source": "量子位",
-          "date": "2026-11-06",
-          "dateLabel": "11月6日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/11/508184.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "14fb21ccc3f2",
-          "title": "为什么每个 Personal Agent 背后，都必须配备一台“云电脑”？",
-          "desc": "PPIO 沙箱，把“云电脑”做成开箱即用的 API",
-          "source": "量子位",
-          "date": "2026-11-06",
-          "dateLabel": "11月6日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/11/508174.html",
-          "image": "",
-          "color": "#7c3aed"
-        }
-      ]
     }
   ],
   "sourcesData": [
@@ -2808,6 +2898,6 @@
       "region": "cn"
     }
   ],
-  "updateTime": "2026-12-09 22:15",
-  "totalNews": 174
+  "updateTime": "2026-12-11 00:20",
+  "totalNews": 180
 }
