@@ -1,131 +1,193 @@
 {
   "newsData": [
     {
+      "date": "2026-12-13",
+      "dateLabel": "12月13日",
+      "id": "d13",
+      "items": [
+        {
+          "id": "1259c2ceb447",
+          "title": "货不对板：高中生花 3286 元买“i9 级处理器”电脑、使用卡顿严重，法院判决商家全额退款并赔偿",
+          "desc": "IT之家 12 月 13 日消息，据四川广安市司法局官方公众号“法治广安”，近日，广安市前锋区人民法院审结一起信息网络买卖合同纠纷案。商家用“i9 级”“促销升级”等模糊表述诱导消费者下单，买家收货后才发现，宣传中的“高配”变成了十年前的服务器芯片和另一品牌的显卡。2025 年 5 月，高中生小付（化名）在某电商平台一家店铺下单购买了一台组装台式电脑。商品标题写得很诱人：“i9 级处理器”“RTX",
+          "source": "IT之家",
+          "date": "2026-12-13",
+          "dateLabel": "12月13日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/041/254.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/f09f1696-71dd-4892-a376-9af975219a21.jpg?x-bce-process=image/watermark,text_QUnnlJ_miJA,type_RlpMYW5UaW5nSGVpU0JHQg==,size_28,color_ffffffdd,skw_1,skc_00000051,g_7,blr_50,bls_50,x_11,y_11",
+          "color": "#d97706"
+        },
+        {
+          "id": "7dd4286f4faf",
+          "title": "微软 AI 产品负责人之一 Bustamante 给 React 判死刑：明年智能体会让世界 Rust、Solid 化",
+          "desc": "IT之家 12 月 13 日消息，据 Windows Latest 今日报道，微软 Outlook 与 Copilot 应用内 AI 信息流的产品负责人尼古拉斯・布斯塔曼特（Nicolas Bustamante）12 月 12 日在 X 上写道“RIP React（2013-2026）”，断言明年起智能体会改写人类写过的所有软件，Solid 将接手，2027 年将是世界被 Rust 化与 Soli",
+          "source": "IT之家",
+          "date": "2026-12-13",
+          "dateLabel": "12月13日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/041/245.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/c91be0ff-0803-4dc0-9062-ac328ad23d47.jpg",
+          "color": "#d97706"
+        },
+        {
+          "id": "73d4b854218c",
+          "title": "消息称小米 18 Fold 中折叠手机销量约 13.05 万台",
+          "desc": "IT之家 12 月 13 日消息，据长期关注国内手机市场份额的数码博主 @RD观测 透露，截至 2026 年第 48 周（11 月 23 日-11 月 29 日），小米 18 Fold 中折叠手机销量约 13.05 万台。IT之家了解到，小米 18 Fold 中折叠手机发布于 9 月 7 日，首发玄戒 O3 芯片，配备 5.38″ 外屏 +7.58″ 内屏，并后置徕卡专业三摄，最新售价 11999",
+          "source": "IT之家",
+          "date": "2026-12-13",
+          "dateLabel": "12月13日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/041/228.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/6c977ce5-c22d-4cbb-8dbd-9425451e66e2.png",
+          "color": "#d97706"
+        },
+        {
+          "id": "cb9b49d1605c",
+          "title": "Unicode 联盟从微软接手 OpenType 规范，将于 2027 年完成移交",
+          "desc": "IT之家 12 月 13 日消息，当地时间 12 月 10 日，微软与 Unicode 联盟宣布，双方已达成协议，微软将 OpenType 规范的管理权移交给 Unicode 联盟，移交工作将于 2027 年完成。OpenType 是一种字体格式，由微软和 Adobe 联合开发，是苹果公司 TrueType 字体格式的扩展。OpenType 的首个版本于 1997 年发布，OpenType 字体格",
+          "source": "IT之家",
+          "date": "2026-12-13",
+          "dateLabel": "12月13日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/041/226.htm",
+          "image": "",
+          "color": "#d97706"
+        },
+        {
+          "id": "1a7820db20fa",
+          "title": "金山办公 CEO 章庆元：员工用 AI 写 PPT 对企业的价值并不大",
+          "desc": "IT之家 12 月 13 日消息，据睿见 Economy 消息，第二十四届《中国企业家》影响力企业家年会于 12 月 11 日-13 日在北京举行，金山办公 CEO 章庆元出席并演讲。IT之家从原报道获悉，章庆元表示，AI 其实已经发展了很多年，很多用户和企业也都开始在内部投入、使用 AI 产品。但他发现一个问题：员工个人用 AI 用得很开心，企业用下来，感觉却跟每个员工的个体体验不一样。这名 C",
+          "source": "IT之家",
+          "date": "2026-12-13",
+          "dateLabel": "12月13日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/041/225.htm",
+          "image": "",
+          "color": "#d97706"
+        },
+        {
+          "id": "797af3036139",
+          "title": "LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造",
+          "desc": "IT之家 12 月 13 日消息，LG Display 昨日宣布，公司将于明年 1 月在美国拉斯维加斯的 CES 2027 展会上，展示全球首款专为人形机器人打造的 Real-Face Display（真实面孔显示屏），同步展示新一代显示解决方案，旨在“重新定义未来移动出行体验”。IT之家从官方新闻稿获悉，这款机器人显示屏能够呈现自然、接近人类的外观以及逼真的面部表情，减少机器人的恐怖谷效应。该产",
+          "source": "IT之家",
+          "date": "2026-12-13",
+          "dateLabel": "12月13日",
+          "tags": [
+            "research",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/041/194.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/623398ba-c7d5-4f11-8184-dd2fb61ef5bb.png",
+          "color": "#d97706"
+        },
+        {
+          "id": "d30e66555837",
+          "title": "补贴到手价约 1439.1 元：铁威马 F2-213 两盘位 NAS 开售，RK3576 八核处理器",
+          "desc": "IT之家 12 月 13 日消息，铁威马 F2-213 两盘位 NAS 现已在京东开售，补贴到手价约 1439.1 元。该产品采用八核处理器，最高可扩容至 64TB。据介绍，该产品具备两个 SATA 盘位，总容量可达 64TB，可存储 1500 万张高清照片或 2 万部电影。搭载 RK3576 八核心 SoC，拥有 6TOPS NPU，配备 2.5G 网络接口。同时，该产品提供本地 AI 相册管理",
+          "source": "IT之家",
+          "date": "2026-12-13",
+          "dateLabel": "12月13日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/041/191.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/ccd1499d-8e1f-471b-957c-f2476ad81bd4.jpg",
+          "color": "#d97706"
+        },
+        {
+          "id": "6ff091d027ce",
+          "title": "仙工智能叶杨笙：具身智能不等“ChatGPT 时刻”，先把机器人放进真实场景",
+          "desc": "IT之家 12 月 13 日消息，在 GEIA 中国具身智能与人形机器人创新周上，仙工智能联合创始人叶杨笙在具身智能模型与数据论坛，发表主题演讲《加速场景部署，不再等待具身智能的 ChatGPT 时刻》。IT之家注：“ChatGPT 时刻”原指 2022 年 11 月底 ChatGPT 发布后带来的爆发式突破，如今常用来比喻某个 AI 细分赛道从技术探索跨入规模化应用的关键拐点。据介绍，过去几年，",
+          "source": "IT之家",
+          "date": "2026-12-13",
+          "dateLabel": "12月13日",
+          "tags": [
+            "model",
+            "research",
+            "business",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/041/190.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/9c6c8d5b-fe86-4933-b289-0fff980fcbb4.jpg",
+          "color": "#d97706"
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "dateLabel": "12月12日",
       "id": "d12",
       "items": [
         {
-          "id": "0d3539c82ab5",
-          "title": "微软停止向 Win10 用户推送 Microsoft 365 新功能，并计划回滚至 2608 版",
-          "desc": "IT之家 12 月 12 日消息，微软计划将部分运行 Windows 10、Windows Server 2019 和 Windows Server 2022 的设备上的 Microsoft 365 Apps 回滚至 2608 版。该版本是微软针对上述操作系统提供功能更新的最后一个版本，此后将不再获得新功能，但仍会继续接收安全更新。根据微软发布的 Microsoft 365 管理中心通知，部分设备",
-          "source": "IT之家",
-          "date": "2026-12-12",
-          "dateLabel": "12月12日",
-          "tags": [
-            "business",
-            "policy"
-          ],
-          "url": "https://www.ithome.com/1/041/048.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/5be6e99b-3b6b-4910-9586-fb495e137013.png",
-          "color": "#d97706"
-        },
-        {
-          "id": "624f664de1d5",
-          "title": "消息称特斯拉 20 万美元年薪挖角三星工程师，底薪高出近 70%",
-          "desc": "IT之家 12 月 12 日消息，据韩媒《每日经济新闻》12 月 10 日报道，三星电子美国得州奥斯汀、泰勒工厂正面临资深工程师流失，特斯拉、台积电及多家 AI 数据中心运营商正在高薪挖角。报道称，一名拥有 5 年工作经验的三星工程师于 11 月跳槽特斯拉，获得 20 万美元（IT之家注：现汇率约合 133.8 万元人民币）基本年薪及股票期权。三星泰勒工厂同等资历工程师基本年薪约 12 万美元（现",
-          "source": "IT之家",
+          "id": "ba3a8b9beecb",
+          "title": "Qwen-SVG离大谱，连声音都能Coding了",
+          "desc": "纯代码Coding出有声视频",
+          "source": "量子位",
           "date": "2026-12-12",
           "dateLabel": "12月12日",
           "tags": [
             "business"
           ],
-          "url": "https://www.ithome.com/1/041/045.htm",
+          "url": "https://www.qbitai.com/2026/12/516721.html",
           "image": "",
-          "color": "#d97706"
+          "color": "#7c3aed"
         },
         {
-          "id": "dd7758704281",
-          "title": "华为张熙伟：明年国内大模型加速迈向 10T 级规模，昇腾会进一步提升软件生态易用性、支撑下一代模型预训练",
-          "desc": "IT之家 12 月 12 日现场消息，以“AI 新时代共建新生态”为主题的 2026 昇腾开源软件大会，今日在北京中关村国际创新中心举办。大会现场，华为副总裁、计算产品线总裁张熙伟发表致辞。他表示，AI 产业的发展充满想象和机遇，向上的高度源于向下的积累，昇腾将进一步与产业界深入实践交流，为开发者带来成就、为伙伴带来增长、为客户带来价值。IT之家在现场获悉，过去一年，越来越多客户和伙伴基于昇腾原生",
-          "source": "IT之家",
+          "id": "5fff07b614a3",
+          "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+          "desc": "机器人必须及时应对变化",
+          "source": "量子位",
           "date": "2026-12-12",
           "dateLabel": "12月12日",
           "tags": [
             "model",
-            "research",
-            "business",
-            "cn"
+            "research"
           ],
-          "url": "https://www.ithome.com/1/041/040.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/9005d85b-d60e-4fb6-9a1d-405ef49344ac.jpg?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
-        },
-        {
-          "id": "43953e62984f",
-          "title": "DeepSeek Harness 0.3.0 首个候选版本发布：支持 QQ、Telegram、飞书等插件，前端升级至 React 19",
-          "desc": "IT之家 12 月 12 日消息，DeepSeek Harness 0.3.0-rc.1 版本今日正式发布。作为 0.3.0 系列的首个候选版本，本次更新汇总了自 v0.2.2-rc.5 以来的主要变化，涉及新功能、交互体验、问题修复及开发者接口调整。新版本新增代码审阅页面，可集中查看和处理与用户相关的 PR，并在页面内与智能体协作审阅；同时加入 MCP 和 CLI 连接器管理能力，提供 Line",
-          "source": "IT之家",
-          "date": "2026-12-12",
-          "dateLabel": "12月12日",
-          "tags": [
-            "model",
-            "business",
-            "cn"
-          ],
-          "url": "https://www.ithome.com/1/041/036.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/c4231369-a151-4e72-804f-109b5d2d7801.jpg",
-          "color": "#d97706"
-        },
-        {
-          "id": "053d236b9053",
-          "title": "海康威视：终止分拆控股子公司海康机器人上市",
-          "desc": "IT之家 12 月 12 日消息，海康威视 12 月 11 日晚间公告称，公司董事会审议通过议案，同意终止分拆所属控股子公司杭州海康机器人股份有限公司至深交所创业板上市并撤回相关上市申请文件。公司承诺自公告披露之日起一个月内，不再筹划重大资产重组事项 (含分拆上市)。IT之家注意到，海康威视筹划海康机器人分拆上市已久。公告显示，2021 年 12 月，海康威视董事会同意授权公司经营层启动分拆海康机",
-          "source": "IT之家",
-          "date": "2026-12-12",
-          "dateLabel": "12月12日",
-          "tags": [
-            "research",
-            "business",
-            "cn"
-          ],
-          "url": "https://www.ithome.com/1/041/035.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/52a8f188-3bc0-4619-95a2-e8d1174fdc18.jpg?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
-        },
-        {
-          "id": "481491e95b5a",
-          "title": "井贤栋：蚂蚁集团将在 AI 时代加大在港战略投入",
-          "desc": "IT之家 12 月 12 日消息，据新华社报道，12 月 12 日，蚂蚁集团董事长井贤栋在香港举行的 ATEC2026 科技精英赛总决赛上致辞表示，蚂蚁集团将在 AI 时代加大在港战略投入，围绕 AI 科研、AI 应用等领域开展探索，参与香港人工智能产业生态建设。井贤栋表示，香港拥有全球领先的金融体系、一流的科创氛围和具有全球视野的人才，又与大湾区深度联动。科研成果有机会在丰富的产业场景中接受检验",
-          "source": "IT之家",
-          "date": "2026-12-12",
-          "dateLabel": "12月12日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.ithome.com/1/041/034.htm",
+          "url": "https://www.qbitai.com/2026/12/516713.html",
           "image": "",
-          "color": "#d97706"
+          "color": "#7c3aed"
         },
         {
-          "id": "b2e1635057f9",
-          "title": "惠普发布 Z2 Mini G3a 迷你工作站：最高搭载 AMD 锐龙 AI Max+ PRO 495、192GB 内存",
-          "desc": "IT之家 12 月 12 日消息，惠普本周新推出了一款 Z2 Mini G3a 迷你工作站，采用 AMD 锐龙 AI Max PRO 400 系列处理器平台，最高可选锐龙 AI Max+ PRO 495 处理器，并提供最高 192GB LPDDR5X 统一内存，面向专业 3D 设计、渲染以及本地 AI 模型运行等工作负载。这款新机预计将于 2027 年 2 月在惠普官网开售，目前官方尚未公布具体售",
-          "source": "IT之家",
-          "date": "2026-12-12",
-          "dateLabel": "12月12日",
-          "tags": [
-            "model",
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/041/033.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/6086d6c3-ffd5-4e18-838d-8577fbf07748.jpg",
-          "color": "#d97706"
-        },
-        {
-          "id": "57451a2bd68d",
-          "title": "工程师让 AI 接管账号 48 小时：交友匹配 49 次，仅两名女性识破",
-          "desc": "IT之家 12 月 12 日消息，据《商业内幕》今日报道，爱尔兰都柏林一名科技公司软件工程师 Maahir Sharma 让 AI 智能体接管自己的 Hinge 交友软件账号连续 48 小时，期间由 AI 自动浏览用户资料、选择匹配对象并发送消息，最终成功获得 49 次匹配，向 20 多名女性发出约会邀请，其中 6 人同意赴约。不过，这场实验也暴露出 AI 代聊的问题：有两名女性直接指出其聊天方式",
-          "source": "IT之家",
+          "id": "a167546a5318",
+          "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+          "desc": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+          "source": "量子位",
           "date": "2026-12-12",
           "dateLabel": "12月12日",
           "tags": [
             "business"
           ],
-          "url": "https://www.ithome.com/1/041/023.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/320ff690-9b5a-4bee-ac97-7dee892959ed.jpg",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2026/12/516705.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "c50150c9ddbd",
+          "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+          "desc": "把自家生态整闭环了…",
+          "source": "量子位",
+          "date": "2026-12-12",
+          "dateLabel": "12月12日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/516677.html",
+          "image": "",
+          "color": "#7c3aed"
         }
       ]
     },
@@ -219,35 +281,6 @@
             "business"
           ],
           "url": "https://www.qbitai.com/2026/12/516523.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "83cc315fcc5d",
-          "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
-          "desc": "接入1.5万插件",
-          "source": "量子位",
-          "date": "2026-12-11",
-          "dateLabel": "12月11日",
-          "tags": [
-            "model",
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/12/516515.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "f7907a2f00d8",
-          "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
-          "desc": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域",
-          "source": "量子位",
-          "date": "2026-12-11",
-          "dateLabel": "12月11日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/12/516501.html",
           "image": "",
           "color": "#7c3aed"
         }
@@ -2859,27 +2892,6 @@
           "color": "#7c3aed"
         }
       ]
-    },
-    {
-      "date": "2026-11-09",
-      "dateLabel": "11月9日",
-      "id": "d09",
-      "items": [
-        {
-          "id": "0d21828ef8e8",
-          "title": "中大本科生反AI逆向项目火了！让黑客Token账单原地暴涨300倍",
-          "desc": "投毒 → 耗尽预算 → 诱导误判",
-          "source": "量子位",
-          "date": "2026-11-09",
-          "dateLabel": "11月9日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/11/508787.html",
-          "image": "",
-          "color": "#7c3aed"
-        }
-      ]
     }
   ],
   "sourcesData": [
@@ -2905,6 +2917,6 @@
       "region": "cn"
     }
   ],
-  "updateTime": "2026-12-13 00:28",
-  "totalNews": 180
+  "updateTime": "2026-12-13 23:31",
+  "totalNews": 181
 }
