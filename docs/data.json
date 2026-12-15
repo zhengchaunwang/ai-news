@@ -1,6 +1,133 @@
 {
   "newsData": [
     {
+      "date": "2026-12-15",
+      "dateLabel": "12月15日",
+      "id": "d15",
+      "items": [
+        {
+          "id": "20caaf74d48d",
+          "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+          "desc": "商汤SenseNova 6.9 Flash",
+          "source": "量子位",
+          "date": "2026-12-15",
+          "dateLabel": "12月15日",
+          "tags": [
+            "model",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/517454.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "b9940ecb830c",
+          "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+          "desc": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
+          "source": "量子位",
+          "date": "2026-12-15",
+          "dateLabel": "12月15日",
+          "tags": [
+            "research"
+          ],
+          "url": "https://www.qbitai.com/2026/12/517395.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "8bf1ac5e8d63",
+          "title": "国产超节点，“旗舰”来了！",
+          "desc": "单柜192卡全互连",
+          "source": "量子位",
+          "date": "2026-12-15",
+          "dateLabel": "12月15日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/517388.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "25444e659651",
+          "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
+          "desc": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
+          "source": "量子位",
+          "date": "2026-12-15",
+          "dateLabel": "12月15日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/517377.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "bb97bdfd4460",
+          "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
+          "desc": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
+          "source": "量子位",
+          "date": "2026-12-15",
+          "dateLabel": "12月15日",
+          "tags": [
+            "research",
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/517350.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "3b0cae5dc205",
+          "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
+          "desc": "真机闭环决策迈入亚秒级",
+          "source": "量子位",
+          "date": "2026-12-15",
+          "dateLabel": "12月15日",
+          "tags": [
+            "model",
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/517336.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "0044a592d14c",
+          "title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
+          "desc": "刚官宣超亿元融资就交卷",
+          "source": "量子位",
+          "date": "2026-12-15",
+          "dateLabel": "12月15日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/517316.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "9b78eafc12f0",
+          "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
+          "desc": "给出AI走出手机的新方向",
+          "source": "量子位",
+          "date": "2026-12-15",
+          "dateLabel": "12月15日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/517305.html",
+          "image": "",
+          "color": "#7c3aed"
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "dateLabel": "12月14日",
       "id": "d14",
@@ -2897,29 +3024,6 @@
           "color": "#7c3aed"
         }
       ]
-    },
-    {
-      "date": "2026-11-11",
-      "dateLabel": "11月11日",
-      "id": "d11",
-      "items": [
-        {
-          "id": "e57dea39fa3b",
-          "title": "纯代码造《后室》，116秒切20种画风！文心新模型玩嗨了",
-          "desc": "模型即将开源",
-          "source": "量子位",
-          "date": "2026-11-11",
-          "dateLabel": "11月11日",
-          "tags": [
-            "model",
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/509224.html",
-          "image": "",
-          "color": "#7c3aed"
-        }
-      ]
     }
   ],
   "sourcesData": [
@@ -2945,6 +3049,6 @@
       "region": "cn"
     }
   ],
-  "updateTime": "2026-12-15 00:51",
-  "totalNews": 183
+  "updateTime": "2026-12-16 05:11",
+  "totalNews": 190
 }
