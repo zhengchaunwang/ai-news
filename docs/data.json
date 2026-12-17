@@ -1,130 +1,249 @@
 {
   "newsData": [
     {
+      "date": "2026-12-17",
+      "dateLabel": "12月17日",
+      "id": "d17",
+      "items": [
+        {
+          "id": "bd6c33351941",
+          "title": "报告称红果短剧 11 月日活达 2.24 亿，人均单日使用时长接近 3 小时",
+          "desc": "IT之家 12 月 17 日消息，中金公司今日发布《AI 应用参考（8）：AI 短剧》报告，分析 AI 短剧行业现状、竞争及发展空间。数据显示，红果平台在 11 月的日活跃用户（DAU）达到了惊人的 2.24 亿，用户人均单日使用时长高达 173 分钟，持续高于抖音、B站、微信和小红书。在此基础上，字节通过 Seedance 和即梦提供制作工具、番茄承接 IP 供给，并由抖音和红果完成内容分发与商",
+          "source": "IT之家",
+          "date": "2026-12-17",
+          "dateLabel": "12月17日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/043/507.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/7/2d2b6759-93ce-40b7-ad3d-2c5b41018057.png",
+          "color": "#d97706"
+        },
+        {
+          "id": "31b72943c800",
+          "title": "“AI 阴谋论”席卷硅谷：多人囤积物资、修建避难所以备“末日”",
+          "desc": "IT之家 12 月 17 日消息，随着 AI 技术快速发展，美国硅谷部分 AI 从业者正开始为可能出现的“AI 末日”做准备，上到超级富豪，下到普通企业员工都有涉及。据《The Information》12 月 12 日报道，一名前 OpenAI 研究员花费 15 万美元（IT之家注：现汇率约合 100.7 万元人民币）购买了一座废弃矿井，计划将其改造成能够抵御极端情况的避难所，以应对未来机器人变",
+          "source": "IT之家",
+          "date": "2026-12-17",
+          "dateLabel": "12月17日",
+          "tags": [
+            "research"
+          ],
+          "url": "https://www.ithome.com/1/043/506.htm",
+          "image": "",
+          "color": "#d97706"
+        },
+        {
+          "id": "5f6c10d0329a",
+          "title": "新王诞生：Meta 视频生成模型 Muse Video 2 登顶多项评测榜单",
+          "desc": "IT之家 12 月 17 日消息，当地时间 16 日，Meta 正式发布 Muse Video 2 和 Muse Image 2 两款模型，图像、视频生成及编辑能力均得到大幅增强。Muse Video 2 支持生成 4 至 30 秒的 720p 视频，并能同步生成对白、音效等音频内容。相比之下，谷歌最近推出的 Gemini Omni 1.2 Flash 单次请求最多只能生成 15 秒视频。Muse",
+          "source": "IT之家",
+          "date": "2026-12-17",
+          "dateLabel": "12月17日",
+          "tags": [
+            "model",
+            "research",
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/043/500.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/18c3d06d-023f-4e7f-97b5-5065c7c81fea.png",
+          "color": "#d97706"
+        },
+        {
+          "id": "e06a3f97c35e",
+          "title": "对标谷歌、苹果，Anthropic 推出 Claude 一键登录功能",
+          "desc": "IT之家 12 月 17 日消息，Anthropic 今天宣布推出“使用 Claude 登录”（Signing in with Claude）功能，让用户直接使用 Claude 账号注册或登录第三方网站、应用或插件，首批支持 22 款插件。IT之家了解到，这项功能类似“使用 Google 登录”或“使用 Apple 登录”等产品，可以减少重复注册账号、设置密码等操作。该功能目前处于测试阶段，适用于",
+          "source": "IT之家",
+          "date": "2026-12-17",
+          "dateLabel": "12月17日",
+          "tags": [
+            "model"
+          ],
+          "url": "https://www.ithome.com/1/043/490.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/2958b21d-d10f-4367-a98e-54f3f6bff6cb.png",
+          "color": "#d97706"
+        },
+        {
+          "id": "23af3686fe90",
+          "title": "OpenAI 高管定调 2027：AI 智能体进入“精简之年”",
+          "desc": "IT之家 12 月 17 日消息，随着 AI 智能体（AI agents）的热度不断攀升，整个行业为这项技术的发展定下了一个宽泛的年度主题：从“概念构思之年”、“实验之年”、“部署之年”，到最近“真正能够处理现实任务之年”。OpenAI 核心产品与平台负责人 Thibault Sottiaux 将明年定义为“精简之年”：尽可能让人们简便地使用智能体 AI。尽管公众对 AI 的担忧依然存在，但 Op",
+          "source": "IT之家",
+          "date": "2026-12-17",
+          "dateLabel": "12月17日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/043/489.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/2/8ad2304d-c61b-4004-9483-e1a55ca43342.png?x-bce-process=image/format,f_auto",
+          "color": "#d97706"
+        },
+        {
+          "id": "d6945743ae8d",
+          "title": "Win11 更新卡在 99% 报错：微软已启用自动修复，24H2、25H2、26H2 受影响",
+          "desc": "IT之家 12 月 17 日消息，微软更新了 KB5135566 官方页面，确认部分 Win11 设备在安装 2026 年 12 月安全更新时，确实存在进度达到 99% 后报错（0x800f081f）的问题。微软表示，这一问题可能与此前安装的 10 月可选预览更新 KB5127936 有关，并于当地时间 12 月 16 日将该问题的状态从“正在调查”调整为“已缓解”。根据微软官方说明，受影响的系统",
+          "source": "IT之家",
+          "date": "2026-12-17",
+          "dateLabel": "12月17日",
+          "tags": [
+            "policy"
+          ],
+          "url": "https://www.ithome.com/1/043/483.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/d0f87ed7-0e2c-48cd-86a2-a849fa0581e6.png?x-bce-process=image/format,f_auto",
+          "color": "#d97706"
+        },
+        {
+          "id": "350f96329cde",
+          "title": "谷歌 Waymo 无人驾驶里程达 5.46 亿公里，重伤事故较人类低 95%",
+          "desc": "IT之家 12 月 17 日消息，谷歌母公司 Alphabet 旗下自动驾驶子公司 Waymo 于 12 月 16 日公布最新安全数据，截至 2026 年 9 月，其无人驾驶累计里程已达 3.391 亿英里（IT之家注：约 5.46 亿公里），重伤事故较人类低 95%。IT之家注：Waymo 的事故数据来自向美国国家公路交通安全管理局（NHTSA）上报的记录，人类基准来自州警方事故记录和行驶里程数",
+          "source": "IT之家",
+          "date": "2026-12-17",
+          "dateLabel": "12月17日",
+          "tags": [
+            "research",
+            "policy"
+          ],
+          "url": "https://www.ithome.com/1/043/448.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/2e9f8be9-5ff1-44b8-8575-a00d665de175.png?x-bce-process=image/format,f_auto",
+          "color": "#d97706"
+        },
+        {
+          "id": "aff165764140",
+          "title": "韩国初创公司 Scouter Lab 推出“AI 镜片”：夹在普通眼镜上即可显示翻译、导航",
+          "desc": "IT之家 12 月 17 日消息，韩国初创公司 Scouter Lab 将在明年 1 月的 CES 2027 上演示一款重 23.5g 的夹片式 AI 显示器，夹在有度数的眼镜上就能显示实时译文、字幕和导航指引。原型机采用透明屏幕，没有摄像头，用户轻声耳语也能操控。只要镜架适配，佩戴者就能直接夹上使用，无须更换镜片。Scouter 配备一块分辨率为 600×400 的透明屏幕，用于显示文字和图形。",
+          "source": "IT之家",
+          "date": "2026-12-17",
+          "dateLabel": "12月17日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/043/447.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/21dd54a3-7a4f-4573-8e2b-d802f19c3a00.png?x-bce-process=image/format,f_auto",
+          "color": "#d97706"
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "dateLabel": "12月16日",
       "id": "d16",
       "items": [
         {
-          "id": "7bfda4da05b9",
-          "title": "JetBrains 宣布转向 AI 智能体开发模式，推出全新开发环境 Focus 及 IDE CLI 计划",
-          "desc": "IT之家 12 月 16 日消息，JetBrains 于当地时间 12 月 15 日发布博客，宣布将重新定义传统集成开发环境（IDE），逐步转向以 AI 编程智能体为核心的软件开发模式，并推出全新开发环境 JetBrains Focus。JetBrains 表示，未来 IDE 不再只是集成代码编辑器、编译器和调试器的桌面软件，而是将开发者、AI 智能体和代码智能能力整合在一起，让开发者能够在不同环",
-          "source": "IT之家",
+          "id": "14fd671d6dcd",
+          "title": "李连杰，已经在用Seedance 2.6了！",
+          "desc": "用上了5年前的芯片",
+          "source": "量子位",
           "date": "2026-12-16",
           "dateLabel": "12月16日",
           "tags": [
             "business"
           ],
-          "url": "https://www.ithome.com/1/043/131.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/6a843814-36bc-42af-802e-6224f110fefd.jpg",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2026/12/517567.html",
+          "image": "",
+          "color": "#7c3aed"
         },
         {
-          "id": "bda9c7ac4256",
-          "title": "单请求 1321 Token/s，清程极智首发华为昇腾 950DT + DeepSeek-V4.1-Flash 超高速推理方案",
-          "desc": "IT之家 12 月 16 日消息，华为昇腾官方今日宣布，清程极智联合昇腾发布基于昇腾 950DT 的 DeepSeek 超高速推理方案。该方案在一台搭载 8 张昇腾 950DT 加速卡的服务器上部署 DeepSeek-V4.1-Flash 大模型，面向单用户单请求提供推理服务。清程极智称，在文本生成场景下输出速度最高可达 1321 Token/s，在面向智能体任务的 AgentX 测试中平均输出速",
-          "source": "IT之家",
+          "id": "1395779da90e",
+          "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+          "desc": "早4个月的RabbitVis：能拆122层，还省一半钱",
+          "source": "量子位",
+          "date": "2026-12-16",
+          "dateLabel": "12月16日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/517585.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "b206e4b5e81a",
+          "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+          "desc": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
+          "source": "量子位",
+          "date": "2026-12-16",
+          "dateLabel": "12月16日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/517538.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "cfe9a71dc380",
+          "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+          "desc": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
+          "source": "量子位",
+          "date": "2026-12-16",
+          "dateLabel": "12月16日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/517531.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "cf6e6ab9b661",
+          "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+          "desc": "多场景交互AI硬件解决方案发布",
+          "source": "量子位",
+          "date": "2026-12-16",
+          "dateLabel": "12月16日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/517527.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "c5dbcf4a32c2",
+          "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+          "desc": "怎么开的？没准你也能自己搓一个",
+          "source": "量子位",
+          "date": "2026-12-16",
+          "dateLabel": "12月16日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/517519.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "9a7b49e59e28",
+          "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+          "desc": "“每瓦吞吐量就是收入。”",
+          "source": "量子位",
           "date": "2026-12-16",
           "dateLabel": "12月16日",
           "tags": [
             "model",
             "research",
-            "business",
-            "cn"
-          ],
-          "url": "https://www.ithome.com/1/043/130.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/ca1df4ba-7cea-4c2c-81aa-c8dd03869b8c.jpg?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
-        },
-        {
-          "id": "ecb0e8b574fc",
-          "title": "美国四州联合起诉 OpenAI、Anthropic、谷歌等公司，要求暂缓新模型开发",
-          "desc": "IT之家 12 月 16 日消息，据 Axios 今日报道，美国四名州检察长联合提起联邦诉讼，指控多家 AI 企业明知其正在开发的产品存在安全隐患，仍持续推进相关技术研发，并要求法院暂时叫停新一代 AI 模型的训练和开发工作。此次诉讼由两名共和党籍和两名民主党籍州检察长共同发起，分别是罗得岛州检察长彼得・内罗尼亚（Peter Neronha）、新墨西哥州检察长劳尔・托雷斯（Raúl Torrez）",
-          "source": "IT之家",
-          "date": "2026-12-16",
-          "dateLabel": "12月16日",
-          "tags": [
-            "research",
-            "policy"
-          ],
-          "url": "https://www.ithome.com/1/043/119.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/80d74901-edf6-4873-8020-d622f58046b8.png",
-          "color": "#d97706"
-        },
-        {
-          "id": "83a9d059622b",
-          "title": "英特尔酷睿 Ultra 9 4970K BFC 搭载 Xe3 核显，频率相比 Arrow Lake 提升 55%",
-          "desc": "IT之家 12 月 16 日消息，英特尔下一代桌面处理器 Nova Lake-S 的集成显卡性能首次出现在 Geekbench 6 的 AI 基准测试数据库中。最新曝光的跑分结果显示，旗舰型号酷睿 Ultra 9 4970K BFC 拥有 16 个计算单元，最高频率达 3100 MHz，OpenCL 测试成绩仅为 13845 分。架构方面，该核显采用英特尔 Xe3 图形架构。与此前的 Xe-LPG",
-          "source": "IT之家",
-          "date": "2026-12-16",
-          "dateLabel": "12月16日",
-          "tags": [
-            "research"
-          ],
-          "url": "https://www.ithome.com/1/043/086.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/2cba8279-ff37-421a-8cb8-eb3debe95d70.jpg",
-          "color": "#d97706"
-        },
-        {
-          "id": "5e2b06be32bc",
-          "title": "GEEKOM 预览首款已知 AMD \"Medusa Point\" 迷你主机，采用 LPCAMM2 内存模组",
-          "desc": "IT之家 12 月 16 日消息，迷你主机制造商 GEEKOM（积核）预览了首款已知的搭载 AMD 下一代移动端处理器锐龙 (AI) 500 \"Medusa Point\" 的迷你主机 A10 Ultra。A10 Ultra 三维 147×118×46.3 (mm)，拥有金属机身，内置均热板 + 双风扇 80W 散热系统。其相当新颖地采用 LPDDR5X-8533 LPCAMM2 内存模组，兼具带宽",
-          "source": "IT之家",
-          "date": "2026-12-16",
-          "dateLabel": "12月16日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.ithome.com/1/043/079.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/2cdc6123-6f98-40d1-9699-c8206d2b463a.jpg",
-          "color": "#d97706"
-        },
-        {
-          "id": "71bee644e026",
-          "title": "全地形负载达 70kg、可翻越 1m 高台，云深处发布大型轮足机器人山猫 P50",
-          "desc": "IT之家 12 月 16 日消息，云深处今日发布大型轮足机器人山猫 P50，号称“抗得重、跑得快、冲得远”。据介绍，山猫 P50 全地形负载可达 70kg，一次可搭载多件装备，减少分批往返、提高作业效率。续航方面，山猫 P50 空载续航可达 40km，时长 6h；70kg 有效负载续航可达 30km，时长 4h。山猫 P50 极限速度超 10m/s，可攀爬阶高 25cm、坡高 45° 的工业楼梯，",
-          "source": "IT之家",
-          "date": "2026-12-16",
-          "dateLabel": "12月16日",
-          "tags": [
-            "research",
             "business"
           ],
-          "url": "https://www.ithome.com/1/043/078.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/13cf2acd-119b-40f9-8c5f-6107ecc146cf.jpg?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2026/12/517511.html",
+          "image": "",
+          "color": "#7c3aed"
         },
         {
-          "id": "4f00e16fcf7f",
-          "title": "意法扩大同亚马逊 AWS 合作：第二笔数十亿美元订单聚焦激光器",
-          "desc": "IT之家 12 月 16 日消息，STMicroelectronics（意法半导体）当地时间今日宣布进一步深化与 AWS（亚马逊云科技）的战略合作，两家企业签署了第二份价值数十亿美元的商业协议。根据新的协议，意法将为 AWS 开发和大规模供应用于 AI 数据中心光互连的磷化铟 (InP) 连续波激光器；意法还向 AWS 进一步授予 1,360 万股普通股的认股权证，初始行权价格为每股 40.796",
-          "source": "IT之家",
+          "id": "f251dc0c3fe0",
+          "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
+          "desc": "重塑算力分配",
+          "source": "量子位",
           "date": "2026-12-16",
           "dateLabel": "12月16日",
           "tags": [
-            "business",
-            "cn"
+            "model",
+            "business"
           ],
-          "url": "https://www.ithome.com/1/043/070.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/11/769b1f89-d9b8-428e-9478-207625b4f6de.jpg",
-          "color": "#d97706"
-        },
-        {
-          "id": "609b55d647bf",
-          "title": "寒武纪回应“网传大客户取消订单、芯片产能被减少”：目前公司经营、研发工作有序推进",
-          "desc": "IT之家 12 月 16 日消息，有投资者今日在互动平台向寒武纪提问，今日有各种小作文写公司，例如“专家调研称寒武纪等国产芯片多次测试预训练全部失败”“公司大客户取消了寒武纪的订单”“寒武纪芯片产能被减少”等等。希望公司能及时给予回应。寒武纪今日回应称，目前公司经营、研发工作有序推进。对于任何捏造、散布传播不实信息的行为，公司将保留追究相关人员法律责任的权利。据IT之家此前报道，寒武纪 2026 ",
-          "source": "IT之家",
-          "date": "2026-12-16",
-          "dateLabel": "12月16日",
-          "tags": [
-            "research",
-            "business",
-            "cn"
-          ],
-          "url": "https://www.ithome.com/1/043/068.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/108233ce-8ece-4f37-8d32-481ead4f5508.jpg",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2026/12/517503.html",
+          "image": "",
+          "color": "#7c3aed"
         }
       ]
     },
@@ -159,97 +278,6 @@
             "research"
           ],
           "url": "https://www.qbitai.com/2026/12/517395.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "8bf1ac5e8d63",
-          "title": "国产超节点，“旗舰”来了！",
-          "desc": "单柜192卡全互连",
-          "source": "量子位",
-          "date": "2026-12-15",
-          "dateLabel": "12月15日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/12/517388.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "25444e659651",
-          "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
-          "desc": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
-          "source": "量子位",
-          "date": "2026-12-15",
-          "dateLabel": "12月15日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/12/517377.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "bb97bdfd4460",
-          "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
-          "desc": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
-          "source": "量子位",
-          "date": "2026-12-15",
-          "dateLabel": "12月15日",
-          "tags": [
-            "research",
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/12/517350.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "3b0cae5dc205",
-          "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
-          "desc": "真机闭环决策迈入亚秒级",
-          "source": "量子位",
-          "date": "2026-12-15",
-          "dateLabel": "12月15日",
-          "tags": [
-            "model",
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/12/517336.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "0044a592d14c",
-          "title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
-          "desc": "刚官宣超亿元融资就交卷",
-          "source": "量子位",
-          "date": "2026-12-15",
-          "dateLabel": "12月15日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/12/517316.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "9b78eafc12f0",
-          "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
-          "desc": "给出AI走出手机的新方向",
-          "source": "量子位",
-          "date": "2026-12-15",
-          "dateLabel": "12月15日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/12/517305.html",
           "image": "",
           "color": "#7c3aed"
         }
@@ -2965,72 +2993,6 @@
           "color": "#7c3aed"
         }
       ]
-    },
-    {
-      "date": "2026-11-13",
-      "dateLabel": "11月13日",
-      "id": "d13",
-      "items": [
-        {
-          "id": "86caa6d6e976",
-          "title": "黄仁勋辞职，英伟达33年首换帅，市值蒸发超3万亿",
-          "desc": "一个时代结束了",
-          "source": "量子位",
-          "date": "2026-11-13",
-          "dateLabel": "11月13日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/11/509995.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "51618ce55bd6",
-          "title": "MEET2027含金量再加码：AI4S/量子计算/AI Infra…第二批嘉宾强势来袭！",
-          "desc": "12.9 北京，来MEET2027现场",
-          "source": "量子位",
-          "date": "2026-11-13",
-          "dateLabel": "11月13日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/509827.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "02ee0e3da3b7",
-          "title": "中国AI突破复杂肺癌诊疗！中美医疗圈集体坐不住了",
-          "desc": "250名国内顶尖三甲医院医生联合评测",
-          "source": "量子位",
-          "date": "2026-11-13",
-          "dateLabel": "11月13日",
-          "tags": [
-            "research",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/509796.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "7fd153d0e459",
-          "title": "比亚迪第1900万辆新能源汽车下线，科技新奢旗舰SUV方程豹钛9开启预订",
-          "desc": "比亚迪第1900万辆新能源汽车在西安工厂正式下线",
-          "source": "量子位",
-          "date": "2026-11-13",
-          "dateLabel": "11月13日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/509730.html",
-          "image": "",
-          "color": "#7c3aed"
-        }
-      ]
     }
   ],
   "sourcesData": [
@@ -3056,6 +3018,6 @@
       "region": "cn"
     }
   ],
-  "updateTime": "2026-12-16 21:10",
-  "totalNews": 190
+  "updateTime": "2026-12-17 16:02",
+  "totalNews": 188
 }
