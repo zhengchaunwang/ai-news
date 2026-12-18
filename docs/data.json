@@ -1,125 +1,256 @@
 {
   "newsData": [
     {
+      "date": "2026-12-18",
+      "dateLabel": "12月18日",
+      "id": "d18",
+      "items": [
+        {
+          "id": "322ab8d129a6",
+          "title": "特朗普调侃 Anthropic：五年做到两万亿美元，自己盖了一辈子楼不如鼓捣出一块破芯片来钱快",
+          "desc": "IT之家 12 月 18 日消息，据南华早报报道，美国总统唐纳德 · 特朗普（Donald Trump）于 12 月 14 日在美国佛罗里达州海湖庄园举行的 G20 晚宴上调侃了硅谷的亿万富翁们，特别提到 Anthropic CEO 达里奥 · 阿莫迪（Dario Amodei）以及 AI 热潮带来的巨额财富。特朗普将自己的房地产职业生涯与 AI 所带来的巨额财富进行了对比，表示 Anthropi",
+          "source": "IT之家",
+          "date": "2026-12-18",
+          "dateLabel": "12月18日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/044/070.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/73068640-a586-4049-9209-11e78feae87a.jpg",
+          "color": "#d97706"
+        },
+        {
+          "id": "0b3298d48400",
+          "title": "思特威车载 CMOS 图像传感器累计出货量突破 1 亿颗，部分产品实现全流程国产化",
+          "desc": "IT之家 12 月 18 日消息，思特威昨日宣布，截至 2026 年第四季度，思特威车载 CIS（IT之家注：CMOS 图像传感器）累计出货量正式突破 1 亿颗。思特威（上海）电子科技股份有限公司 SmartSens Technology 是一家从事 CMOS 图像传感器芯片产品研发、设计和销售的企业，总部设立于上海。官方表示，思特威车载（AT）系列已形成 1MP 至 8.3MP 分辨率的完整车规",
+          "source": "IT之家",
+          "date": "2026-12-18",
+          "dateLabel": "12月18日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/044/049.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/dbad37f0-e41e-4389-b7e1-9f9d14bba97a.jpg?x-bce-process=image/format,f_auto",
+          "color": "#d97706"
+        },
+        {
+          "id": "f5c8ffb0413e",
+          "title": "官方安全团队回应“AI 攻破安卓版微信”：已全量修复，请大家放心使用",
+          "desc": "IT之家 12 月 18 日消息，凤凰网财经今天（12 月 18 日）报道，针对安卓版微信漏洞，微信安全团队回应称在 10 月初收到报告，并快速完成全量修复，用户无需进行任何操作，请大家放心使用。多伦多大学公民实验室（The Citizen Lab）于 12 月 17 日发布深度安全研究报告，披露称商业间谍软件供应商 Candiru 借助 AI，针对安卓版微信（Wechat）客户端，开发了一套零点",
+          "source": "IT之家",
+          "date": "2026-12-18",
+          "dateLabel": "12月18日",
+          "tags": [
+            "research",
+            "business",
+            "policy"
+          ],
+          "url": "https://www.ithome.com/1/044/024.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/58c4ea41-4d4e-4607-a9a2-d861d1d6dce7.png",
+          "color": "#d97706"
+        },
+        {
+          "id": "f54b8f65d8ca",
+          "title": "中国石油发布能源化工具身智能大脑：无人实验室完成验证，样品瓶识别准确率达 98%",
+          "desc": "IT之家 12 月 18 日消息，据“中国石油报”公众号今日报道，中国石油数智研究院发布面向能源化工行业的具身智能大脑，并在无人实验室完成应用验证。从样品识别、容器抓取到定量移液、跨工位送检，机器人自主完成连续作业。官方介绍称，该具身智能大脑打破传统机器人依赖预设程序的局限，通过理解作业目标、推演动作后果、动态调整策略，让机器人不仅“看得懂、做得到”，更能“先思考、再行动”。据官方公布信息，数智研",
+          "source": "IT之家",
+          "date": "2026-12-18",
+          "dateLabel": "12月18日",
+          "tags": [
+            "research",
+            "business",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/044/013.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/5ce52335-e433-4737-a6db-a1102be96385.png",
+          "color": "#d97706"
+        },
+        {
+          "id": "02d95e2e178c",
+          "title": "美国六家连锁加油站面临集体诉讼：涉嫌共用 AI 软件操纵油价，令消费者多掏钱",
+          "desc": "IT之家 12 月 18 日消息，当地时间 17 日，据外媒 Carscoops 报道，美国六家连锁加油站运营商涉嫌利用同一款 AI 定价软件协调油价，导致消费者加油时多付钱。当地时间 11 月 25 日，美国宾夕法尼亚州联邦法院收到一份集体诉讼申请，Wawa、Speedway、Kwik Trip、EG America、Murphy Oil USA 和 QuickChek 六家加油站运营商与软件公",
+          "source": "IT之家",
+          "date": "2026-12-18",
+          "dateLabel": "12月18日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/044/011.htm",
+          "image": "",
+          "color": "#d97706"
+        },
+        {
+          "id": "39bb1cad6a63",
+          "title": "暴涨 85% 破 100 万副：集邦称 2026 中国 AR 眼镜狂揽全球 78% 出货份额",
+          "desc": "IT之家 12 月 18 日消息，集邦咨询 TrendForce 今天（12 月 18 日）发布博文，报告称受益于 AI 技术融合、轻量化设计及应用场景拓展，2026 年全球 AR 眼镜出货量将达 131 万台。IT之家注：该机构在 10 月报告中已提及该数据，而最新博文聚焦中国品牌，称中国品牌出货量将达 102 万台，同比增长 85%，占全球出货份额的 78%。细分到品牌方面，该机构称 Roki",
+          "source": "IT之家",
+          "date": "2026-12-18",
+          "dateLabel": "12月18日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/044/009.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/0ef6db06-2a55-4a88-96cc-66e506f0f309.png?x-bce-process=image/format,f_auto",
+          "color": "#d97706"
+        },
+        {
+          "id": "8ed8e2c5526d",
+          "title": "《自然》杂志 2027 展望：探测器再赴月球背面、AI 颠覆理论物理学、“最强减肥药”审批...",
+          "desc": "IT之家 12 月 18 日消息，英国《自然》杂志昨日（12 月 17 日）发布博文，展望 2027 年科技进展，指出人工智能、重磅新药审批、月球探测和商业聚变，将是来年最受关注的几个方向。在 AI 方面，从数学走向物理Nature 称 2026 年已有 AI 模型宣称攻克了已有 167 年历史的黎曼猜想，以及与纳维-斯托克斯方程相关的千禧年大奖难题。这些成果引发激烈争论，也让不少数学家担忧自己职",
+          "source": "IT之家",
+          "date": "2026-12-18",
+          "dateLabel": "12月18日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/044/004.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/5638740d-cdb0-4d79-80a6-43316ae5c3ba.png?x-bce-process=image/format,f_auto",
+          "color": "#d97706"
+        },
+        {
+          "id": "70b9cb5f5d60",
+          "title": "消息称小鹏已成立图灵芯片独立公司，拓展智驾、座舱等外供业务",
+          "desc": "IT之家 12 月 18 日消息，据 36 氪援引多位行业人士消息，小鹏汽车正将其自研的图灵芯片拆分，并计划引入外部融资，但小鹏现尚未大范围接触投资人。目前图灵芯片业务已有公司实体，公司名为极睿智芯。IT之家注意到，小鹏汽车总裁顾宏地在接受 CNBC 采访时表示，小鹏在售车型都已搭载自家图灵自研芯片；该公司还打算把这项技术对外供给汽车、机器人行业的同行。目前，小鹏的人形机器人 IRON、大众旗下的",
+          "source": "IT之家",
+          "date": "2026-12-18",
+          "dateLabel": "12月18日",
+          "tags": [
+            "research",
+            "business",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/044/003.htm",
+          "image": "",
+          "color": "#d97706"
+        }
+      ]
+    },
+    {
       "date": "2026-12-17",
       "dateLabel": "12月17日",
       "id": "d17",
       "items": [
         {
-          "id": "bd6c33351941",
-          "title": "报告称红果短剧 11 月日活达 2.24 亿，人均单日使用时长接近 3 小时",
-          "desc": "IT之家 12 月 17 日消息，中金公司今日发布《AI 应用参考（8）：AI 短剧》报告，分析 AI 短剧行业现状、竞争及发展空间。数据显示，红果平台在 11 月的日活跃用户（DAU）达到了惊人的 2.24 亿，用户人均单日使用时长高达 173 分钟，持续高于抖音、B站、微信和小红书。在此基础上，字节通过 Seedance 和即梦提供制作工具、番茄承接 IP 供给，并由抖音和红果完成内容分发与商",
-          "source": "IT之家",
+          "id": "24587b78b0a5",
+          "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+          "desc": "跨本体跨任务零样本泛化",
+          "source": "量子位",
           "date": "2026-12-17",
           "dateLabel": "12月17日",
           "tags": [
+            "research",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/517829.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "15bb779f172a",
+          "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+          "desc": "24小时AI自主科研系统，完全开源",
+          "source": "量子位",
+          "date": "2026-12-17",
+          "dateLabel": "12月17日",
+          "tags": [
+            "research",
             "business",
             "cn"
           ],
-          "url": "https://www.ithome.com/1/043/507.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/7/2d2b6759-93ce-40b7-ad3d-2c5b41018057.png",
-          "color": "#d97706"
-        },
-        {
-          "id": "31b72943c800",
-          "title": "“AI 阴谋论”席卷硅谷：多人囤积物资、修建避难所以备“末日”",
-          "desc": "IT之家 12 月 17 日消息，随着 AI 技术快速发展，美国硅谷部分 AI 从业者正开始为可能出现的“AI 末日”做准备，上到超级富豪，下到普通企业员工都有涉及。据《The Information》12 月 12 日报道，一名前 OpenAI 研究员花费 15 万美元（IT之家注：现汇率约合 100.7 万元人民币）购买了一座废弃矿井，计划将其改造成能够抵御极端情况的避难所，以应对未来机器人变",
-          "source": "IT之家",
-          "date": "2026-12-17",
-          "dateLabel": "12月17日",
-          "tags": [
-            "research"
-          ],
-          "url": "https://www.ithome.com/1/043/506.htm",
+          "url": "https://www.qbitai.com/2026/12/517821.html",
           "image": "",
-          "color": "#d97706"
+          "color": "#7c3aed"
         },
         {
-          "id": "5f6c10d0329a",
-          "title": "新王诞生：Meta 视频生成模型 Muse Video 2 登顶多项评测榜单",
-          "desc": "IT之家 12 月 17 日消息，当地时间 16 日，Meta 正式发布 Muse Video 2 和 Muse Image 2 两款模型，图像、视频生成及编辑能力均得到大幅增强。Muse Video 2 支持生成 4 至 30 秒的 720p 视频，并能同步生成对白、音效等音频内容。相比之下，谷歌最近推出的 Gemini Omni 1.2 Flash 单次请求最多只能生成 15 秒视频。Muse",
-          "source": "IT之家",
+          "id": "b16384947a87",
+          "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+          "desc": "国产算力生态迎来新变量",
+          "source": "量子位",
           "date": "2026-12-17",
           "dateLabel": "12月17日",
           "tags": [
             "model",
             "research",
-            "business"
+            "business",
+            "cn"
           ],
-          "url": "https://www.ithome.com/1/043/500.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/18c3d06d-023f-4e7f-97b5-5065c7c81fea.png",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2026/12/517805.html",
+          "image": "",
+          "color": "#7c3aed"
         },
         {
-          "id": "e06a3f97c35e",
-          "title": "对标谷歌、苹果，Anthropic 推出 Claude 一键登录功能",
-          "desc": "IT之家 12 月 17 日消息，Anthropic 今天宣布推出“使用 Claude 登录”（Signing in with Claude）功能，让用户直接使用 Claude 账号注册或登录第三方网站、应用或插件，首批支持 22 款插件。IT之家了解到，这项功能类似“使用 Google 登录”或“使用 Apple 登录”等产品，可以减少重复注册账号、设置密码等操作。该功能目前处于测试阶段，适用于",
-          "source": "IT之家",
-          "date": "2026-12-17",
-          "dateLabel": "12月17日",
-          "tags": [
-            "model"
-          ],
-          "url": "https://www.ithome.com/1/043/490.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/2958b21d-d10f-4367-a98e-54f3f6bff6cb.png",
-          "color": "#d97706"
-        },
-        {
-          "id": "23af3686fe90",
-          "title": "OpenAI 高管定调 2027：AI 智能体进入“精简之年”",
-          "desc": "IT之家 12 月 17 日消息，随着 AI 智能体（AI agents）的热度不断攀升，整个行业为这项技术的发展定下了一个宽泛的年度主题：从“概念构思之年”、“实验之年”、“部署之年”，到最近“真正能够处理现实任务之年”。OpenAI 核心产品与平台负责人 Thibault Sottiaux 将明年定义为“精简之年”：尽可能让人们简便地使用智能体 AI。尽管公众对 AI 的担忧依然存在，但 Op",
-          "source": "IT之家",
+          "id": "e5e0094d5416",
+          "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+          "desc": "威云创达以空间智能与异构算力底座支撑物理AI落地",
+          "source": "量子位",
           "date": "2026-12-17",
           "dateLabel": "12月17日",
           "tags": [
             "business"
           ],
-          "url": "https://www.ithome.com/1/043/489.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/2/8ad2304d-c61b-4004-9483-e1a55ca43342.png?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2026/12/517786.html",
+          "image": "",
+          "color": "#7c3aed"
         },
         {
-          "id": "d6945743ae8d",
-          "title": "Win11 更新卡在 99% 报错：微软已启用自动修复，24H2、25H2、26H2 受影响",
-          "desc": "IT之家 12 月 17 日消息，微软更新了 KB5135566 官方页面，确认部分 Win11 设备在安装 2026 年 12 月安全更新时，确实存在进度达到 99% 后报错（0x800f081f）的问题。微软表示，这一问题可能与此前安装的 10 月可选预览更新 KB5127936 有关，并于当地时间 12 月 16 日将该问题的状态从“正在调查”调整为“已缓解”。根据微软官方说明，受影响的系统",
-          "source": "IT之家",
+          "id": "08a21bd4ada9",
+          "title": "AIROB消费级四足机器人Brio首次公开亮相",
+          "desc": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
+          "source": "量子位",
           "date": "2026-12-17",
           "dateLabel": "12月17日",
           "tags": [
-            "policy"
+            "research"
           ],
-          "url": "https://www.ithome.com/1/043/483.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/d0f87ed7-0e2c-48cd-86a2-a849fa0581e6.png?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2026/12/517780.html",
+          "image": "",
+          "color": "#7c3aed"
         },
         {
-          "id": "350f96329cde",
-          "title": "谷歌 Waymo 无人驾驶里程达 5.46 亿公里，重伤事故较人类低 95%",
-          "desc": "IT之家 12 月 17 日消息，谷歌母公司 Alphabet 旗下自动驾驶子公司 Waymo 于 12 月 16 日公布最新安全数据，截至 2026 年 9 月，其无人驾驶累计里程已达 3.391 亿英里（IT之家注：约 5.46 亿公里），重伤事故较人类低 95%。IT之家注：Waymo 的事故数据来自向美国国家公路交通安全管理局（NHTSA）上报的记录，人类基准来自州警方事故记录和行驶里程数",
-          "source": "IT之家",
+          "id": "1637be9ee396",
+          "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
+          "desc": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
+          "source": "量子位",
           "date": "2026-12-17",
           "dateLabel": "12月17日",
           "tags": [
             "research",
-            "policy"
+            "cn"
           ],
-          "url": "https://www.ithome.com/1/043/448.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/2e9f8be9-5ff1-44b8-8575-a00d665de175.png?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2026/12/517765.html",
+          "image": "",
+          "color": "#7c3aed"
         },
         {
-          "id": "aff165764140",
-          "title": "韩国初创公司 Scouter Lab 推出“AI 镜片”：夹在普通眼镜上即可显示翻译、导航",
-          "desc": "IT之家 12 月 17 日消息，韩国初创公司 Scouter Lab 将在明年 1 月的 CES 2027 上演示一款重 23.5g 的夹片式 AI 显示器，夹在有度数的眼镜上就能显示实时译文、字幕和导航指引。原型机采用透明屏幕，没有摄像头，用户轻声耳语也能操控。只要镜架适配，佩戴者就能直接夹上使用，无须更换镜片。Scouter 配备一块分辨率为 600×400 的透明屏幕，用于显示文字和图形。",
-          "source": "IT之家",
+          "id": "8f9db347e3d8",
+          "title": "762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？",
+          "desc": "亚马逊云科技提出「纵深信任」",
+          "source": "量子位",
           "date": "2026-12-17",
           "dateLabel": "12月17日",
           "tags": [
             "business"
           ],
-          "url": "https://www.ithome.com/1/043/447.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/21dd54a3-7a4f-4573-8e2b-d802f19c3a00.png?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2026/12/517698.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "d8c6b3ae17c6",
+          "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
+          "desc": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子",
+          "source": "量子位",
+          "date": "2026-12-17",
+          "dateLabel": "12月17日",
+          "tags": [
+            "research",
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/517693.html",
+          "image": "",
+          "color": "#7c3aed"
         }
       ]
     },
@@ -2900,99 +3031,6 @@
           "color": "#d97706"
         }
       ]
-    },
-    {
-      "date": "2026-11-14",
-      "dateLabel": "11月14日",
-      "id": "d14",
-      "items": [
-        {
-          "id": "ee3b449798cf",
-          "title": "英伟达上演“奥特曼2.0”，员工集体请愿：让老黄回家！",
-          "desc": "马斯克也签名了",
-          "source": "量子位",
-          "date": "2026-11-14",
-          "dateLabel": "11月14日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/11/510297.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "c2eaefb7173a",
-          "title": "「史上最严」湿实验预测基准发布！推理拉满、算力翻5倍也白搭",
-          "desc": "斯坦福、哈佛、康奈尔……十余家顶尖团队齐坐一桌了",
-          "source": "量子位",
-          "date": "2026-11-14",
-          "dateLabel": "11月14日",
-          "tags": [
-            "research",
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/11/510232.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "0d4d360e42c1",
-          "title": "程序员集体沉迷折纸飞机！最长滞空31.2秒",
-          "desc": "童年的纸飞机，现在终于飞回我手里～",
-          "source": "量子位",
-          "date": "2026-11-14",
-          "dateLabel": "11月14日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/11/510150.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "db7c8c4d448e",
-          "title": "绿电进Token出！联想重新定义词元工厂",
-          "desc": "年产2000万亿Token，成本狂降70%",
-          "source": "量子位",
-          "date": "2026-11-14",
-          "dateLabel": "11月14日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/11/510094.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "6b340932bea5",
-          "title": "中专生拍出《哈利·波特》爆款！欧美明星、好莱坞制片人集体点赞",
-          "desc": "狂揽3000万播放量",
-          "source": "量子位",
-          "date": "2026-11-14",
-          "dateLabel": "11月14日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/11/510013.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "abc53801ec38",
-          "title": "突发！DeepSeek开放全家桶API",
-          "desc": "官方App功能均可自由组合调用",
-          "source": "量子位",
-          "date": "2026-11-14",
-          "dateLabel": "11月14日",
-          "tags": [
-            "model",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/510003.html",
-          "image": "",
-          "color": "#7c3aed"
-        }
-      ]
     }
   ],
   "sourcesData": [
@@ -3018,6 +3056,6 @@
       "region": "cn"
     }
   ],
-  "updateTime": "2026-12-17 16:02",
-  "totalNews": 188
+  "updateTime": "2026-12-18 15:44",
+  "totalNews": 190
 }
