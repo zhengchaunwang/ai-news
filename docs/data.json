@@ -1,129 +1,215 @@
 {
   "newsData": [
     {
+      "date": "2026-12-19",
+      "dateLabel": "12月19日",
+      "id": "d19",
+      "items": [
+        {
+          "id": "97c78da77771",
+          "title": "顺丰同城回应“王自如团队同城急送订单遭掉包”：同一地点两单同时取件导致错送、物品已找回",
+          "desc": "IT之家 12 月 19 日消息，王自如今天（12 月 19 日）凌晨在微博发文，称自家团队人员通过“同城急送”寄出两台云台相机、一部手机、一张车钥匙等工作物品，收件人收到的却是一根台式机电源线，后续报警，相应消息引发网友讨论。对此，顺丰集团在其博文评论区回应称“深表歉意”，要求其通过私信提供相关单号及联系方式。不过王自如直接公开回复了订单号，并询问对方“是机器人客服还是人工客服”，随后顺丰集团回",
+          "source": "IT之家",
+          "date": "2026-12-19",
+          "dateLabel": "12月19日",
+          "tags": [
+            "research"
+          ],
+          "url": "https://www.ithome.com/1/044/503.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/493a4565-7545-4a11-bba1-07bf3c15ebe7.jpg",
+          "color": "#d97706"
+        },
+        {
+          "id": "e21d7a83fd92",
+          "title": "DeepSeek 更新自研分布式文件系统 3FS，首次公开系统论文",
+          "desc": "IT之家 12 月 19 日消息，深度求索（DeepSeek）昨日（12 月 18 日）更新自研开源分布式文件系统 3FS（Fire-Flyer File System，2025 年 2 月首次开源），并将 GitHub 默认分支迁移至 vnext。此次更新面向数据清洗、训练和在线推理等环节，同时发布了一份 15 页的系统论文，披露了其大模型训练和推理背后的存储基础设施规模。根据最新披露的系统论文",
+          "source": "IT之家",
+          "date": "2026-12-19",
+          "dateLabel": "12月19日",
+          "tags": [
+            "model",
+            "research",
+            "business",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/044/502.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/e880d79b-639e-46db-aa79-f13295ac1349.png?x-bce-process=image/format,f_auto",
+          "color": "#d97706"
+        },
+        {
+          "id": "a670bbfb656d",
+          "title": "去年全年的六倍多！空中客车今年前 8 个月记录 65 个最高优先级安全漏洞",
+          "desc": "IT之家 12 月 19 日消息，当地时间 16 日，据外媒 The Register 报道，空客负责数字化业务的执行副总裁凯瑟琳 · 热斯坦透露，今年前 8 个月，空客记录的最高优先级安全漏洞就有 65 个，去年全年仅有 10 个。她认为，漏洞数量激增与 AI 有关。这类漏洞的优先级为 P0，一旦发现，空客内部安全团队就得全员出动，尽量减少风险暴露，第一时间修复漏洞。攻击者下手的速度也快了不少。",
+          "source": "IT之家",
+          "date": "2026-12-19",
+          "dateLabel": "12月19日",
+          "tags": [
+            "policy"
+          ],
+          "url": "https://www.ithome.com/1/044/501.htm",
+          "image": "",
+          "color": "#d97706"
+        },
+        {
+          "id": "d2752a2a2361",
+          "title": "不造头显改当元件供应商：AR 厂商 Magic Leap 总部迁往得州，拟在当地建设光波导生产设施",
+          "desc": "IT之家 12 月 19 日消息，AR 厂商 Magic Leap 宣布正式将总部迁至美国得克萨斯州普弗卢格维尔（Pflugerville），并计划在当地建设专门的光波导生产设施。公司表示，新工厂建成后每年可生产 800 万至 1,000 万片光波导，进一步扩大面向 AI 显示眼镜市场的光学组件供应能力。公开信息显示，光波导是一种极薄的光学元件，能够将显示屏发出的光线引导至用户眼睛，使数字图像叠加",
+          "source": "IT之家",
+          "date": "2026-12-19",
+          "dateLabel": "12月19日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/044/500.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/c61f8aee-434e-4972-8943-f837fa288d9c.png",
+          "color": "#d97706"
+        },
+        {
+          "id": "7526d4f38a4a",
+          "title": "老电脑差点“裸奔”：微软悄然修复 Win10 Defender 崩溃 Bug",
+          "desc": "IT之家 12 月 19 日消息，科技媒体 NeoWin 昨日（12 月 17 日）发布博文，报道称在 12 月 14 日发布 1.1.26110.10 版 Defender 引擎更新中，微软修复了 Windows 10 系统中 1.1.26110.6 旧版引擎引发的兼容性故障。多名 Windows 10 用户反馈安装 1.1.26110.6 版 Defender 引擎（预估 12 月 10 日推",
+          "source": "IT之家",
+          "date": "2026-12-19",
+          "dateLabel": "12月19日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/044/499.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/f96e9a5e-6dff-4b03-a4c0-a778465a41f3.jpg",
+          "color": "#d97706"
+        },
+        {
+          "id": "d4868620b7d4",
+          "title": "Nothing 旗下神秘新机 A036 现身 Devcheck 平台：6.67 英寸 120Hz 面板、天玑 6300 Apex 处理器",
+          "desc": "IT之家 12 月 19 日消息，Nothing 旗下一款神秘新机 A036 已现身 Devcheck 平台，揭示了该机完整规格信息。该机除了拥有常规 Nothing 版本外，还有一款 CMF 版本 (A035 / 代号“Clefairy”)。该机配备一块 6.67 英寸 1600x720 分辨率 120Hz 面板（预计为 IPS LCD），匹配 8Mp 前置自拍摄像头，手机后置 50Mp 主摄。",
+          "source": "IT之家",
+          "date": "2026-12-19",
+          "dateLabel": "12月19日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/044/496.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/e90db039-7589-47a9-93e0-c902fb85b836.jpg?x-bce-process=image/format,f_auto",
+          "color": "#d97706"
+        },
+        {
+          "id": "758508d0961d",
+          "title": "“史诗级”更新：微软 Win11 截图工具将支持在图片上添加文本",
+          "desc": "IT之家 12 月 19 日消息，微软自带的截图工具功能颇为丰富，既能给截图中的敏感文字打码，也能将截图转换成表格，却一直缺少一项截图软件最该有的功能 —— 在截图上添加文字。据外媒 Neowin 今天（19 日）凌晨报道，微软终于在最新版本中补上了这一功能。微软开始向 Windows 预览体验计划的实验（Experimental）、Beta 和发布预览（Release Preview）频道用户推",
+          "source": "IT之家",
+          "date": "2026-12-19",
+          "dateLabel": "12月19日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/044/494.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/5cb6f975-1a16-479a-9e80-ddc5747a5974.png",
+          "color": "#d97706"
+        },
+        {
+          "id": "ab78053e6699",
+          "title": "等了 4 年多：微软 Outlook 下月将登陆苹果 iPhone 锁屏",
+          "desc": "IT之家 12 月 19 日消息，根据 Microsoft 365 消息中心公告（MC1596385），微软宣布将于下月（2027 年 1 月）为 iOS 和 iPadOS 版 Outlook 推出全新的日历小组件，并支持放置在锁屏界面。根据公告描述，用户无需解锁设备，也无需打开 Outlook，就能在锁屏上一眼看到下一场会议的名称、开始时间和地点。用户点击小组件，即可直接跳转至会议详情或日历页面",
+          "source": "IT之家",
+          "date": "2026-12-19",
+          "dateLabel": "12月19日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/044/493.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/36d08dad-de5d-47c3-9131-d8c497b6eb1e.png",
+          "color": "#d97706"
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "dateLabel": "12月18日",
       "id": "d18",
       "items": [
         {
-          "id": "322ab8d129a6",
-          "title": "特朗普调侃 Anthropic：五年做到两万亿美元，自己盖了一辈子楼不如鼓捣出一块破芯片来钱快",
-          "desc": "IT之家 12 月 18 日消息，据南华早报报道，美国总统唐纳德 · 特朗普（Donald Trump）于 12 月 14 日在美国佛罗里达州海湖庄园举行的 G20 晚宴上调侃了硅谷的亿万富翁们，特别提到 Anthropic CEO 达里奥 · 阿莫迪（Dario Amodei）以及 AI 热潮带来的巨额财富。特朗普将自己的房地产职业生涯与 AI 所带来的巨额财富进行了对比，表示 Anthropi",
-          "source": "IT之家",
+          "id": "d6b0771d073b",
+          "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
+          "desc": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
+          "source": "量子位",
           "date": "2026-12-18",
           "dateLabel": "12月18日",
           "tags": [
             "business"
           ],
-          "url": "https://www.ithome.com/1/044/070.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/73068640-a586-4049-9209-11e78feae87a.jpg",
-          "color": "#d97706"
-        },
-        {
-          "id": "0b3298d48400",
-          "title": "思特威车载 CMOS 图像传感器累计出货量突破 1 亿颗，部分产品实现全流程国产化",
-          "desc": "IT之家 12 月 18 日消息，思特威昨日宣布，截至 2026 年第四季度，思特威车载 CIS（IT之家注：CMOS 图像传感器）累计出货量正式突破 1 亿颗。思特威（上海）电子科技股份有限公司 SmartSens Technology 是一家从事 CMOS 图像传感器芯片产品研发、设计和销售的企业，总部设立于上海。官方表示，思特威车载（AT）系列已形成 1MP 至 8.3MP 分辨率的完整车规",
-          "source": "IT之家",
-          "date": "2026-12-18",
-          "dateLabel": "12月18日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.ithome.com/1/044/049.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/dbad37f0-e41e-4389-b7e1-9f9d14bba97a.jpg?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
-        },
-        {
-          "id": "f5c8ffb0413e",
-          "title": "官方安全团队回应“AI 攻破安卓版微信”：已全量修复，请大家放心使用",
-          "desc": "IT之家 12 月 18 日消息，凤凰网财经今天（12 月 18 日）报道，针对安卓版微信漏洞，微信安全团队回应称在 10 月初收到报告，并快速完成全量修复，用户无需进行任何操作，请大家放心使用。多伦多大学公民实验室（The Citizen Lab）于 12 月 17 日发布深度安全研究报告，披露称商业间谍软件供应商 Candiru 借助 AI，针对安卓版微信（Wechat）客户端，开发了一套零点",
-          "source": "IT之家",
-          "date": "2026-12-18",
-          "dateLabel": "12月18日",
-          "tags": [
-            "research",
-            "business",
-            "policy"
-          ],
-          "url": "https://www.ithome.com/1/044/024.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/58c4ea41-4d4e-4607-a9a2-d861d1d6dce7.png",
-          "color": "#d97706"
-        },
-        {
-          "id": "f54b8f65d8ca",
-          "title": "中国石油发布能源化工具身智能大脑：无人实验室完成验证，样品瓶识别准确率达 98%",
-          "desc": "IT之家 12 月 18 日消息，据“中国石油报”公众号今日报道，中国石油数智研究院发布面向能源化工行业的具身智能大脑，并在无人实验室完成应用验证。从样品识别、容器抓取到定量移液、跨工位送检，机器人自主完成连续作业。官方介绍称，该具身智能大脑打破传统机器人依赖预设程序的局限，通过理解作业目标、推演动作后果、动态调整策略，让机器人不仅“看得懂、做得到”，更能“先思考、再行动”。据官方公布信息，数智研",
-          "source": "IT之家",
-          "date": "2026-12-18",
-          "dateLabel": "12月18日",
-          "tags": [
-            "research",
-            "business",
-            "cn"
-          ],
-          "url": "https://www.ithome.com/1/044/013.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/5ce52335-e433-4737-a6db-a1102be96385.png",
-          "color": "#d97706"
-        },
-        {
-          "id": "02d95e2e178c",
-          "title": "美国六家连锁加油站面临集体诉讼：涉嫌共用 AI 软件操纵油价，令消费者多掏钱",
-          "desc": "IT之家 12 月 18 日消息，当地时间 17 日，据外媒 Carscoops 报道，美国六家连锁加油站运营商涉嫌利用同一款 AI 定价软件协调油价，导致消费者加油时多付钱。当地时间 11 月 25 日，美国宾夕法尼亚州联邦法院收到一份集体诉讼申请，Wawa、Speedway、Kwik Trip、EG America、Murphy Oil USA 和 QuickChek 六家加油站运营商与软件公",
-          "source": "IT之家",
-          "date": "2026-12-18",
-          "dateLabel": "12月18日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/044/011.htm",
+          "url": "https://www.qbitai.com/2026/12/517984.html",
           "image": "",
-          "color": "#d97706"
+          "color": "#7c3aed"
         },
         {
-          "id": "39bb1cad6a63",
-          "title": "暴涨 85% 破 100 万副：集邦称 2026 中国 AR 眼镜狂揽全球 78% 出货份额",
-          "desc": "IT之家 12 月 18 日消息，集邦咨询 TrendForce 今天（12 月 18 日）发布博文，报告称受益于 AI 技术融合、轻量化设计及应用场景拓展，2026 年全球 AR 眼镜出货量将达 131 万台。IT之家注：该机构在 10 月报告中已提及该数据，而最新博文聚焦中国品牌，称中国品牌出货量将达 102 万台，同比增长 85%，占全球出货份额的 78%。细分到品牌方面，该机构称 Roki",
-          "source": "IT之家",
-          "date": "2026-12-18",
-          "dateLabel": "12月18日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.ithome.com/1/044/009.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/0ef6db06-2a55-4a88-96cc-66e506f0f309.png?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
-        },
-        {
-          "id": "8ed8e2c5526d",
-          "title": "《自然》杂志 2027 展望：探测器再赴月球背面、AI 颠覆理论物理学、“最强减肥药”审批...",
-          "desc": "IT之家 12 月 18 日消息，英国《自然》杂志昨日（12 月 17 日）发布博文，展望 2027 年科技进展，指出人工智能、重磅新药审批、月球探测和商业聚变，将是来年最受关注的几个方向。在 AI 方面，从数学走向物理Nature 称 2026 年已有 AI 模型宣称攻克了已有 167 年历史的黎曼猜想，以及与纳维-斯托克斯方程相关的千禧年大奖难题。这些成果引发激烈争论，也让不少数学家担忧自己职",
-          "source": "IT之家",
+          "id": "ac3bf46b6ab7",
+          "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+          "desc": "大Bench理论是对的",
+          "source": "量子位",
           "date": "2026-12-18",
           "dateLabel": "12月18日",
           "tags": [
             "business"
           ],
-          "url": "https://www.ithome.com/1/044/004.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/5638740d-cdb0-4d79-80a6-43316ae5c3ba.png?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2026/12/517972.html",
+          "image": "",
+          "color": "#7c3aed"
         },
         {
-          "id": "70b9cb5f5d60",
-          "title": "消息称小鹏已成立图灵芯片独立公司，拓展智驾、座舱等外供业务",
-          "desc": "IT之家 12 月 18 日消息，据 36 氪援引多位行业人士消息，小鹏汽车正将其自研的图灵芯片拆分，并计划引入外部融资，但小鹏现尚未大范围接触投资人。目前图灵芯片业务已有公司实体，公司名为极睿智芯。IT之家注意到，小鹏汽车总裁顾宏地在接受 CNBC 采访时表示，小鹏在售车型都已搭载自家图灵自研芯片；该公司还打算把这项技术对外供给汽车、机器人行业的同行。目前，小鹏的人形机器人 IRON、大众旗下的",
-          "source": "IT之家",
+          "id": "5537087c42ba",
+          "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+          "desc": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+          "source": "量子位",
           "date": "2026-12-18",
           "dateLabel": "12月18日",
           "tags": [
-            "research",
-            "business",
-            "cn"
+            "research"
           ],
-          "url": "https://www.ithome.com/1/044/003.htm",
+          "url": "https://www.qbitai.com/2026/12/517873.html",
           "image": "",
-          "color": "#d97706"
+          "color": "#7c3aed"
+        },
+        {
+          "id": "c319d48ca94c",
+          "title": "对话陈安妮：搞破产了都要做仿生Agent",
+          "desc": "Livo要做仿生大脑。",
+          "source": "量子位",
+          "date": "2026-12-18",
+          "dateLabel": "12月18日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/517876.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "adf77092591a",
+          "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+          "desc": "还是算力的问题",
+          "source": "量子位",
+          "date": "2026-12-18",
+          "dateLabel": "12月18日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/517864.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "4c9f5905af34",
+          "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
+          "desc": "还能兼容92号汽油",
+          "source": "量子位",
+          "date": "2026-12-18",
+          "dateLabel": "12月18日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/517852.html",
+          "image": "",
+          "color": "#7c3aed"
         }
       ]
     },
@@ -191,64 +277,6 @@
             "business"
           ],
           "url": "https://www.qbitai.com/2026/12/517786.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "08a21bd4ada9",
-          "title": "AIROB消费级四足机器人Brio首次公开亮相",
-          "desc": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
-          "source": "量子位",
-          "date": "2026-12-17",
-          "dateLabel": "12月17日",
-          "tags": [
-            "research"
-          ],
-          "url": "https://www.qbitai.com/2026/12/517780.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "1637be9ee396",
-          "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
-          "desc": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
-          "source": "量子位",
-          "date": "2026-12-17",
-          "dateLabel": "12月17日",
-          "tags": [
-            "research",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/12/517765.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "8f9db347e3d8",
-          "title": "762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？",
-          "desc": "亚马逊云科技提出「纵深信任」",
-          "source": "量子位",
-          "date": "2026-12-17",
-          "dateLabel": "12月17日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/12/517698.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "d8c6b3ae17c6",
-          "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
-          "desc": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子",
-          "source": "量子位",
-          "date": "2026-12-17",
-          "dateLabel": "12月17日",
-          "tags": [
-            "research",
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/12/517693.html",
           "image": "",
           "color": "#7c3aed"
         }
@@ -2912,125 +2940,6 @@
           "color": "#7c3aed"
         }
       ]
-    },
-    {
-      "date": "2026-11-15",
-      "dateLabel": "11月15日",
-      "id": "d15",
-      "items": [
-        {
-          "id": "62eaffab9eb5",
-          "title": "利用 AI 将国漫角色改成情色形象，7 名“黄图画师”获刑",
-          "desc": "IT之家 11 月 15 日消息，据“婺城检察”公众号，近期金华市婺城区检察院对一批“黄图画师”提起公诉，涉案嫌疑人陈某等 7 人被判有期徒刑二年至八个月不等。据报道，涉案嫌疑人陈某等掌控了数十个漫画爱好者群，群名大多带着“国漫”“同人”“角色交流”之类的字眼，其在群内以每份 5 元至 20 元的价格销售利用 AI 生成的国漫角色黄色图片，除了直接在群内售卖已制作好的图片压缩包之外，为了笼络客源、",
-          "source": "IT之家",
-          "date": "2026-11-15",
-          "dateLabel": "11月15日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/027/395.htm",
-          "image": "",
-          "color": "#d97706"
-        },
-        {
-          "id": "6d63eec40e72",
-          "title": "消息称 SK 海力士加快设备投资进度，进一步扩大 HBM4 产能",
-          "desc": "IT之家 11 月 15 日消息，据韩媒 Etnews 今天报道，尽管英伟达 CEO 更替等因素加剧 AI 行业不确定性，但 SK 海力士仍认为 HBM（IT之家注：高带宽内存）需求强劲。该公司计划重点投资 HBM 封装和测试环节的设备，并计划于明年上半年正式投入使用。据多位半导体设备行业人士透露，SK 海力士正与合作伙伴商讨采购 HBM4 生产设备。该公司主要与负责 HBM 键合、切割和检测等后",
-          "source": "IT之家",
-          "date": "2026-11-15",
-          "dateLabel": "11月15日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/027/392.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/11/4de7e21d-36d0-4d32-8a66-b98944ea3b06.jpg",
-          "color": "#d97706"
-        },
-        {
-          "id": "2a1da0f8f9b0",
-          "title": "大众 ID.Buzz 变身自动驾驶出租车，May Mobility 计划到 2031 年投放 1 万辆",
-          "desc": "IT之家 11 月 15 日消息，当地时间周四，自动驾驶技术公司 May Mobility 宣布，计划将自家的自动驾驶系统整合到大众 ID. Buzz 上，让这款电动面包车进入允许无人驾驶出租车运营的市场。May Mobility 希望利用现有技术平台，为 ID. Buzz 加装相应的硬件和软件，使车辆具备“提前 10 秒预判未来路况”的能力。这并不意味着车辆真的能够预知未来，May Mobili",
-          "source": "IT之家",
-          "date": "2026-11-15",
-          "dateLabel": "11月15日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/027/358.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/11/c4b6105e-900e-473a-8c5e-b9639c8008e9.jpg",
-          "color": "#d97706"
-        },
-        {
-          "id": "1ae5d7787a23",
-          "title": "韩国税务师“状元”考生 160 题仅错 1 题，利用 AI 作弊惊动青瓦台",
-          "desc": "IT之家 11 月 15 日消息，据韩联社今日报道，韩国总统秘书室长（幕僚长）林光铉 15 日表示，针对今年税务师考试第一名利用微型摄像头和人工智能（AI）作弊一事，青瓦台将于当天下午召开由政策室长主持的会议，商讨应对措施。这名考生此前因成绩异常突出受到质疑。税务师第一阶段考试共 160 道题，他仅错一题，四门科目中三门满分。15 日，他向警方自首并承认，在税务师一、二试及注册会计师一试中，曾用微",
-          "source": "IT之家",
-          "date": "2026-11-15",
-          "dateLabel": "11月15日",
-          "tags": [
-            "policy"
-          ],
-          "url": "https://www.ithome.com/1/027/357.htm",
-          "image": "",
-          "color": "#d97706"
-        },
-        {
-          "id": "b6f23a0582ff",
-          "title": "消息称科技界预期黄仁勋将在硅谷“东山再起”，业内高管称多家公司有意伸出橄榄枝",
-          "desc": "IT之家 11 月 15 日消息，据美媒 Politico 引述多位硅谷高管及行业内部人士报道称，科技界普遍预期黄仁勋将在硅谷“东山再起”。国防科技巨头 Anduril 创始人帕尔默 · 拉奇（Palmer Luckey）与 Perplexity AI 首席执行官阿拉温德 · 斯里尼瓦斯（Aravind Srinivas）已率先发声为黄仁勋辩护，埃隆 · 马斯克（Elon Musk）甚至放风称考虑",
-          "source": "IT之家",
-          "date": "2026-11-15",
-          "dateLabel": "11月15日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/027/354.htm",
-          "image": "",
-          "color": "#d97706"
-        },
-        {
-          "id": "791188ee35f2",
-          "title": "买下特斯拉 Cybercab 还有一堆限制：禁止贴膜、改装，订阅费可能会变动",
-          "desc": "IT之家 11 月 15 日消息，购买特斯拉 Cybercab，面临的限制可能比购买普通特斯拉汽车多得多。除了 29,990 美元（IT之家注：现汇率约合 20.1 万元人民币）的购车费用，车主还必须订阅特斯拉每月收费 299 美元（现汇率约合 2,000 元人民币）的 Autonomy 自动驾驶服务。根据订阅协议，即使车辆已经付费买下，车主在使用过程中仍须遵守一系列规定。特斯拉可以随时调整 Au",
-          "source": "IT之家",
-          "date": "2026-11-15",
-          "dateLabel": "11月15日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/027/350.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/11/e82098cc-3b0d-4b38-8716-ee816d714550.jpg?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
-        },
-        {
-          "id": "757db681b096",
-          "title": "消息称三星 One UI 9.5 系统将为多数自带应用带来智能体 AI 功能",
-          "desc": "IT之家 11 月 15 日消息，据科技媒体 Sammobile 昨天报道，三星 One UI 9.5 系统将为高端 Galaxy 手机和平板电脑带来系统级 AI 智能体，进一步拓展 Galaxy AI 的能力。IT之家从原报道获悉，三星已在设计 Personal Agent Core 功能，旨在将 AI 助手与系统自带应用深度整合。与传统语音助手不同，它能够通过自然语言对话管理多步骤工作流程，并",
-          "source": "IT之家",
-          "date": "2026-11-15",
-          "dateLabel": "11月15日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/027/349.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/11/e98bc38b-1054-44c0-8675-71faed4bc67c.png",
-          "color": "#d97706"
-        },
-        {
-          "id": "15fae4ad7571",
-          "title": "爱好者将索尼 PS5 独占的 TGA 2024 年度游戏《宇宙机器人》移植到 PC 平台",
-          "desc": "IT之家 11 月 15 日消息，据外媒 ComputerBase 报道，近期有爱好者 imnotsharingmyname 将索尼 PS5 独占的 TGA 2024 年度游戏《宇宙机器人（Astro Bot）》移植到 PC 平台，同时为相应版本加入了英伟达 DLSS、帧生成和 Reflex 等技术。与近期出现的部分主机游戏 PC 移植项目类似，该项目并未通过模拟器运行游戏，而是将主机代码重新编译",
-          "source": "IT之家",
-          "date": "2026-11-15",
-          "dateLabel": "11月15日",
-          "tags": [
-            "research"
-          ],
-          "url": "https://www.ithome.com/1/027/343.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/11/78ec2108-cba4-4dc5-be16-634b5b0d575c.png",
-          "color": "#d97706"
-        }
-      ]
     }
   ],
   "sourcesData": [
@@ -3056,6 +2965,6 @@
       "region": "cn"
     }
   ],
-  "updateTime": "2026-12-18 15:44",
-  "totalNews": 190
+  "updateTime": "2026-12-19 15:27",
+  "totalNews": 184
 }
