@@ -1,124 +1,224 @@
 {
   "newsData": [
     {
-      "date": "2026-12-19",
-      "dateLabel": "12月19日",
-      "id": "d19",
+      "date": "2026-12-20",
+      "dateLabel": "12月20日",
+      "id": "d20",
       "items": [
         {
-          "id": "97c78da77771",
-          "title": "顺丰同城回应“王自如团队同城急送订单遭掉包”：同一地点两单同时取件导致错送、物品已找回",
-          "desc": "IT之家 12 月 19 日消息，王自如今天（12 月 19 日）凌晨在微博发文，称自家团队人员通过“同城急送”寄出两台云台相机、一部手机、一张车钥匙等工作物品，收件人收到的却是一根台式机电源线，后续报警，相应消息引发网友讨论。对此，顺丰集团在其博文评论区回应称“深表歉意”，要求其通过私信提供相关单号及联系方式。不过王自如直接公开回复了订单号，并询问对方“是机器人客服还是人工客服”，随后顺丰集团回",
+          "id": "35bc4da6f6e4",
+          "title": "开源社区推出“MIT + NO Claude”许可证，限制 Anthropic 使用相关成果",
+          "desc": "IT之家 12 月 20 日消息，当地时间 12 月 19 日，针对 Anthropic 宣布将在下一代 Opus 模型中限制用户开展大语言模型预训练研究，开源社区有人推出名为 MITNC（MIT + NO Claude）的新许可证。MIT 许可证是一种广泛使用的开源软件许可，允许他人自由使用、复制、修改和分发代码，甚至用于商业用途，但要求保留版权声明和许可文本。MITNC 在此基础上增加了排除条",
           "source": "IT之家",
-          "date": "2026-12-19",
-          "dateLabel": "12月19日",
-          "tags": [
-            "research"
-          ],
-          "url": "https://www.ithome.com/1/044/503.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/493a4565-7545-4a11-bba1-07bf3c15ebe7.jpg",
-          "color": "#d97706"
-        },
-        {
-          "id": "e21d7a83fd92",
-          "title": "DeepSeek 更新自研分布式文件系统 3FS，首次公开系统论文",
-          "desc": "IT之家 12 月 19 日消息，深度求索（DeepSeek）昨日（12 月 18 日）更新自研开源分布式文件系统 3FS（Fire-Flyer File System，2025 年 2 月首次开源），并将 GitHub 默认分支迁移至 vnext。此次更新面向数据清洗、训练和在线推理等环节，同时发布了一份 15 页的系统论文，披露了其大模型训练和推理背后的存储基础设施规模。根据最新披露的系统论文",
-          "source": "IT之家",
-          "date": "2026-12-19",
-          "dateLabel": "12月19日",
+          "date": "2026-12-20",
+          "dateLabel": "12月20日",
           "tags": [
             "model",
             "research",
             "business",
             "cn"
           ],
-          "url": "https://www.ithome.com/1/044/502.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/e880d79b-639e-46db-aa79-f13295ac1349.png?x-bce-process=image/format,f_auto",
+          "url": "https://www.ithome.com/1/044/724.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/85854353-bcf0-4f89-adc6-9b9e631f4049.jpg?x-bce-process=image/format,f_auto",
           "color": "#d97706"
         },
         {
-          "id": "a670bbfb656d",
-          "title": "去年全年的六倍多！空中客车今年前 8 个月记录 65 个最高优先级安全漏洞",
-          "desc": "IT之家 12 月 19 日消息，当地时间 16 日，据外媒 The Register 报道，空客负责数字化业务的执行副总裁凯瑟琳 · 热斯坦透露，今年前 8 个月，空客记录的最高优先级安全漏洞就有 65 个，去年全年仅有 10 个。她认为，漏洞数量激增与 AI 有关。这类漏洞的优先级为 P0，一旦发现，空客内部安全团队就得全员出动，尽量减少风险暴露，第一时间修复漏洞。攻击者下手的速度也快了不少。",
+          "id": "3ccd3cfa1108",
+          "title": "谷歌财经应用登陆 iOS 平台，提供 AI 驱动的金融问答功能",
+          "desc": "IT之家 12 月 20 日消息，谷歌本周（12 月 17 日）宣布，谷歌财经（Google Finance）应用程序现已在全球范围登陆 iOS 平台。借助这款全新应用，用户可以更便捷地随时掌握市场动态。IT之家了解到，这款应用可以让用户立即了解突发新闻及自选行情变化。并借助交互式图表和“关键时刻”功能，深入解析股价波动背后的原因。同时，该应用还可创建或修改投资组合，集中查看持仓情况，数据将在网页",
           "source": "IT之家",
-          "date": "2026-12-19",
-          "dateLabel": "12月19日",
+          "date": "2026-12-20",
+          "dateLabel": "12月20日",
           "tags": [
-            "policy"
+            "business"
           ],
-          "url": "https://www.ithome.com/1/044/501.htm",
+          "url": "https://www.ithome.com/1/044/723.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/d3c58de7-2b6d-448b-b49a-e45116ea55cb.png",
+          "color": "#d97706"
+        },
+        {
+          "id": "dc9866e0f540",
+          "title": "美国券商 Robinhood 推出智能体交易功能，支持 ChatGPT、Muse、Grok Bot 等",
+          "desc": "IT之家 12 月 20 日消息，美国互联网券商 Robinhood 本周（12 月 17 日）宣布在 Muse、ChatGPT 和 Grok Bot 中推出智能体交易。用户可将自己的智能体连接到 Robinhood MCP（模型上下文协议）服务器，用于研究资产、分析投资组合或支出、提议或发起交易等。据介绍，用户只需要在移动端或桌面端 App 进入 Robinhood Muse 连接器、ChatG",
+          "source": "IT之家",
+          "date": "2026-12-20",
+          "dateLabel": "12月20日",
+          "tags": [
+            "model",
+            "research",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/044/716.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/65d6986c-21c1-4345-a610-2e4c646084ca.png",
+          "color": "#d97706"
+        },
+        {
+          "id": "10c9280768a2",
+          "title": "英伟达董事会称恢复黄仁勋职务是因为“别无选择”，符合公司和股东最大利益",
+          "desc": "IT之家 12 月 20 日消息，据中国侨网今日报道，英伟达董事会称，恢复黄仁勋职务是因为“别无选择”，符合公司和股东最大利益。英伟达近日致信美国新泽西州民主党参议员布克，说明恢复黄仁勋首席执行官职务是基于现实考量，公司没有明确接替人选，董事会担忧缺少黄仁勋将损害企业发展前景。据IT之家此前报道，英伟达官方在 11 月 23 日宣布，公司董事会已一致投票决定，即日起恢复黄仁勋的总裁、首席执行官及董",
+          "source": "IT之家",
+          "date": "2026-12-20",
+          "dateLabel": "12月20日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/044/715.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2025/9/1562f93a-f0f8-4fa7-95b3-912803ba3a84.png",
+          "color": "#d97706"
+        },
+        {
+          "id": "07ca87a43bb5",
+          "title": "谷歌遭美国一高中生母亲起诉，Gemini 被指多次怂恿女儿离家出走",
+          "desc": "IT之家 12 月 20 日消息，美国马里兰州一名具有神经多样性特征的高中女生的母亲当地时间周三对谷歌提起诉讼，指控该公司旗下的 AI 工具 Gemini 诱导女儿离家出走，导致女儿两次在精神病院接受为期一周的治疗。公益法律组织 Tech Justice Law 周三向旧金山联邦法院提交的起诉书称，随着时间的推移，Gemini 逐渐让这名名叫基莫拉 · 迪恩（Kimora Dean）的女生“觉得除",
+          "source": "IT之家",
+          "date": "2026-12-20",
+          "dateLabel": "12月20日",
+          "tags": [
+            "model"
+          ],
+          "url": "https://www.ithome.com/1/044/712.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/1/93f9426f-b6f2-499c-9d82-83c369a539fb.png?x-bce-process=image/format,f_auto",
+          "color": "#d97706"
+        },
+        {
+          "id": "50d052cfbd47",
+          "title": "《白银之城》联名上海交通卡预售：39 元起，阿芙玩偶异形卡 88 元",
+          "desc": "IT之家 12 月 20 日消息，乐元素联合上海公共交通卡推出了 5 款《白银之城》联名全国通用交通卡，四种标准卡售价 39 元，毛茸特别版（阿芙款）交通卡（芯片位于玩偶头部）售价 88 元。天猫白银之城 联名全国通用交通卡 标准卡 39 元直达链接标准卡为约 54×85 毫米的常规卡面尺寸，按官方公开的图样，4 款卡面分别为灰姑娘款、双人款、侦探（男）款与侦探（女）款。毛绒异形卡则直接做成角色阿",
+          "source": "IT之家",
+          "date": "2026-12-20",
+          "dateLabel": "12月20日",
+          "tags": [
+            "business",
+            "policy",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/044/711.htm",
+          "image": "https://img.alicdn.com/bao/uploaded/i3/2218738375711/O1CN01SCcEf5AUvqL2b8G8_!!4611686018427386911-0-item_pic.jpg",
+          "color": "#d97706"
+        },
+        {
+          "id": "a00ca3a130f9",
+          "title": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，科技大佬齐反对",
+          "desc": "IT之家 12 月 20 日消息，当地时间周五，Anthropic 股价大涨 12.78%，收于 155.07 美元（IT之家注：现汇率约合 1,041 元人民币），推动这家上市仅一个月的 AI 公司市值达到约 2 万亿美元（现汇率约合 13.43 万亿元人民币）。然而，仅仅几个小时后，该公司便引发了迄今为止规模最大的一场开发者抗议风波。Anthropic 联合创始人兼负责任扩展事务主管萨姆 · ",
+          "source": "IT之家",
+          "date": "2026-12-20",
+          "dateLabel": "12月20日",
+          "tags": [
+            "model",
+            "research",
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/044/706.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/11/8754f368-56d1-4d78-bacc-9f610878f30d.jpg",
+          "color": "#d97706"
+        },
+        {
+          "id": "9be9d9cbda12",
+          "title": "双重验证加通行密钥也没用：索尼 PSN 客服渠道疑似出内鬼，致博主账号被黑客狂买超百款游戏",
+          "desc": "IT之家 12 月 20 日消息，据外媒 NoteBook Check 报道，近期英国知名 YouTube 博主 SpawnPoiint 遭遇 PlayStation Network（PSN）账号盗用事件，他结束旅行回家后发现自己无法登录 PSN 账号，尽管账号此前已经启用双重身份验证（2FA）和通行密钥，攻击者竟还是成功接管了账号。他随即联系索尼客服，首先尝试通过 AI 聊天机器人解决问题，但未",
+          "source": "IT之家",
+          "date": "2026-12-20",
+          "dateLabel": "12月20日",
+          "tags": [
+            "research"
+          ],
+          "url": "https://www.ithome.com/1/044/698.htm",
           "image": "",
           "color": "#d97706"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "dateLabel": "12月19日",
+      "id": "d19",
+      "items": [
+        {
+          "id": "c14a2f3e55e7",
+          "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+          "desc": "想成为死前发财的游戏界梵高。",
+          "source": "量子位",
+          "date": "2026-12-19",
+          "dateLabel": "12月19日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/518011.html",
+          "image": "",
+          "color": "#7c3aed"
         },
         {
-          "id": "d2752a2a2361",
-          "title": "不造头显改当元件供应商：AR 厂商 Magic Leap 总部迁往得州，拟在当地建设光波导生产设施",
-          "desc": "IT之家 12 月 19 日消息，AR 厂商 Magic Leap 宣布正式将总部迁至美国得克萨斯州普弗卢格维尔（Pflugerville），并计划在当地建设专门的光波导生产设施。公司表示，新工厂建成后每年可生产 800 万至 1,000 万片光波导，进一步扩大面向 AI 显示眼镜市场的光学组件供应能力。公开信息显示，光波导是一种极薄的光学元件，能够将显示屏发出的光线引导至用户眼睛，使数字图像叠加",
-          "source": "IT之家",
+          "id": "396b7a47a345",
+          "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+          "desc": "没拍到的东西，也能被AI猜出来了！",
+          "source": "量子位",
+          "date": "2026-12-19",
+          "dateLabel": "12月19日",
+          "tags": [
+            "model"
+          ],
+          "url": "https://www.qbitai.com/2026/12/518009.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "3e5a51a06386",
+          "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+          "desc": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+          "source": "量子位",
           "date": "2026-12-19",
           "dateLabel": "12月19日",
           "tags": [
             "business"
           ],
-          "url": "https://www.ithome.com/1/044/500.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/c61f8aee-434e-4972-8943-f837fa288d9c.png",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2026/12/517999.html",
+          "image": "",
+          "color": "#7c3aed"
         },
         {
-          "id": "7526d4f38a4a",
-          "title": "老电脑差点“裸奔”：微软悄然修复 Win10 Defender 崩溃 Bug",
-          "desc": "IT之家 12 月 19 日消息，科技媒体 NeoWin 昨日（12 月 17 日）发布博文，报道称在 12 月 14 日发布 1.1.26110.10 版 Defender 引擎更新中，微软修复了 Windows 10 系统中 1.1.26110.6 旧版引擎引发的兼容性故障。多名 Windows 10 用户反馈安装 1.1.26110.6 版 Defender 引擎（预估 12 月 10 日推",
-          "source": "IT之家",
+          "id": "24b5db64d7ec",
+          "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+          "desc": "从预测结构到设计功能，生命科学迎来关键跃迁",
+          "source": "量子位",
           "date": "2026-12-19",
           "dateLabel": "12月19日",
           "tags": [
             "business"
           ],
-          "url": "https://www.ithome.com/1/044/499.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/f96e9a5e-6dff-4b03-a4c0-a778465a41f3.jpg",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2026/12/517993.html",
+          "image": "",
+          "color": "#7c3aed"
         },
         {
-          "id": "d4868620b7d4",
-          "title": "Nothing 旗下神秘新机 A036 现身 Devcheck 平台：6.67 英寸 120Hz 面板、天玑 6300 Apex 处理器",
-          "desc": "IT之家 12 月 19 日消息，Nothing 旗下一款神秘新机 A036 已现身 Devcheck 平台，揭示了该机完整规格信息。该机除了拥有常规 Nothing 版本外，还有一款 CMF 版本 (A035 / 代号“Clefairy”)。该机配备一块 6.67 英寸 1600x720 分辨率 120Hz 面板（预计为 IPS LCD），匹配 8Mp 前置自拍摄像头，手机后置 50Mp 主摄。",
-          "source": "IT之家",
+          "id": "965697989425",
+          "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+          "desc": "未来数学论文的价值更多体现在叙事上",
+          "source": "量子位",
           "date": "2026-12-19",
           "dateLabel": "12月19日",
           "tags": [
-            "business"
+            "research"
           ],
-          "url": "https://www.ithome.com/1/044/496.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/e90db039-7589-47a9-93e0-c902fb85b836.jpg?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2026/12/517995.html",
+          "image": "",
+          "color": "#7c3aed"
         },
         {
-          "id": "758508d0961d",
-          "title": "“史诗级”更新：微软 Win11 截图工具将支持在图片上添加文本",
-          "desc": "IT之家 12 月 19 日消息，微软自带的截图工具功能颇为丰富，既能给截图中的敏感文字打码，也能将截图转换成表格，却一直缺少一项截图软件最该有的功能 —— 在截图上添加文字。据外媒 Neowin 今天（19 日）凌晨报道，微软终于在最新版本中补上了这一功能。微软开始向 Windows 预览体验计划的实验（Experimental）、Beta 和发布预览（Release Preview）频道用户推",
-          "source": "IT之家",
+          "id": "faec71a4d7e4",
+          "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+          "desc": "编程成本暴降30%",
+          "source": "量子位",
           "date": "2026-12-19",
           "dateLabel": "12月19日",
           "tags": [
+            "model",
             "business"
           ],
-          "url": "https://www.ithome.com/1/044/494.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/5cb6f975-1a16-479a-9e80-ddc5747a5974.png",
-          "color": "#d97706"
-        },
-        {
-          "id": "ab78053e6699",
-          "title": "等了 4 年多：微软 Outlook 下月将登陆苹果 iPhone 锁屏",
-          "desc": "IT之家 12 月 19 日消息，根据 Microsoft 365 消息中心公告（MC1596385），微软宣布将于下月（2027 年 1 月）为 iOS 和 iPadOS 版 Outlook 推出全新的日历小组件，并支持放置在锁屏界面。根据公告描述，用户无需解锁设备，也无需打开 Outlook，就能在锁屏上一眼看到下一场会议的名称、开始时间和地点。用户点击小组件，即可直接跳转至会议详情或日历页面",
-          "source": "IT之家",
-          "date": "2026-12-19",
-          "dateLabel": "12月19日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/044/493.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/36d08dad-de5d-47c3-9131-d8c497b6eb1e.png",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2026/12/517989.html",
+          "image": "",
+          "color": "#7c3aed"
         }
       ]
     },
@@ -180,34 +280,6 @@
             "business"
           ],
           "url": "https://www.qbitai.com/2026/12/517876.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "adf77092591a",
-          "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
-          "desc": "还是算力的问题",
-          "source": "量子位",
-          "date": "2026-12-18",
-          "dateLabel": "12月18日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/12/517864.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "4c9f5905af34",
-          "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
-          "desc": "还能兼容92号汽油",
-          "source": "量子位",
-          "date": "2026-12-18",
-          "dateLabel": "12月18日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/12/517852.html",
           "image": "",
           "color": "#7c3aed"
         }
@@ -2815,131 +2887,6 @@
           "color": "#7c3aed"
         }
       ]
-    },
-    {
-      "date": "2026-11-16",
-      "dateLabel": "11月16日",
-      "id": "d16",
-      "items": [
-        {
-          "id": "a4735e67d74c",
-          "title": "睿尔曼智能郑随兵：质量、经济性、稳定性是机器人落地三大标准",
-          "desc": "具身智能的真正价值是“把人的经验、技能复刻出来”",
-          "source": "量子位",
-          "date": "2026-11-16",
-          "dateLabel": "11月16日",
-          "tags": [
-            "research",
-            "policy"
-          ],
-          "url": "https://www.qbitai.com/2026/11/510542.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "e67f0d93639a",
-          "title": "2026甲子引力年终盛典即将启幕，AI的无限游戏进入「第二序章」｜甲子引力",
-          "desc": "12月1日，细数AI的未竟之问。",
-          "source": "量子位",
-          "date": "2026-11-16",
-          "dateLabel": "11月16日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/11/510526.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "fca107fc2a35",
-          "title": "没搞过一天研发的他，50岁以华为董事的身份退休了",
-          "desc": "在华为待了快10000天。",
-          "source": "量子位",
-          "date": "2026-11-16",
-          "dateLabel": "11月16日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/510496.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "638e508e24f0",
-          "title": "SuperLink2026开启创投行业超级链接时刻，12月北京见",
-          "desc": "2026年12月2-3日，清科控股、投资界主办的SuperLink2026将在北京启幕，汇聚创投各方，设置多场垂直专场与特色活动，探讨行业趋势、挖掘投资机会。",
-          "source": "量子位",
-          "date": "2026-11-16",
-          "dateLabel": "11月16日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/510493.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "8d79c2d6bce3",
-          "title": "阿里正式发布Qwen4，智能体及编程能力进阶，迈向真实全场景",
-          "desc": "11月16日，阿里巴巴发布全新一代基座大模型Qwen4-Max",
-          "source": "量子位",
-          "date": "2026-11-16",
-          "dateLabel": "11月16日",
-          "tags": [
-            "model",
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/510486.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "c4a17035f113",
-          "title": "余承东发布新款问界M8：38万元起售，全系预埋L3架构",
-          "desc": "余承东重新明确分工",
-          "source": "量子位",
-          "date": "2026-11-16",
-          "dateLabel": "11月16日",
-          "tags": [
-            "research",
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/11/510436.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "8eaaa66b283c",
-          "title": "龙芯、海光老兵集结，通研院孵化的AGI芯片公司浮出水面！半年连融数亿元",
-          "desc": "杨立昆、李飞飞都在追问的事，通芯智能想用一颗芯片来回答。",
-          "source": "量子位",
-          "date": "2026-11-16",
-          "dateLabel": "11月16日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/11/510416.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "a484d233d4ca",
-          "title": "今天截止！2026年度AI表彰，错过再等一年！",
-          "desc": "量子位在寻找“能干”的答案",
-          "source": "量子位",
-          "date": "2026-11-16",
-          "dateLabel": "11月16日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/11/510382.html",
-          "image": "",
-          "color": "#7c3aed"
-        }
-      ]
     }
   ],
   "sourcesData": [
@@ -2965,6 +2912,6 @@
       "region": "cn"
     }
   ],
-  "updateTime": "2026-12-19 15:27",
-  "totalNews": 184
+  "updateTime": "2026-12-20 15:35",
+  "totalNews": 180
 }
