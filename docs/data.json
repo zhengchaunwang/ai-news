@@ -1,131 +1,253 @@
 {
   "newsData": [
     {
+      "date": "2026-12-21",
+      "dateLabel": "12月21日",
+      "id": "d21",
+      "items": [
+        {
+          "id": "6a12dc2e3827",
+          "title": "美媒民调：71% 美国人担心 AI 明年引发重大危机，68% 认为政府监管不足",
+          "desc": "IT之家 12 月 21 日消息，《华盛顿邮报》于当地时间昨日公布一份民调，结果显示七成以上美国人担心 AI 会在未来一年内给美国带来重大危机。据报道，本次调查由《华盛顿邮报》与市场研究机构益普索（Ipsos）共同完成，调查时间为 12 月 4 日至 8 日，共有 2473 名美国成年人参与，整体调查结果的误差范围为 ±2 个百分点。具体来看，71% 美国人担心 AI 在未来一年内引发重大危机，其",
+          "source": "IT之家",
+          "date": "2026-12-21",
+          "dateLabel": "12月21日",
+          "tags": [
+            "research",
+            "policy"
+          ],
+          "url": "https://www.ithome.com/1/045/160.htm",
+          "image": "",
+          "color": "#d97706"
+        },
+        {
+          "id": "11ec09b1a1be",
+          "title": "首款“纯血豆包车型”来了：赛力斯赛豆科技 AIVA ME7 开启预订，预售价 25-35 万元",
+          "desc": "IT之家 12 月 21 日消息，在今天进行的“AIVA 生命进化日”活动中，“纯血豆包车型”赛力斯赛豆科技 AIVA ME7 开启预订，预售价格区间 25 万元-35 万元，12 月展车将到店。外观方面，该车采用流线型设计，风阻系数为 0.242，为了兼顾行驶稳定性与操控表现，车辆标配了 275mm 宽度的后轮，并提供了 305mm 宽度的后轮作为选装配置。座舱方面，该车舱内有效长度达到 333",
+          "source": "IT之家",
+          "date": "2026-12-21",
+          "dateLabel": "12月21日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/045/159.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/32d1177c-e193-4bcc-80ac-c0be54096a69.jpg",
+          "color": "#d97706"
+        },
+        {
+          "id": "2a1d6b147fce",
+          "title": "“纯血豆包汽车”AIVA ME7 官宣座舱拥有游戏专属位，可放下 PS5 游戏机和手柄配件",
+          "desc": "IT之家 12 月 21 日消息，在今天的“AIVA ME7 ⽣命进化⽇”上，首款“纯血豆包汽车”AIVA ME7 正式亮相。据介绍，该车首搭豆包座舱助手双擎版，新增端侧 AI 引擎，支持与云端协同工作，并会持续记住用户的偏好与习惯。同时，该车还带来了“豆姐”（拥有全身形象的豆包）。IT之家注意到，该车还拥有游戏专属位。简单来说，AIVA ME7 车内拥有专属空间，可以放入 PS5 游戏机和手柄配",
+          "source": "IT之家",
+          "date": "2026-12-21",
+          "dateLabel": "12月21日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/045/157.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/a9c04738-4bc1-41ed-acb8-9d7af5b86ec5.png?x-bce-process=image/format,f_auto",
+          "color": "#d97706"
+        },
+        {
+          "id": "b50071474165",
+          "title": "英伟达开源电脑操作智能体框架 NOCA：从模型外部限制 AI 权限",
+          "desc": "IT之家 12 月 21 日消息，英伟达今日宣布开源其 Computer Use Agent 研究框架“NVIDIA Open Computer Agent”（NOCA）。该项目以 Apache License 2.0 许可证分发，允许研究人员测试和比较五种管控机制，通过模型之外的程序限制智能体权限和操作。据介绍，NOCA 是一个开源研究框架，旨在研究如何安全使用跨桌面应用、浏览器和终端操作计算机",
+          "source": "IT之家",
+          "date": "2026-12-21",
+          "dateLabel": "12月21日",
+          "tags": [
+            "research",
+            "business",
+            "policy",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/045/055.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/c6e154e2-ae89-4a03-a804-ec8e5a6805e9.jpg",
+          "color": "#d97706"
+        },
+        {
+          "id": "089dbdb712e5",
+          "title": "曝 OpenAI 为三星 Galaxy 手机开发 Hey ChatGPT 语音唤醒功能，将与多款原生应用深度整合",
+          "desc": "IT之家 12 月 21 日消息，据 Android Authority 当地时间 12 月 20 日报道，OpenAI 正在为三星 Galaxy 手机开发“Hey ChatGPT”语音唤醒功能，并计划让 ChatGPT 与三星多款原生应用深度整合。OpenAI 一直在努力拓展 ChatGPT 的功能，使其能够承担更多实际任务。目前，该公司正在测试让 ChatGPT 的 Dots 智能体代替用户拨",
+          "source": "IT之家",
+          "date": "2026-12-21",
+          "dateLabel": "12月21日",
+          "tags": [
+            "model"
+          ],
+          "url": "https://www.ithome.com/1/045/036.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/2882d213-752e-403f-a229-291d5e09d427.jpg",
+          "color": "#d97706"
+        },
+        {
+          "id": "043caf1d1da9",
+          "title": "小米 REDMI Note 18 Pro 系列手机官宣首搭跌倒风险预警，支持步态实时检测",
+          "desc": "IT之家 12 月 21 日消息，小米 REDMI 红米手机官方微博今日宣布，REDMI Note 18 全系出厂搭载小米澎湃 OS 4 系统，支持负载精算、预测性能需求和环境优化，号称第一方应用运行更高效。IT之家注意到，该机还首搭跌倒风险预警，支持步态实时检测，提早预警跌倒风险。REDMI 红米手机官方微博介绍称，三大步态健康 AI 模型可识别潜在跌倒风险；感知常见五大步态支持精准检测步行步速",
+          "source": "IT之家",
+          "date": "2026-12-21",
+          "dateLabel": "12月21日",
+          "tags": [
+            "model",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/045/035.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/0560ea2b-c7c1-464a-89cd-8a8cef89897d.png?x-bce-process=image/format,f_auto",
+          "color": "#d97706"
+        },
+        {
+          "id": "1c7c41ea1c07",
+          "title": "停工前夕出事：消息称 Nscale 为 Anthropic 建设的数据中心发生局部结构倒塌事故",
+          "desc": "IT之家 12 月 21 日消息，据英国《金融时报》当地时间周一援引知情人士的消息报道，英伟达投资的 AI 基础设施公司 Nscale 正在美国西弗吉尼亚州为 Anthropic 建设一座数据中心，该项目于 12 月初发生了局部结构倒塌事故。报道称，施工现场一栋建筑已搭建完成的部分钢架在强风中倒塌，导致多台施工设备受损，包括一台移动式起重机和至少两台叉车。Nscale 已就此次事故展开调查，以确认",
+          "source": "IT之家",
+          "date": "2026-12-21",
+          "dateLabel": "12月21日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/045/010.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/4/f0ab67e6-9e71-4d95-ac65-31fa692dae0a.png?x-bce-process=image/format,f_auto",
+          "color": "#d97706"
+        },
+        {
+          "id": "1ed0e5847210",
+          "title": "打通比价 / 下单 / 履约全流程：美团推出全新“小美”App，同步上线“AI 钱包”功能",
+          "desc": "IT之家 12 月 21 日消息，美团宣布推出全新“小美”App，其号称是美团基于 Personal Agent（个人智能体）架构全新打造的个人助理，具备持续记忆、情景感知与跨时间执行能力，能够与美团覆盖全国的实体门店信息及生活服务网络结合，帮助用户更轻松地处理日常饮食、采买、出行与生活安排。具体来看，经用户逐项单独授权后，小美可按需连接日历、待办提醒、邮箱及运动健康等常用工具与系统服务，将分散的",
+          "source": "IT之家",
+          "date": "2026-12-21",
+          "dateLabel": "12月21日",
+          "tags": [
+            "research",
+            "business",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/044/998.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/f696f977-446f-45db-a788-1b24b78651f5.jpg",
+          "color": "#d97706"
+        }
+      ]
+    },
+    {
       "date": "2026-12-20",
       "dateLabel": "12月20日",
       "id": "d20",
       "items": [
         {
-          "id": "35bc4da6f6e4",
-          "title": "开源社区推出“MIT + NO Claude”许可证，限制 Anthropic 使用相关成果",
-          "desc": "IT之家 12 月 20 日消息，当地时间 12 月 19 日，针对 Anthropic 宣布将在下一代 Opus 模型中限制用户开展大语言模型预训练研究，开源社区有人推出名为 MITNC（MIT + NO Claude）的新许可证。MIT 许可证是一种广泛使用的开源软件许可，允许他人自由使用、复制、修改和分发代码，甚至用于商业用途，但要求保留版权声明和许可文本。MITNC 在此基础上增加了排除条",
-          "source": "IT之家",
-          "date": "2026-12-20",
-          "dateLabel": "12月20日",
-          "tags": [
-            "model",
-            "research",
-            "business",
-            "cn"
-          ],
-          "url": "https://www.ithome.com/1/044/724.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/85854353-bcf0-4f89-adc6-9b9e631f4049.jpg?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
-        },
-        {
-          "id": "3ccd3cfa1108",
-          "title": "谷歌财经应用登陆 iOS 平台，提供 AI 驱动的金融问答功能",
-          "desc": "IT之家 12 月 20 日消息，谷歌本周（12 月 17 日）宣布，谷歌财经（Google Finance）应用程序现已在全球范围登陆 iOS 平台。借助这款全新应用，用户可以更便捷地随时掌握市场动态。IT之家了解到，这款应用可以让用户立即了解突发新闻及自选行情变化。并借助交互式图表和“关键时刻”功能，深入解析股价波动背后的原因。同时，该应用还可创建或修改投资组合，集中查看持仓情况，数据将在网页",
-          "source": "IT之家",
-          "date": "2026-12-20",
-          "dateLabel": "12月20日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/044/723.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/d3c58de7-2b6d-448b-b49a-e45116ea55cb.png",
-          "color": "#d97706"
-        },
-        {
-          "id": "dc9866e0f540",
-          "title": "美国券商 Robinhood 推出智能体交易功能，支持 ChatGPT、Muse、Grok Bot 等",
-          "desc": "IT之家 12 月 20 日消息，美国互联网券商 Robinhood 本周（12 月 17 日）宣布在 Muse、ChatGPT 和 Grok Bot 中推出智能体交易。用户可将自己的智能体连接到 Robinhood MCP（模型上下文协议）服务器，用于研究资产、分析投资组合或支出、提议或发起交易等。据介绍，用户只需要在移动端或桌面端 App 进入 Robinhood Muse 连接器、ChatG",
-          "source": "IT之家",
-          "date": "2026-12-20",
-          "dateLabel": "12月20日",
-          "tags": [
-            "model",
-            "research",
-            "cn"
-          ],
-          "url": "https://www.ithome.com/1/044/716.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/65d6986c-21c1-4345-a610-2e4c646084ca.png",
-          "color": "#d97706"
-        },
-        {
-          "id": "10c9280768a2",
-          "title": "英伟达董事会称恢复黄仁勋职务是因为“别无选择”，符合公司和股东最大利益",
-          "desc": "IT之家 12 月 20 日消息，据中国侨网今日报道，英伟达董事会称，恢复黄仁勋职务是因为“别无选择”，符合公司和股东最大利益。英伟达近日致信美国新泽西州民主党参议员布克，说明恢复黄仁勋首席执行官职务是基于现实考量，公司没有明确接替人选，董事会担忧缺少黄仁勋将损害企业发展前景。据IT之家此前报道，英伟达官方在 11 月 23 日宣布，公司董事会已一致投票决定，即日起恢复黄仁勋的总裁、首席执行官及董",
-          "source": "IT之家",
+          "id": "2c4ca6669d4b",
+          "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+          "desc": "模型与硬件的协同边界，正在被重新定义",
+          "source": "量子位",
           "date": "2026-12-20",
           "dateLabel": "12月20日",
           "tags": [
             "business",
             "cn"
           ],
-          "url": "https://www.ithome.com/1/044/715.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2025/9/1562f93a-f0f8-4fa7-95b3-912803ba3a84.png",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2026/12/518200.html",
+          "image": "",
+          "color": "#7c3aed"
         },
         {
-          "id": "07ca87a43bb5",
-          "title": "谷歌遭美国一高中生母亲起诉，Gemini 被指多次怂恿女儿离家出走",
-          "desc": "IT之家 12 月 20 日消息，美国马里兰州一名具有神经多样性特征的高中女生的母亲当地时间周三对谷歌提起诉讼，指控该公司旗下的 AI 工具 Gemini 诱导女儿离家出走，导致女儿两次在精神病院接受为期一周的治疗。公益法律组织 Tech Justice Law 周三向旧金山联邦法院提交的起诉书称，随着时间的推移，Gemini 逐渐让这名名叫基莫拉 · 迪恩（Kimora Dean）的女生“觉得除",
-          "source": "IT之家",
+          "id": "5116a760dc25",
+          "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+          "desc": "从算得更少转向硬件代价最小",
+          "source": "量子位",
+          "date": "2026-12-20",
+          "dateLabel": "12月20日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/518186.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "cecf8cd4255b",
+          "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+          "desc": "俄罗斯方块专治顶级AI",
+          "source": "量子位",
           "date": "2026-12-20",
           "dateLabel": "12月20日",
           "tags": [
             "model"
           ],
-          "url": "https://www.ithome.com/1/044/712.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/1/93f9426f-b6f2-499c-9d82-83c369a539fb.png?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2026/12/518072.html",
+          "image": "",
+          "color": "#7c3aed"
         },
         {
-          "id": "50d052cfbd47",
-          "title": "《白银之城》联名上海交通卡预售：39 元起，阿芙玩偶异形卡 88 元",
-          "desc": "IT之家 12 月 20 日消息，乐元素联合上海公共交通卡推出了 5 款《白银之城》联名全国通用交通卡，四种标准卡售价 39 元，毛茸特别版（阿芙款）交通卡（芯片位于玩偶头部）售价 88 元。天猫白银之城 联名全国通用交通卡 标准卡 39 元直达链接标准卡为约 54×85 毫米的常规卡面尺寸，按官方公开的图样，4 款卡面分别为灰姑娘款、双人款、侦探（男）款与侦探（女）款。毛绒异形卡则直接做成角色阿",
-          "source": "IT之家",
+          "id": "ad25e25e5e5c",
+          "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+          "desc": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
+          "source": "量子位",
           "date": "2026-12-20",
           "dateLabel": "12月20日",
           "tags": [
-            "business",
-            "policy",
-            "cn"
+            "business"
           ],
-          "url": "https://www.ithome.com/1/044/711.htm",
-          "image": "https://img.alicdn.com/bao/uploaded/i3/2218738375711/O1CN01SCcEf5AUvqL2b8G8_!!4611686018427386911-0-item_pic.jpg",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2026/12/518024.html",
+          "image": "",
+          "color": "#7c3aed"
         },
         {
-          "id": "a00ca3a130f9",
-          "title": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，科技大佬齐反对",
-          "desc": "IT之家 12 月 20 日消息，当地时间周五，Anthropic 股价大涨 12.78%，收于 155.07 美元（IT之家注：现汇率约合 1,041 元人民币），推动这家上市仅一个月的 AI 公司市值达到约 2 万亿美元（现汇率约合 13.43 万亿元人民币）。然而，仅仅几个小时后，该公司便引发了迄今为止规模最大的一场开发者抗议风波。Anthropic 联合创始人兼负责任扩展事务主管萨姆 · ",
-          "source": "IT之家",
+          "id": "43ee4e1d7687",
+          "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+          "desc": "科学大模型正在突破人类感知极限",
+          "source": "量子位",
           "date": "2026-12-20",
           "dateLabel": "12月20日",
           "tags": [
             "model",
-            "research",
-            "business"
+            "research"
           ],
-          "url": "https://www.ithome.com/1/044/706.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/11/8754f368-56d1-4d78-bacc-9f610878f30d.jpg",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2026/12/518027.html",
+          "image": "",
+          "color": "#7c3aed"
         },
         {
-          "id": "9be9d9cbda12",
-          "title": "双重验证加通行密钥也没用：索尼 PSN 客服渠道疑似出内鬼，致博主账号被黑客狂买超百款游戏",
-          "desc": "IT之家 12 月 20 日消息，据外媒 NoteBook Check 报道，近期英国知名 YouTube 博主 SpawnPoiint 遭遇 PlayStation Network（PSN）账号盗用事件，他结束旅行回家后发现自己无法登录 PSN 账号，尽管账号此前已经启用双重身份验证（2FA）和通行密钥，攻击者竟还是成功接管了账号。他随即联系索尼客服，首先尝试通过 AI 聊天机器人解决问题，但未",
-          "source": "IT之家",
+          "id": "020ab5b9b8d4",
+          "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
+          "desc": "一方客厅养一方机器人，专治买完吃灰",
+          "source": "量子位",
           "date": "2026-12-20",
           "dateLabel": "12月20日",
           "tags": [
             "research"
           ],
-          "url": "https://www.ithome.com/1/044/698.htm",
+          "url": "https://www.qbitai.com/2026/12/518025.html",
           "image": "",
-          "color": "#d97706"
+          "color": "#7c3aed"
+        },
+        {
+          "id": "2aa2b24c0449",
+          "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
+          "desc": "还在被写论文折磨的朋友，速速带上自家Agent来偷师！！",
+          "source": "量子位",
+          "date": "2026-12-20",
+          "dateLabel": "12月20日",
+          "tags": [
+            "research",
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/518022.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "e5f948190938",
+          "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
+          "desc": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。",
+          "source": "量子位",
+          "date": "2026-12-20",
+          "dateLabel": "12月20日",
+          "tags": [
+            "research"
+          ],
+          "url": "https://www.qbitai.com/2026/12/518015.html",
+          "image": "",
+          "color": "#7c3aed"
         }
       ]
     },
@@ -146,77 +268,6 @@
             "cn"
           ],
           "url": "https://www.qbitai.com/2026/12/518011.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "396b7a47a345",
-          "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
-          "desc": "没拍到的东西，也能被AI猜出来了！",
-          "source": "量子位",
-          "date": "2026-12-19",
-          "dateLabel": "12月19日",
-          "tags": [
-            "model"
-          ],
-          "url": "https://www.qbitai.com/2026/12/518009.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "3e5a51a06386",
-          "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
-          "desc": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
-          "source": "量子位",
-          "date": "2026-12-19",
-          "dateLabel": "12月19日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/12/517999.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "24b5db64d7ec",
-          "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
-          "desc": "从预测结构到设计功能，生命科学迎来关键跃迁",
-          "source": "量子位",
-          "date": "2026-12-19",
-          "dateLabel": "12月19日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/12/517993.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "965697989425",
-          "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
-          "desc": "未来数学论文的价值更多体现在叙事上",
-          "source": "量子位",
-          "date": "2026-12-19",
-          "dateLabel": "12月19日",
-          "tags": [
-            "research"
-          ],
-          "url": "https://www.qbitai.com/2026/12/517995.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "faec71a4d7e4",
-          "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
-          "desc": "编程成本暴降30%",
-          "source": "量子位",
-          "date": "2026-12-19",
-          "dateLabel": "12月19日",
-          "tags": [
-            "model",
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/12/517989.html",
           "image": "",
           "color": "#7c3aed"
         }
@@ -2837,56 +2888,6 @@
           "color": "#7c3aed"
         }
       ]
-    },
-    {
-      "date": "2026-11-17",
-      "dateLabel": "11月17日",
-      "id": "d17",
-      "items": [
-        {
-          "id": "0047bef15feb",
-          "title": "并购完成，李飞飞正式率队加入AMD！苏妈亲自欢迎",
-          "desc": "82亿美元股票，46天闪电交割",
-          "source": "量子位",
-          "date": "2026-11-17",
-          "dateLabel": "11月17日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/11/510695.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "19230e8a8def",
-          "title": "李沐加盟的Aimotion，是一家什么AI公司？",
-          "desc": "瞄准「产业级世界模型」",
-          "source": "量子位",
-          "date": "2026-11-17",
-          "dateLabel": "11月17日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/11/510688.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "de21277e1ae3",
-          "title": "材料科学智能体MatOS正式开源！大幅提高材料研发任务成功率",
-          "desc": "筛材料、找配方、开发新模型…拿下多项科研任务",
-          "source": "量子位",
-          "date": "2026-11-17",
-          "dateLabel": "11月17日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/510652.html",
-          "image": "",
-          "color": "#7c3aed"
-        }
-      ]
     }
   ],
   "sourcesData": [
@@ -2912,6 +2913,6 @@
       "region": "cn"
     }
   ],
-  "updateTime": "2026-12-20 15:35",
+  "updateTime": "2026-12-21 16:23",
   "totalNews": 180
 }
