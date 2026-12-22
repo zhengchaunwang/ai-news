@@ -1,6 +1,134 @@
 {
   "newsData": [
     {
+      "date": "2026-12-22",
+      "dateLabel": "12月22日",
+      "id": "d22",
+      "items": [
+        {
+          "id": "ec8914f15d22",
+          "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
+          "desc": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据",
+          "source": "量子位",
+          "date": "2026-12-22",
+          "dateLabel": "12月22日",
+          "tags": [
+            "model",
+            "policy"
+          ],
+          "url": "https://www.qbitai.com/2026/12/518786.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "69186c7b758f",
+          "title": "5系报价跌破23万？！宝马降价降出热搜了",
+          "desc": "宝马紧急回应",
+          "source": "量子位",
+          "date": "2026-12-22",
+          "dateLabel": "12月22日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/518770.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "f4089c52122e",
+          "title": "获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测",
+          "desc": "Token 用得起，也用得放心",
+          "source": "量子位",
+          "date": "2026-12-22",
+          "dateLabel": "12月22日",
+          "tags": [
+            "research",
+            "policy",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/518764.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "0521364b7fa4",
+          "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
+          "desc": "本来只是查个小漏洞，结果一路追到了1996年",
+          "source": "量子位",
+          "date": "2026-12-22",
+          "dateLabel": "12月22日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/518752.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "183f22330e0b",
+          "title": "国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）",
+          "desc": "奥特曼&达里奥专属小情歌笑拉了",
+          "source": "量子位",
+          "date": "2026-12-22",
+          "dateLabel": "12月22日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/518730.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "b7e0558b5159",
+          "title": "2026「节点鲲鹏榜」正式揭晓：十大榜单见证中国商业新增长",
+          "desc": "2026「节点鲲鹏榜」正式揭晓：十大榜单见证中国商业新增长",
+          "source": "量子位",
+          "date": "2026-12-22",
+          "dateLabel": "12月22日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/518713.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "fa7fae8e200d",
+          "title": "2027节点增长大会成功举办，AI如何重构增长，20余位嘉宾给出答案！",
+          "desc": "12月18日，由节点财经主办的2027节点增长大会在北京·国家广告产业园成功举行。",
+          "source": "量子位",
+          "date": "2026-12-22",
+          "dateLabel": "12月22日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/518701.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "86f0190c2117",
+          "title": "《中国具身智能商业化报告（2026）》发布，五大年度科技榜单揭晓",
+          "desc": "12月19日，“迈向2027：科技品牌之夜”活动在北京举行。",
+          "source": "量子位",
+          "date": "2026-12-22",
+          "dateLabel": "12月22日",
+          "tags": [
+            "research",
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/518693.html",
+          "image": "",
+          "color": "#7c3aed"
+        }
+      ]
+    },
+    {
       "date": "2026-12-21",
       "dateLabel": "12月21日",
       "id": "d21",
@@ -2838,56 +2966,6 @@
           "color": "#7c3aed"
         }
       ]
-    },
-    {
-      "date": "2026-11-18",
-      "dateLabel": "11月18日",
-      "id": "d18",
-      "items": [
-        {
-          "id": "38acfc0a8098",
-          "title": "Gemini新模型Neon箭在弦上，网友：遍历元素周期表？",
-          "desc": "氖人寻味！",
-          "source": "量子位",
-          "date": "2026-11-18",
-          "dateLabel": "11月18日",
-          "tags": [
-            "model"
-          ],
-          "url": "https://www.qbitai.com/2026/11/510922.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "de29103a7d9a",
-          "title": "GPT-6.2难产！OpenAI怕了",
-          "desc": "OpenAI也终于活成了2022年谷歌的样子",
-          "source": "量子位",
-          "date": "2026-11-18",
-          "dateLabel": "11月18日",
-          "tags": [
-            "model"
-          ],
-          "url": "https://www.qbitai.com/2026/11/510914.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "4d775615f86d",
-          "title": "全球首个医疗健康AI独立评测与分析平台InclusionMed正式上线",
-          "desc": "近日，全球首个医疗健康 AI 独立评测与分析平台InclusionMed 正式上线",
-          "source": "量子位",
-          "date": "2026-11-18",
-          "dateLabel": "11月18日",
-          "tags": [
-            "research",
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/11/510916.html",
-          "image": "",
-          "color": "#7c3aed"
-        }
-      ]
     }
   ],
   "sourcesData": [
@@ -2913,6 +2991,6 @@
       "region": "cn"
     }
   ],
-  "updateTime": "2026-12-21 16:23",
-  "totalNews": 180
+  "updateTime": "2026-12-22 16:27",
+  "totalNews": 185
 }
