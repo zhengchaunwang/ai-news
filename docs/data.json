@@ -1,10 +1,159 @@
 {
   "newsData": [
     {
+      "date": "2026-12-24",
+      "dateLabel": "12月24日",
+      "id": "d24",
+      "items": [
+        {
+          "id": "6184c779903a",
+          "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+          "desc": "将大语言模型领域的强化学习方法，用到机器人操作上。",
+          "source": "量子位",
+          "date": "2026-12-24",
+          "dateLabel": "12月24日",
+          "tags": [
+            "research"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519232.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "5d3cc7b98931",
+          "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
+          "desc": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
+          "source": "量子位",
+          "date": "2026-12-24",
+          "dateLabel": "12月24日",
+          "tags": [
+            "model"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519214.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "e7f307503dfe",
+          "title": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有",
+          "desc": "AI办公四强浮出水面。",
+          "source": "量子位",
+          "date": "2026-12-24",
+          "dateLabel": "12月24日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519165.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "8bb9c2f01183",
+          "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
+          "desc": "通用AI的工业化改造",
+          "source": "量子位",
+          "date": "2026-12-24",
+          "dateLabel": "12月24日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519077.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "7545c89ff4c7",
+          "title": "键盘鼠标“失宠”？AI 巨头集体押注语音交互",
+          "desc": "IT之家 12 月 24 日消息，CNBC 昨日（12 月 23 日）发布博文，报道称用了几十年的键盘和鼠标，正面临 AI 语音交互的挑战。OpenAI、Anthropic 和 Meta 等主流公司接连发布支持语音操作的 AI 产品和服务，希望抢占新兴的语音 AI 市场。OpenAI 上周推出的 Skydive，让用户直接开口指挥电脑。它能在不同应用之间点击、输入和切换，用户还可以实时反馈、随时调",
+          "source": "IT之家",
+          "date": "2026-12-24",
+          "dateLabel": "12月24日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/046/943.htm",
+          "image": "",
+          "color": "#d97706"
+        },
+        {
+          "id": "17e05a47a8e8",
+          "title": "Anthropic 为 Claude Code 加入跨项目通信支持，用户不用再当 AI 的“传话筒”",
+          "desc": "IT之家 12 月 24 日消息，Anthropic 今日宣布 Claude Code 新增跨项目通信功能，用户现在可以让不同 Projects（项目）中的 Claude 直接互相发送消息，查询信息、传递决策或交接任务，无需再手动切换项目、复制粘贴内容，当 AI 的“传话筒”。根据 Claude Code 官方更新日志，Projects 现已支持项目间互发消息，该功能目前处于 Beta 测试阶段，",
+          "source": "IT之家",
+          "date": "2026-12-24",
+          "dateLabel": "12月24日",
+          "tags": [
+            "model"
+          ],
+          "url": "https://www.ithome.com/1/046/942.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/266eb58b-b53e-47c9-9282-a3c8648ce2e7.png",
+          "color": "#d97706"
+        },
+        {
+          "id": "6c153a75fdae",
+          "title": "OpenAI 计划开设自营体验空间，展示、销售神秘硬件设备",
+          "desc": "IT之家 12 月 24 日消息，据《财富》杂志昨天报道，OpenAI 已在谋划其首款硬件设备的销售渠道，让消费者能够在这款产品上市后，前往最适合的场所上手体验。据 OpenAI 近期发布的招聘信息，OpenAI 除了通过第三方经销商销售设备，还计划开设自营零售体验空间，让消费者能够上手体验、购买硬件产品，并自行控制商品的陈列展示体验，清晰传达产品设计理念。零售策略是这款产品上市计划的重要部分，甚",
+          "source": "IT之家",
+          "date": "2026-12-24",
+          "dateLabel": "12月24日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/046/937.htm",
+          "image": "",
+          "color": "#d97706"
+        },
+        {
+          "id": "e8c3e060d497",
+          "title": "曝 OpenAI 奥尔特曼砸 3000 万美元打造“末日豪华庇护所”",
+          "desc": "IT之家 12 月 24 日消息，《加州邮报》于 12 月 21 日发布博文，报道称 OpenAI 首席执行官萨姆 · 奥尔特曼（Sam Altman）被曝已斥资至少 3,000 万美元（IT之家注：现汇率约合 2.01 亿元人民币），购买、翻新并加固其位于纳帕谷的庄园，其中包括疑似防辐射掩体的“末日庇护所”。该庄园位于葡萄酒之乡绿谷牧场（Green Valley Ranch），奥尔特曼于 202",
+          "source": "IT之家",
+          "date": "2026-12-24",
+          "dateLabel": "12月24日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/046/936.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/d0441fdf-1e5e-4790-8c6c-2323c5e23874.png",
+          "color": "#d97706"
+        }
+      ]
+    },
+    {
       "date": "2026-12-23",
       "dateLabel": "12月23日",
       "id": "d23",
       "items": [
+        {
+          "id": "122e24e3d170",
+          "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+          "desc": "从数据基座到统一训练，让具身模型更快跑起来",
+          "source": "量子位",
+          "date": "2026-12-23",
+          "dateLabel": "12月23日",
+          "tags": [
+            "research",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519073.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "3b311dda3c98",
+          "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+          "desc": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
+          "source": "量子位",
+          "date": "2026-12-23",
+          "dateLabel": "12月23日",
+          "tags": [
+            "model",
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519067.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
         {
           "id": "9dbde68d04a5",
           "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
@@ -63,65 +212,6 @@
           "url": "https://www.qbitai.com/2026/12/518952.html",
           "image": "",
           "color": "#7c3aed"
-        },
-        {
-          "id": "e055a82fd851",
-          "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
-          "desc": "虚拟细胞研发的新药正式进入人体试验阶段。",
-          "source": "量子位",
-          "date": "2026-12-23",
-          "dateLabel": "12月23日",
-          "tags": [
-            "policy",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/12/518946.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "d558e82333dd",
-          "title": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
-          "desc": "摩尔线程将于12月29日至30日在北京举行MUSA开发者大会",
-          "source": "量子位",
-          "date": "2026-12-23",
-          "dateLabel": "12月23日",
-          "tags": [
-            "research",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/12/518942.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "dc6346f761bb",
-          "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
-          "desc": "“已经一年没手写代码了”",
-          "source": "量子位",
-          "date": "2026-12-23",
-          "dateLabel": "12月23日",
-          "tags": [
-            "model"
-          ],
-          "url": "https://www.qbitai.com/2026/12/518900.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "dbe2f9739583",
-          "title": "消息称荣耀 Robot Phone 手机二代也在做，暂定明年 Q2 登场",
-          "desc": "IT之家 12 月 23 日消息，博主 @旺仔百事通 今日发文透露，荣耀 Robot Phone 二代也在做，暂定明年 Q2 登场。他表示：“这个时间也算是个甜点时间，肯定没有一代那么迟了，一代的很多痛点也会解决。”据IT之家此前报道，今年 8 月 12 日，全球首款机器人手机 —— 荣耀 Robot Phone 正式发布，定价 9,999 元起。该机是荣耀与顶级电影摄影机厂商 ARRI（阿莱）合",
-          "source": "IT之家",
-          "date": "2026-12-23",
-          "dateLabel": "12月23日",
-          "tags": [
-            "research",
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/046/353.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/7caf368a-a5db-425b-932a-8f76c7d31149.jpg?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
         }
       ]
     },
@@ -2850,75 +2940,6 @@
           "color": "#d97706"
         }
       ]
-    },
-    {
-      "date": "2026-11-20",
-      "dateLabel": "11月20日",
-      "id": "d20",
-      "items": [
-        {
-          "id": "b1f02c591a02",
-          "title": "昇腾算力训出了双榜SOTA的具身世界模型，华为云这次想把整套底座开放出来",
-          "desc": "国产算力的成熟，把具身竞争维度从「芯片有多强」，拉入了一个比拼训练效率、数据规模、部署成本和场景落地速度的多维战场。",
-          "source": "量子位",
-          "date": "2026-11-20",
-          "dateLabel": "11月20日",
-          "tags": [
-            "research",
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/511610.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "f5724a1e48bf",
-          "title": "新浪新闻·2026探索大会在京举行 虚实交融共探智能时代共生新图景",
-          "desc": "11月19日，由微博与新浪新闻联合主办的“新浪新闻·2026探索大会”在北京举办。",
-          "source": "量子位",
-          "date": "2026-11-20",
-          "dateLabel": "11月20日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/511603.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "f71ffc8eac7b",
-          "title": "双系统决策+双层自进化，Agnes让Agent效率最高提速14倍，成本骤降至1/27！",
-          "desc": "已开源Agnes Harness",
-          "source": "量子位",
-          "date": "2026-11-20",
-          "dateLabel": "11月20日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/511582.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "ce90b563e77b",
-          "title": "具身机器人进入真机时代，华为云CloudRobo开始组队发力了",
-          "desc": "一批卡可以轮流服务多家公司，一次适配也能让更多团队受益。算力不必家家从头买，工程上的坑也不用家家重新踩。",
-          "source": "量子位",
-          "date": "2026-11-20",
-          "dateLabel": "11月20日",
-          "tags": [
-            "research",
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/511426.html",
-          "image": "",
-          "color": "#7c3aed"
-        }
-      ]
     }
   ],
   "sourcesData": [
@@ -2944,6 +2965,6 @@
       "region": "cn"
     }
   ],
-  "updateTime": "2026-12-23 16:19",
-  "totalNews": 182
+  "updateTime": "2026-12-24 16:17",
+  "totalNews": 184
 }
