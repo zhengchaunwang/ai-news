@@ -1,121 +1,163 @@
 {
   "newsData": [
     {
+      "date": "2026-12-25",
+      "dateLabel": "12月25日",
+      "id": "d25",
+      "items": [
+        {
+          "id": "aa9ae0de17d2",
+          "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+          "desc": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+          "source": "量子位",
+          "date": "2026-12-25",
+          "dateLabel": "12月25日",
+          "tags": [
+            "model",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519501.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "436dad4d5e63",
+          "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+          "desc": "Adam之父也差点丢饭碗",
+          "source": "量子位",
+          "date": "2026-12-25",
+          "dateLabel": "12月25日",
+          "tags": [
+            "research"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519486.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "df5686cfcb47",
+          "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+          "desc": "脏数据清洗、网页开发一句话搞定",
+          "source": "量子位",
+          "date": "2026-12-25",
+          "dateLabel": "12月25日",
+          "tags": [
+            "policy",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519467.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "0059d71dfdd7",
+          "title": "罕见，马斯克刚收购了一家德国公司",
+          "desc": "“需要制造制造机器的机器”",
+          "source": "量子位",
+          "date": "2026-12-25",
+          "dateLabel": "12月25日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519455.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "53770fa3401d",
+          "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+          "desc": "模型、MCP、Agent三大网关合一",
+          "source": "量子位",
+          "date": "2026-12-25",
+          "dateLabel": "12月25日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519436.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "d7957206a9ad",
+          "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+          "desc": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
+          "source": "量子位",
+          "date": "2026-12-25",
+          "dateLabel": "12月25日",
+          "tags": [
+            "model",
+            "research",
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519396.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "7323df123397",
+          "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+          "desc": "方言也没问题",
+          "source": "量子位",
+          "date": "2026-12-25",
+          "dateLabel": "12月25日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519374.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "73ead698f0b5",
+          "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+          "desc": "17个Agent，自己把婚结了、娃养了",
+          "source": "量子位",
+          "date": "2026-12-25",
+          "dateLabel": "12月25日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519354.html",
+          "image": "",
+          "color": "#7c3aed"
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "dateLabel": "12月24日",
       "id": "d24",
       "items": [
         {
-          "id": "6184c779903a",
-          "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
-          "desc": "将大语言模型领域的强化学习方法，用到机器人操作上。",
-          "source": "量子位",
-          "date": "2026-12-24",
-          "dateLabel": "12月24日",
-          "tags": [
-            "research"
-          ],
-          "url": "https://www.qbitai.com/2026/12/519232.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "5d3cc7b98931",
-          "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
-          "desc": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
-          "source": "量子位",
-          "date": "2026-12-24",
-          "dateLabel": "12月24日",
-          "tags": [
-            "model"
-          ],
-          "url": "https://www.qbitai.com/2026/12/519214.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "e7f307503dfe",
-          "title": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有",
-          "desc": "AI办公四强浮出水面。",
+          "id": "a602fbd7355b",
+          "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
+          "desc": "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会",
           "source": "量子位",
           "date": "2026-12-24",
           "dateLabel": "12月24日",
           "tags": [
             "business"
           ],
-          "url": "https://www.qbitai.com/2026/12/519165.html",
+          "url": "https://www.qbitai.com/2026/12/519330.html",
           "image": "",
           "color": "#7c3aed"
         },
         {
-          "id": "8bb9c2f01183",
-          "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
-          "desc": "通用AI的工业化改造",
+          "id": "8458b08ae42b",
+          "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+          "desc": "亮出中国版“AI联合科学家”",
           "source": "量子位",
           "date": "2026-12-24",
           "dateLabel": "12月24日",
           "tags": [
-            "business"
+            "business",
+            "cn"
           ],
-          "url": "https://www.qbitai.com/2026/12/519077.html",
+          "url": "https://www.qbitai.com/2026/12/519324.html",
           "image": "",
           "color": "#7c3aed"
-        },
-        {
-          "id": "7545c89ff4c7",
-          "title": "键盘鼠标“失宠”？AI 巨头集体押注语音交互",
-          "desc": "IT之家 12 月 24 日消息，CNBC 昨日（12 月 23 日）发布博文，报道称用了几十年的键盘和鼠标，正面临 AI 语音交互的挑战。OpenAI、Anthropic 和 Meta 等主流公司接连发布支持语音操作的 AI 产品和服务，希望抢占新兴的语音 AI 市场。OpenAI 上周推出的 Skydive，让用户直接开口指挥电脑。它能在不同应用之间点击、输入和切换，用户还可以实时反馈、随时调",
-          "source": "IT之家",
-          "date": "2026-12-24",
-          "dateLabel": "12月24日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/046/943.htm",
-          "image": "",
-          "color": "#d97706"
-        },
-        {
-          "id": "17e05a47a8e8",
-          "title": "Anthropic 为 Claude Code 加入跨项目通信支持，用户不用再当 AI 的“传话筒”",
-          "desc": "IT之家 12 月 24 日消息，Anthropic 今日宣布 Claude Code 新增跨项目通信功能，用户现在可以让不同 Projects（项目）中的 Claude 直接互相发送消息，查询信息、传递决策或交接任务，无需再手动切换项目、复制粘贴内容，当 AI 的“传话筒”。根据 Claude Code 官方更新日志，Projects 现已支持项目间互发消息，该功能目前处于 Beta 测试阶段，",
-          "source": "IT之家",
-          "date": "2026-12-24",
-          "dateLabel": "12月24日",
-          "tags": [
-            "model"
-          ],
-          "url": "https://www.ithome.com/1/046/942.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/266eb58b-b53e-47c9-9282-a3c8648ce2e7.png",
-          "color": "#d97706"
-        },
-        {
-          "id": "6c153a75fdae",
-          "title": "OpenAI 计划开设自营体验空间，展示、销售神秘硬件设备",
-          "desc": "IT之家 12 月 24 日消息，据《财富》杂志昨天报道，OpenAI 已在谋划其首款硬件设备的销售渠道，让消费者能够在这款产品上市后，前往最适合的场所上手体验。据 OpenAI 近期发布的招聘信息，OpenAI 除了通过第三方经销商销售设备，还计划开设自营零售体验空间，让消费者能够上手体验、购买硬件产品，并自行控制商品的陈列展示体验，清晰传达产品设计理念。零售策略是这款产品上市计划的重要部分，甚",
-          "source": "IT之家",
-          "date": "2026-12-24",
-          "dateLabel": "12月24日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/046/937.htm",
-          "image": "",
-          "color": "#d97706"
-        },
-        {
-          "id": "e8c3e060d497",
-          "title": "曝 OpenAI 奥尔特曼砸 3000 万美元打造“末日豪华庇护所”",
-          "desc": "IT之家 12 月 24 日消息，《加州邮报》于 12 月 21 日发布博文，报道称 OpenAI 首席执行官萨姆 · 奥尔特曼（Sam Altman）被曝已斥资至少 3,000 万美元（IT之家注：现汇率约合 2.01 亿元人民币），购买、翻新并加固其位于纳帕谷的庄园，其中包括疑似防辐射掩体的“末日庇护所”。该庄园位于葡萄酒之乡绿谷牧场（Green Valley Ranch），奥尔特曼于 202",
-          "source": "IT之家",
-          "date": "2026-12-24",
-          "dateLabel": "12月24日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/046/936.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/d0441fdf-1e5e-4790-8c6c-2323c5e23874.png",
-          "color": "#d97706"
         }
       ]
     },
@@ -2817,129 +2859,6 @@
           "color": "#7c3aed"
         }
       ]
-    },
-    {
-      "date": "2026-11-21",
-      "dateLabel": "11月21日",
-      "id": "d21",
-      "items": [
-        {
-          "id": "49aa05b7efc8",
-          "title": "研究人员开发可生物降解纳米材料，有望让唇腭裂儿童再生颌骨",
-          "desc": "IT之家 11 月 21 日消息，据 ScitechDaily 报道，悉尼大学与昆士兰大学的研究人员近日开发出一种可生物降解的新型纳米材料，有望帮助先天性唇腭裂儿童再生缺失的颌骨。公开信息显示，唇腭裂是较为常见的先天性疾病，约每 700 名新生儿中就有 1 名受到影响。该疾病通常是由于胎儿发育期间，上唇或口腔顶部的组织未能完全融合所致。由此产生的颌骨缺损是治疗过程中最棘手的问题之一，可能影响患者的",
-          "source": "IT之家",
-          "date": "2026-11-21",
-          "dateLabel": "11月21日",
-          "tags": [
-            "research"
-          ],
-          "url": "https://www.ithome.com/1/030/413.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/11/a31f0c9f-f7e7-4f3d-b0ff-147c9b58adc5.png",
-          "color": "#d97706"
-        },
-        {
-          "id": "e11f118c67ea",
-          "title": "蔚来官宣 NWM 3.0 世界模型，11 月 25 日在 NIO IN 2026 蔚来创新科技日发布",
-          "desc": "IT之家 11 月 21 日消息，蔚来今日宣布，在即将于 11 月 25 日举办的 NIO IN 2026 蔚来创新科技日上，将正式发布 NWM 3.0 世界模型。官方表示，NWM 3.0 将会在模型架构、闭环训练、跨域融合等方面，带来蔚来智能辅助驾驶团队对物理世界人工智能的最新思考与探索成果，敬请期待。据IT之家此前报道，2024 年 7 月，蔚来发布行业首个智能辅助驾驶世界模型 ——「蔚来世界",
-          "source": "IT之家",
-          "date": "2026-11-21",
-          "dateLabel": "11月21日",
-          "tags": [
-            "research",
-            "business",
-            "cn"
-          ],
-          "url": "https://www.ithome.com/1/030/410.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/11/218dfb16-8198-4c9b-965a-ee24a59b5e25.jpg?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
-        },
-        {
-          "id": "539fbbf4e9b9",
-          "title": "魅族 MIFI N1 随身 Wi-Fi 发售：搭移芯 EC800LE 芯片，3000mAh 电池，39 元起",
-          "desc": "IT之家 11 月 21 日消息，魅族 MIFI N1 随身 Wi-Fi 现已在京东上架发售，首发价 39 元起。京东魅族随身 Wi-Fi 券后 39 元领 5 元券据介绍，这款随身 Wi-Fi 搭载移芯 EC800LE，集成基带、射频、电源管理，支持智能切网；尺寸为 96.6×58×14.8mm，重约 102g；支持 Wi-Fi 6 协议，下行峰值 150Mbps；电池容量 3000mAh，通过",
-          "source": "IT之家",
-          "date": "2026-11-21",
-          "dateLabel": "11月21日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.ithome.com/1/030/407.htm",
-          "image": "https://img14.360buyimg.com/pop/jfs/t1/528485/3/14324/57397/6ac71148Ffeb14460/00833e83e8f18a20.png",
-          "color": "#d97706"
-        },
-        {
-          "id": "098dd007a7b1",
-          "title": "韩国首次利用紧急灾难通知“0 级短信”打击 AI 辅助作弊行为，成功在高考中抓获 54 名违规考生",
-          "desc": "IT之家 11 月 21 日消息，据《韩国先驱报》报道，韩国教育部在 2027 学年度大学修学能力考试（韩国高考）中，首次利用紧急灾难通知“0 级短信”协助打击考试作弊行为，以此成功抓获 54 名违规考生。连同其他检查手段在内，累计有 111 名考生被查出携带违禁设备。根据韩国媒体报道，考试当天上午 8 时 30 分，也就是正式开考前 10 分钟，第一轮紧急警报响起，共有 31 名考生因携带未经允",
-          "source": "IT之家",
-          "date": "2026-11-21",
-          "dateLabel": "11月21日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/030/387.htm",
-          "image": "",
-          "color": "#d97706"
-        },
-        {
-          "id": "06fad12f56ee",
-          "title": "微软回应 To Do 待办应用明年停服，承诺帮用户“平稳过渡”",
-          "desc": "IT之家 11 月 21 日消息，科技媒体 NeoWin 今天（11 月 21 日）刊发来自微软 AI 和智能体产品总监霍华德 · 克劳（Howard Crow），回应旗下任务管理应用 Microsoft To Do 停运事件。IT之家曾于 11 月 19 日报道，微软官网发布公告，Microsoft To Do 将于 2027 年 6 月 30 日停用，包括网页版、Windows、Mac、iOS",
-          "source": "IT之家",
-          "date": "2026-11-21",
-          "dateLabel": "11月21日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/030/385.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/11/2e4473f0-5303-438c-a51f-d2c679ec5784.jpg",
-          "color": "#d97706"
-        },
-        {
-          "id": "b49cdb7f329a",
-          "title": "谷歌为 Gemini 上线 GIF 动态图片生成功能，由 Omni 1.2 Flash 模型驱动",
-          "desc": "IT之家 11 月 21 日消息，谷歌宣布为 Gemini 上线 GIF 生成功能，相应功能由视频模型 Gemini Omni 1.2 Flash 驱动，可生成循环动态图效和搞笑表情包。该功能面向所有 Google AI 订阅用户开放，并在美国、日本、韩国、澳大利亚、加拿大、英国、德国和法国免费。用户可在主聊天输入提示词，或在图像与视频工具中选择 GIF 并描述需求，等待片刻即可生成图片。IT之家",
-          "source": "IT之家",
-          "date": "2026-11-21",
-          "dateLabel": "11月21日",
-          "tags": [
-            "model",
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/030/381.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/11/11f8c7d1-a87b-4e38-888f-7eb951f8836e.png",
-          "color": "#d97706"
-        },
-        {
-          "id": "101da630a0a2",
-          "title": "Nothing 首款 AI 原生硬件设备定档 12 月 8 日亮相：无屏幕设计、预计主打会议记录用途",
-          "desc": "IT之家 11 月 21 日消息，Nothing 发文，预热旗下首款 AI 原生硬件设备将于 12 月 8 日正式亮相。这款产品将采用无屏幕设计，定位为面向日常办公与生产力场景的 AI 工具。从此前公布的预热图片来看，这款设备采用小巧的矩形机身，表面使用拉丝金属材质，并配有实体按键。其中一个面积较大的按键标有“Talk”字样，另一个按键则带有录音标识，机身上还提供红色与绿色 LED 状态指示灯，可",
-          "source": "IT之家",
-          "date": "2026-11-21",
-          "dateLabel": "11月21日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/030/379.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/11/77fb1ff2-cba8-423e-8a7e-f8867024a131.png",
-          "color": "#d97706"
-        },
-        {
-          "id": "22c6558213e4",
-          "title": "“大空头”迈克尔 · 伯里谈 AI 股暴跌：我早就提醒过你们了",
-          "desc": "IT之家 11 月 21 日消息，“大空头”迈克尔 · 伯里在 X 平台发文称：“CoreWeave、Nebius、英伟达，还有半导体股，我都试着提醒过大家。我没让你们做空，但我提供的信息足以让你们决定卖出股票。”当地时间 20 日开盘，英伟达股价下跌约 4%，CoreWeave 和 Nebius 的跌幅均在 7% 左右。据《商业内幕》报道，自 10 月 6 日触及盘中高点以来，英伟达、CoreW",
-          "source": "IT之家",
-          "date": "2026-11-21",
-          "dateLabel": "11月21日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/030/378.htm",
-          "image": "",
-          "color": "#d97706"
-        }
-      ]
     }
   ],
   "sourcesData": [
@@ -2965,6 +2884,6 @@
       "region": "cn"
     }
   ],
-  "updateTime": "2026-12-24 16:17",
-  "totalNews": 184
+  "updateTime": "2026-12-25 16:33",
+  "totalNews": 178
 }
