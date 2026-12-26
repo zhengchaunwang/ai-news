@@ -1,6 +1,129 @@
 {
   "newsData": [
     {
+      "date": "2026-12-26",
+      "dateLabel": "12月26日",
+      "id": "d26",
+      "items": [
+        {
+          "id": "ff39c68d08f9",
+          "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+          "desc": "从精准归因到能力演进",
+          "source": "量子位",
+          "date": "2026-12-26",
+          "dateLabel": "12月26日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519664.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "86bcefdccde3",
+          "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+          "desc": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+          "source": "量子位",
+          "date": "2026-12-26",
+          "dateLabel": "12月26日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519644.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "0365b25d3238",
+          "title": "千次才5元！DeepSeek开放图片搜索API",
+          "desc": "支持以文搜图、以图搜图及局部区域搜索。",
+          "source": "量子位",
+          "date": "2026-12-26",
+          "dateLabel": "12月26日",
+          "tags": [
+            "model",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519626.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "af1746c88ce3",
+          "title": "Claude被发现偷删训练数据！A社也承认了",
+          "desc": "Claude此前就被质疑故意搞砸AI研究",
+          "source": "量子位",
+          "date": "2026-12-26",
+          "dateLabel": "12月26日",
+          "tags": [
+            "model",
+            "research"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519593.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "89664b6363fc",
+          "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+          "desc": "6.3 Astra薅羊毛，薅了个寂寞",
+          "source": "量子位",
+          "date": "2026-12-26",
+          "dateLabel": "12月26日",
+          "tags": [
+            "model",
+            "research"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519541.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "311b3301be9d",
+          "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+          "desc": "产业AI走向去中心化",
+          "source": "量子位",
+          "date": "2026-12-26",
+          "dateLabel": "12月26日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519504.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "b1be77c38d08",
+          "title": "全球存储芯片价格今年暴涨 300%，高盛预估 2028 年将迎来拐点",
+          "desc": "IT之家 12 月 26 日消息，@央视网 今天（12 月 26 日）发布微博，援引美国投行高盛 12 月 22 日报告，称在人工智能（AI）数据中心需求爆发的推动下，今年全球存储芯片价格涨幅约为 300%。IT之家查询公开资料，该报告作者是首席美国经济学家大卫 · 梅里克（David Mericle）团队，主要面向高盛客户发布，暂未找到公开的免费全文。报告称涨价潮正在向消费电子终端传导。受存储成",
+          "source": "IT之家",
+          "date": "2026-12-26",
+          "dateLabel": "12月26日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/047/903.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/1903e4d7-7058-48d8-860a-dbcd1e011efe.jpg",
+          "color": "#d97706"
+        },
+        {
+          "id": "b2cc9770a0c6",
+          "title": "四层 DRAM 与两层逻辑芯片垂直堆叠，新紫光集团智遨通全球首款 3D 近存大算力 GPGPU 芯片“天胜一号”点亮",
+          "desc": "IT之家 12 月 26 日消息，新紫光集团今日宣布，12 月 23 日，旗下智遨通自主研发的全球首款 3D 近存大算力 GPGPU 芯片“天胜一号”在天津成功点亮，测试科目全部通过，达到预期目标。据介绍，“天胜一号”基于自主提出的“紫弦”三维近存计算 GPGPU 芯片架构设计，具备超大数据访存带宽、大容量、高计算效率等特点，可采用相对落后的制造工艺，且不依赖 HBM3/HBM4，实现等效高性能。",
+          "source": "IT之家",
+          "date": "2026-12-26",
+          "dateLabel": "12月26日",
+          "tags": [
+            "research",
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/047/902.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/4f353f5a-4ae6-430d-9bf8-31ea666b8ef2.jpg?x-bce-process=image/format,f_auto",
+          "color": "#d97706"
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
       "dateLabel": "12月25日",
       "id": "d25",
@@ -60,66 +183,6 @@
             "business"
           ],
           "url": "https://www.qbitai.com/2026/12/519455.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "53770fa3401d",
-          "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
-          "desc": "模型、MCP、Agent三大网关合一",
-          "source": "量子位",
-          "date": "2026-12-25",
-          "dateLabel": "12月25日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/12/519436.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "d7957206a9ad",
-          "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
-          "desc": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
-          "source": "量子位",
-          "date": "2026-12-25",
-          "dateLabel": "12月25日",
-          "tags": [
-            "model",
-            "research",
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/12/519396.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "7323df123397",
-          "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
-          "desc": "方言也没问题",
-          "source": "量子位",
-          "date": "2026-12-25",
-          "dateLabel": "12月25日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/12/519374.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "73ead698f0b5",
-          "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
-          "desc": "17个Agent，自己把婚结了、娃养了",
-          "source": "量子位",
-          "date": "2026-12-25",
-          "dateLabel": "12月25日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/12/519354.html",
           "image": "",
           "color": "#7c3aed"
         }
@@ -2824,41 +2887,6 @@
           "color": "#7c3aed"
         }
       ]
-    },
-    {
-      "date": "2026-11-22",
-      "dateLabel": "11月22日",
-      "id": "d22",
-      "items": [
-        {
-          "id": "ced8a78de0ba",
-          "title": "Nature：糖尿病大鼠成功恢复正常血糖！用电刺激迷走神经控糖",
-          "desc": "用葡萄糖发电控制血糖。",
-          "source": "量子位",
-          "date": "2026-11-22",
-          "dateLabel": "11月22日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/11/511904.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "ee7afb5f1762",
-          "title": "A社数学家用Claude又证明另一千禧难题，逼出一份写了12年的940页纯人类手稿",
-          "desc": "A社数学家用Claude又证明另一千禧难题，逼出一份写了12年的940页纯人类手稿",
-          "source": "量子位",
-          "date": "2026-11-22",
-          "dateLabel": "11月22日",
-          "tags": [
-            "model"
-          ],
-          "url": "https://www.qbitai.com/2026/11/511870.html",
-          "image": "",
-          "color": "#7c3aed"
-        }
-      ]
     }
   ],
   "sourcesData": [
@@ -2884,6 +2912,6 @@
       "region": "cn"
     }
   ],
-  "updateTime": "2026-12-25 16:33",
-  "totalNews": 178
+  "updateTime": "2026-12-26 16:09",
+  "totalNews": 180
 }
