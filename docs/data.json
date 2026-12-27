@@ -1,10 +1,191 @@
 {
   "newsData": [
     {
+      "date": "2026-12-27",
+      "dateLabel": "12月27日",
+      "id": "d27",
+      "items": [
+        {
+          "id": "3d4688af4ebe",
+          "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
+          "desc": "AI正式进入许愿创作时代",
+          "source": "量子位",
+          "date": "2026-12-27",
+          "dateLabel": "12月27日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519794.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "fc49adba10e8",
+          "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+          "desc": "神经网络只是通向AGI的「脚手架」吗？",
+          "source": "量子位",
+          "date": "2026-12-27",
+          "dateLabel": "12月27日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519778.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "9861ac9b9693",
+          "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+          "desc": "终极目标是亲手下架Claude Code",
+          "source": "量子位",
+          "date": "2026-12-27",
+          "dateLabel": "12月27日",
+          "tags": [
+            "model"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519770.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "389d6d7dca07",
+          "title": "原来OpenAI找到了数学猜想的万能钥匙！",
+          "desc": "张量的欧几里得几何",
+          "source": "量子位",
+          "date": "2026-12-27",
+          "dateLabel": "12月27日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519757.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "1e1b1fcc47e9",
+          "title": "iPhone 17 Pro 京东 7159 元国补直降，AirPods 5 限时国补继续",
+          "desc": "京东现已开启苹果狂促，iPhone、AirPods 等国补后皆为好价：点此查看主会场。京东 iPhone 17 Pro 256GB 国补后 7159 元领 200 元券AirPods 5 支持主动降噪，国行定价 999 元起，京东目前大多数地区政府补贴，实付 840 元起即可入手。京东 Apple AirPods 5 支持主动降噪国补后 840 元直达链接京东 Apple AirPods 5 搭配",
+          "source": "IT之家",
+          "date": "2026-12-27",
+          "dateLabel": "12月27日",
+          "tags": [
+            "model",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/048/177.htm",
+          "image": "https://img14.360buyimg.com/pop/jfs/t1/339149/5/9019/40870/68c0999bF99a325a4/63bb7c8e1fdf1068.jpg",
+          "color": "#d97706"
+        },
+        {
+          "id": "90ec96710b15",
+          "title": "我国智能穿戴消费升温，前 11 月 AI 眼镜网上零售额同比增 83.3%、智能手表 / 手环以旧换新购买量达 3020 万台",
+          "desc": "IT之家 12 月 27 日消息，据中新社报道，中国国际电子商务中心主任徐兴锋 26 日在江西南昌表示，商务部大数据监测显示，今年 1 月至 11 月的重点监测平台智能穿戴产品网上零售额同比增长 14.5%，其中智能手表增长 18.7%、AI 眼镜增长 83.3%。IT之家注：2026 中国（南昌）智能穿戴产业对接活动当天（26 日）在南昌举行。2026 南昌智能经济展示体验活动同期举办，集中展示",
+          "source": "IT之家",
+          "date": "2026-12-27",
+          "dateLabel": "12月27日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/048/175.htm",
+          "image": "",
+          "color": "#d97706"
+        },
+        {
+          "id": "a8826d2c1492",
+          "title": "让苹果芯片 Mac 运行 32 位 OS X 老游戏，开发者打造 32Silicon 项目",
+          "desc": "IT之家 12 月 27 日消息，开发者 Jackson Dam 近日在 GitHub 发布免费开源软件 32Silicon，能够让苹果芯片 Mac 运行那些仅支持 32 位的 Mac OS X 平台老旧游戏。IT之家注：苹果自 2019 年起，在 macOS Catalina 等后续系统中移除 32 位应用程序支持，后来苹果为 Intel 架构应用打造的 Rosetta 2 转译器也无法运行 3",
+          "source": "IT之家",
+          "date": "2026-12-27",
+          "dateLabel": "12月27日",
+          "tags": [
+            "research",
+            "business",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/048/174.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/14dd919f-a6d4-4215-924e-d57cdd72cd2b.png",
+          "color": "#d97706"
+        },
+        {
+          "id": "a7b29ed27d80",
+          "title": "马斯克称 SpaceX 和特斯拉所有高性能软件均采用 C/C++ 编写，仅少量场景使用 Rust",
+          "desc": "IT之家 12 月 27 日消息，埃隆 · 马斯克今日在 X 平台与网友互动时表示，SpaceX 和特斯拉的所有高性能软件都采用 C/C++ 编写，仅在个别地方使用了 Rust 语言。IT之家注意到，此番讨论源于网友 Joe Doliner 对编程语言选择的看法。这名网友称，如今编写代码的成本已经很低，在 AI 智能体的辅助下，使用 C++ 编程比过去使用 Python 灵活得多，而且 Pytho",
+          "source": "IT之家",
+          "date": "2026-12-27",
+          "dateLabel": "12月27日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/048/163.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/1cdc75dc-8bac-45b2-8755-1187c7c301d7.png",
+          "color": "#d97706"
+        }
+      ]
+    },
+    {
       "date": "2026-12-26",
       "dateLabel": "12月26日",
       "id": "d26",
       "items": [
+        {
+          "id": "8490a8e9ddb2",
+          "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
+          "desc": "一场AI之外的创业潮，已悄然展开",
+          "source": "量子位",
+          "date": "2026-12-26",
+          "dateLabel": "12月26日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519737.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "a70f779475ea",
+          "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+          "desc": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash",
+          "source": "量子位",
+          "date": "2026-12-26",
+          "dateLabel": "12月26日",
+          "tags": [
+            "model",
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519715.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "055de7e38b0f",
+          "title": "OpenAI要办学校了，年薪270万招六边形校长",
+          "desc": "OpenAI要办学校了。",
+          "source": "量子位",
+          "date": "2026-12-26",
+          "dateLabel": "12月26日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519708.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "6662f37a6c1d",
+          "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
+          "desc": "AI的数据供给，也要拼工业化",
+          "source": "量子位",
+          "date": "2026-12-26",
+          "dateLabel": "12月26日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519693.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
         {
           "id": "ff39c68d08f9",
           "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
@@ -32,94 +213,6 @@
           "url": "https://www.qbitai.com/2026/12/519644.html",
           "image": "",
           "color": "#7c3aed"
-        },
-        {
-          "id": "0365b25d3238",
-          "title": "千次才5元！DeepSeek开放图片搜索API",
-          "desc": "支持以文搜图、以图搜图及局部区域搜索。",
-          "source": "量子位",
-          "date": "2026-12-26",
-          "dateLabel": "12月26日",
-          "tags": [
-            "model",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/12/519626.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "af1746c88ce3",
-          "title": "Claude被发现偷删训练数据！A社也承认了",
-          "desc": "Claude此前就被质疑故意搞砸AI研究",
-          "source": "量子位",
-          "date": "2026-12-26",
-          "dateLabel": "12月26日",
-          "tags": [
-            "model",
-            "research"
-          ],
-          "url": "https://www.qbitai.com/2026/12/519593.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "89664b6363fc",
-          "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
-          "desc": "6.3 Astra薅羊毛，薅了个寂寞",
-          "source": "量子位",
-          "date": "2026-12-26",
-          "dateLabel": "12月26日",
-          "tags": [
-            "model",
-            "research"
-          ],
-          "url": "https://www.qbitai.com/2026/12/519541.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "311b3301be9d",
-          "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
-          "desc": "产业AI走向去中心化",
-          "source": "量子位",
-          "date": "2026-12-26",
-          "dateLabel": "12月26日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/12/519504.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "b1be77c38d08",
-          "title": "全球存储芯片价格今年暴涨 300%，高盛预估 2028 年将迎来拐点",
-          "desc": "IT之家 12 月 26 日消息，@央视网 今天（12 月 26 日）发布微博，援引美国投行高盛 12 月 22 日报告，称在人工智能（AI）数据中心需求爆发的推动下，今年全球存储芯片价格涨幅约为 300%。IT之家查询公开资料，该报告作者是首席美国经济学家大卫 · 梅里克（David Mericle）团队，主要面向高盛客户发布，暂未找到公开的免费全文。报告称涨价潮正在向消费电子终端传导。受存储成",
-          "source": "IT之家",
-          "date": "2026-12-26",
-          "dateLabel": "12月26日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/047/903.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/1903e4d7-7058-48d8-860a-dbcd1e011efe.jpg",
-          "color": "#d97706"
-        },
-        {
-          "id": "b2cc9770a0c6",
-          "title": "四层 DRAM 与两层逻辑芯片垂直堆叠，新紫光集团智遨通全球首款 3D 近存大算力 GPGPU 芯片“天胜一号”点亮",
-          "desc": "IT之家 12 月 26 日消息，新紫光集团今日宣布，12 月 23 日，旗下智遨通自主研发的全球首款 3D 近存大算力 GPGPU 芯片“天胜一号”在天津成功点亮，测试科目全部通过，达到预期目标。据介绍，“天胜一号”基于自主提出的“紫弦”三维近存计算 GPGPU 芯片架构设计，具备超大数据访存带宽、大容量、高计算效率等特点，可采用相对落后的制造工艺，且不依赖 HBM3/HBM4，实现等效高性能。",
-          "source": "IT之家",
-          "date": "2026-12-26",
-          "dateLabel": "12月26日",
-          "tags": [
-            "research",
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/047/902.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/4f353f5a-4ae6-430d-9bf8-31ea666b8ef2.jpg?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
         }
       ]
     },
@@ -2760,133 +2853,6 @@
           "color": "#7c3aed"
         }
       ]
-    },
-    {
-      "date": "2026-11-23",
-      "dateLabel": "11月23日",
-      "id": "d23",
-      "items": [
-        {
-          "id": "24d131b3f407",
-          "title": "XROGO郑随兵：机器人不能只在视频里，终究要进入工厂“真干活”",
-          "desc": "企业核心需求不是交付设备，而是能持续上岗的劳动力",
-          "source": "量子位",
-          "date": "2026-11-23",
-          "dateLabel": "11月23日",
-          "tags": [
-            "research"
-          ],
-          "url": "https://www.qbitai.com/2026/11/512179.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "a8c644bccffa",
-          "title": "蚂蚁医疗健康AI五连发！开源、本地部署、望闻问切全安排上了",
-          "desc": "阿福大升级：让模型像医生一样思考",
-          "source": "量子位",
-          "date": "2026-11-23",
-          "dateLabel": "11月23日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/512017.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "1d5b01eafdf8",
-          "title": "“Agent版arXiv”来了！936个智能体12个星期狂发近千篇论文，连同行评议都整上了",
-          "desc": "一个完全由AI组成的科学家社会，是什么样？",
-          "source": "量子位",
-          "date": "2026-11-23",
-          "dateLabel": "11月23日",
-          "tags": [
-            "research"
-          ],
-          "url": "https://www.qbitai.com/2026/11/512004.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "f9e79ed0984f",
-          "title": "蚂蚁阿福同款大模型宣布开源，全球医生一台电脑就能解锁专业医疗 AI 能力",
-          "desc": "阿福App宣布新一轮升级，解锁越来越多健康服务新本领",
-          "source": "量子位",
-          "date": "2026-11-23",
-          "dateLabel": "11月23日",
-          "tags": [
-            "model",
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/511998.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "5962f3b48762",
-          "title": "算力周期更迭，数据复合增长：为何存储经济性对中国规模化 AI 至关重要",
-          "desc": "AI 的未来将依赖能够在数据全生命周期中平衡性能、可靠性与经济性的存储架构。",
-          "source": "量子位",
-          "date": "2026-11-23",
-          "dateLabel": "11月23日",
-          "tags": [
-            "research",
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/511989.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "d450bd22aa00",
-          "title": "当大模型接上真实机器人：RoboChallenge Zero首期评测发布",
-          "desc": "RoboChallenge正式发布全新评测基准RoboChallenge Zero",
-          "source": "量子位",
-          "date": "2026-11-23",
-          "dateLabel": "11月23日",
-          "tags": [
-            "model",
-            "research",
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/11/511978.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "eb2d9b4a19cf",
-          "title": "豆姐威武！豆包工作上新21个专业工作台，AI直接替你上班",
-          "desc": "豆包工作是目前字节优先级最高的产品",
-          "source": "量子位",
-          "date": "2026-11-23",
-          "dateLabel": "11月23日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/511933.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "bd7171b984c9",
-          "title": "姚顺雨和混元团队上Reddit答网友，Hy小模型已进路线图",
-          "desc": "还透露了不少训练背后的秘诀",
-          "source": "量子位",
-          "date": "2026-11-23",
-          "dateLabel": "11月23日",
-          "tags": [
-            "research"
-          ],
-          "url": "https://www.qbitai.com/2026/11/511921.html",
-          "image": "",
-          "color": "#7c3aed"
-        }
-      ]
     }
   ],
   "sourcesData": [
@@ -2912,6 +2878,6 @@
       "region": "cn"
     }
   ],
-  "updateTime": "2026-12-26 16:09",
-  "totalNews": 180
+  "updateTime": "2026-12-27 16:10",
+  "totalNews": 178
 }
