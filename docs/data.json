@@ -1,125 +1,190 @@
 {
   "newsData": [
     {
+      "date": "2026-12-28",
+      "dateLabel": "12月28日",
+      "id": "d28",
+      "items": [
+        {
+          "id": "d690905425b1",
+          "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+          "desc": "巨头集体拉闸",
+          "source": "量子位",
+          "date": "2026-12-28",
+          "dateLabel": "12月28日",
+          "tags": [
+            "model"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519945.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "5ee1bf5e78be",
+          "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+          "desc": "成本节省率最高达66.5%",
+          "source": "量子位",
+          "date": "2026-12-28",
+          "dateLabel": "12月28日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519915.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "775c8d61ecc5",
+          "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+          "desc": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。",
+          "source": "量子位",
+          "date": "2026-12-28",
+          "dateLabel": "12月28日",
+          "tags": [
+            "research"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519897.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "e92c044464b6",
+          "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+          "desc": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
+          "source": "量子位",
+          "date": "2026-12-28",
+          "dateLabel": "12月28日",
+          "tags": [
+            "business",
+            "policy",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519893.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "1cf506c86774",
+          "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+          "desc": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
+          "source": "量子位",
+          "date": "2026-12-28",
+          "dateLabel": "12月28日",
+          "tags": [
+            "model",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519889.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "4ad1f3809425",
+          "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
+          "desc": "6天时间，从弱BSD干到强BSD",
+          "source": "量子位",
+          "date": "2026-12-28",
+          "dateLabel": "12月28日",
+          "tags": [
+            "research"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519877.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "ad17384981a0",
+          "title": "芯片涨价与客户压价双重夹击，韩国显示产业协会预计 2027 年全球显示市场恐原地踏步",
+          "desc": "IT之家 12 月 28 日消息，据韩联社于韩国时间 12 月 28 日发布的报道，韩国显示产业协会于 12 月 28 日发布《以 2026 年十大关键词展望 2027 年显示产业》报告，预计 2027 年全球显示市场规模仅为 1,296 亿美元（IT之家注：现汇率约合 8,664.67 亿元人民币），同比微增 0.1%，几乎与今年持平。报告指出，尽管以折叠屏手机为代表的高端产品需求有所增长，但中",
+          "source": "IT之家",
+          "date": "2026-12-28",
+          "dateLabel": "12月28日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/048/549.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/14e4df39-37ea-4612-a72a-2e33437cfa6c.jpg?x-bce-process=image/format,f_auto",
+          "color": "#d97706"
+        },
+        {
+          "id": "b0ef298081f4",
+          "title": "七彩虹预热《凡人修仙传》动画联名 iGame 硬件，包含整机、显卡",
+          "desc": "IT之家 12 月 28 日消息，七彩虹 (Colorful) 近日宣布将与《凡人修仙传》动画展开 PC 硬件领域的联名合作。IT之家注意到，此次联名由七彩虹高端子品牌 iGame 承担，将推出联名主机方案、NVIDIA（英伟达）GeForce RTX 50 系列显卡等系列产品。相关阅读：《一加 16〈凡人修仙传〉动画联名礼盒 12 月 30 日正式限量开售：269 元，加赠周边礼包》《致态 | ",
+          "source": "IT之家",
+          "date": "2026-12-28",
+          "dateLabel": "12月28日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/048/542.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/30e076b2-6896-4d34-bb6b-b5ed22360e55.png",
+          "color": "#d97706"
+        }
+      ]
+    },
+    {
       "date": "2026-12-27",
       "dateLabel": "12月27日",
       "id": "d27",
       "items": [
         {
-          "id": "3d4688af4ebe",
-          "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
-          "desc": "AI正式进入许愿创作时代",
+          "id": "863072930cbc",
+          "title": "给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全能了？！",
+          "desc": "给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全能了？！",
+          "source": "量子位",
+          "date": "2026-12-27",
+          "dateLabel": "12月27日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/519851.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "21f2c0a56561",
+          "title": "谷歌70条AI使用技巧火了！有人靠一招年省2800元",
+          "desc": "谷歌70条AI使用技巧火了！有人靠一招年省2800元",
           "source": "量子位",
           "date": "2026-12-27",
           "dateLabel": "12月27日",
           "tags": [
             "business"
           ],
-          "url": "https://www.qbitai.com/2026/12/519794.html",
+          "url": "https://www.qbitai.com/2026/12/519825.html",
           "image": "",
           "color": "#7c3aed"
         },
         {
-          "id": "fc49adba10e8",
-          "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
-          "desc": "神经网络只是通向AGI的「脚手架」吗？",
+          "id": "d5be68559a9c",
+          "title": "中国药企正在探索的肾病方向，被Claude科研猜想曝光了",
+          "desc": "7款在研，1款上市，搭建肾病新药矩阵",
           "source": "量子位",
-          "date": "2026-12-27",
-          "dateLabel": "12月27日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/12/519778.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "9861ac9b9693",
-          "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
-          "desc": "终极目标是亲手下架Claude Code",
-          "source": "量子位",
-          "date": "2026-12-27",
-          "dateLabel": "12月27日",
-          "tags": [
-            "model"
-          ],
-          "url": "https://www.qbitai.com/2026/12/519770.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "389d6d7dca07",
-          "title": "原来OpenAI找到了数学猜想的万能钥匙！",
-          "desc": "张量的欧几里得几何",
-          "source": "量子位",
-          "date": "2026-12-27",
-          "dateLabel": "12月27日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/12/519757.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "1e1b1fcc47e9",
-          "title": "iPhone 17 Pro 京东 7159 元国补直降，AirPods 5 限时国补继续",
-          "desc": "京东现已开启苹果狂促，iPhone、AirPods 等国补后皆为好价：点此查看主会场。京东 iPhone 17 Pro 256GB 国补后 7159 元领 200 元券AirPods 5 支持主动降噪，国行定价 999 元起，京东目前大多数地区政府补贴，实付 840 元起即可入手。京东 Apple AirPods 5 支持主动降噪国补后 840 元直达链接京东 Apple AirPods 5 搭配",
-          "source": "IT之家",
           "date": "2026-12-27",
           "dateLabel": "12月27日",
           "tags": [
             "model",
-            "cn"
-          ],
-          "url": "https://www.ithome.com/1/048/177.htm",
-          "image": "https://img14.360buyimg.com/pop/jfs/t1/339149/5/9019/40870/68c0999bF99a325a4/63bb7c8e1fdf1068.jpg",
-          "color": "#d97706"
-        },
-        {
-          "id": "90ec96710b15",
-          "title": "我国智能穿戴消费升温，前 11 月 AI 眼镜网上零售额同比增 83.3%、智能手表 / 手环以旧换新购买量达 3020 万台",
-          "desc": "IT之家 12 月 27 日消息，据中新社报道，中国国际电子商务中心主任徐兴锋 26 日在江西南昌表示，商务部大数据监测显示，今年 1 月至 11 月的重点监测平台智能穿戴产品网上零售额同比增长 14.5%，其中智能手表增长 18.7%、AI 眼镜增长 83.3%。IT之家注：2026 中国（南昌）智能穿戴产业对接活动当天（26 日）在南昌举行。2026 南昌智能经济展示体验活动同期举办，集中展示",
-          "source": "IT之家",
-          "date": "2026-12-27",
-          "dateLabel": "12月27日",
-          "tags": [
             "business",
             "cn"
           ],
-          "url": "https://www.ithome.com/1/048/175.htm",
+          "url": "https://www.qbitai.com/2026/12/519838.html",
           "image": "",
-          "color": "#d97706"
+          "color": "#7c3aed"
         },
         {
-          "id": "a8826d2c1492",
-          "title": "让苹果芯片 Mac 运行 32 位 OS X 老游戏，开发者打造 32Silicon 项目",
-          "desc": "IT之家 12 月 27 日消息，开发者 Jackson Dam 近日在 GitHub 发布免费开源软件 32Silicon，能够让苹果芯片 Mac 运行那些仅支持 32 位的 Mac OS X 平台老旧游戏。IT之家注：苹果自 2019 年起，在 macOS Catalina 等后续系统中移除 32 位应用程序支持，后来苹果为 Intel 架构应用打造的 Rosetta 2 转译器也无法运行 3",
-          "source": "IT之家",
-          "date": "2026-12-27",
-          "dateLabel": "12月27日",
-          "tags": [
-            "research",
-            "business",
-            "cn"
-          ],
-          "url": "https://www.ithome.com/1/048/174.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/14dd919f-a6d4-4215-924e-d57cdd72cd2b.png",
-          "color": "#d97706"
-        },
-        {
-          "id": "a7b29ed27d80",
-          "title": "马斯克称 SpaceX 和特斯拉所有高性能软件均采用 C/C++ 编写，仅少量场景使用 Rust",
-          "desc": "IT之家 12 月 27 日消息，埃隆 · 马斯克今日在 X 平台与网友互动时表示，SpaceX 和特斯拉的所有高性能软件都采用 C/C++ 编写，仅在个别地方使用了 Rust 语言。IT之家注意到，此番讨论源于网友 Joe Doliner 对编程语言选择的看法。这名网友称，如今编写代码的成本已经很低，在 AI 智能体的辅助下，使用 C++ 编程比过去使用 Python 灵活得多，而且 Pytho",
-          "source": "IT之家",
+          "id": "11d05e7f37a7",
+          "title": "刚刚，AI解决马桶水溅屁股难题",
+          "desc": "刚刚，AI解决马桶水溅屁股难题",
+          "source": "量子位",
           "date": "2026-12-27",
           "dateLabel": "12月27日",
           "tags": [
             "business"
           ],
-          "url": "https://www.ithome.com/1/048/163.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/1cdc75dc-8bac-45b2-8755-1187c7c301d7.png",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2026/12/519809.html",
+          "image": "",
+          "color": "#7c3aed"
         }
       ]
     },
@@ -2770,89 +2835,6 @@
           "color": "#7c3aed"
         }
       ]
-    },
-    {
-      "date": "2026-11-24",
-      "dateLabel": "11月24日",
-      "id": "d24",
-      "items": [
-        {
-          "id": "03e4a9cb3269",
-          "title": "高德发布世界模型ABot-World 0.5，支持构建音画同步、可实时重塑的AI物理世界",
-          "desc": "近日，阿里巴巴集团旗下高德正式发布新一代通用交互式世界模型 ABot-World 0.5。",
-          "source": "量子位",
-          "date": "2026-11-24",
-          "dateLabel": "11月24日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/512454.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "26eb014f1115",
-          "title": "蚂蚁开源医疗健康预测模型，根据睡眠数据可预测未来六年150种疾病风险",
-          "desc": "蚂蚁刚刚发布医疗健康模型全家桶",
-          "source": "量子位",
-          "date": "2026-11-24",
-          "dateLabel": "11月24日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/512451.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "2dcc33badea7",
-          "title": "智谱刚刚发了GLM-5.4，全新架构的那种！网友直呼：超过预期",
-          "desc": "纯代码手搓了一个MV！",
-          "source": "量子位",
-          "date": "2026-11-24",
-          "dateLabel": "11月24日",
-          "tags": [
-            "model",
-            "research",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/512423.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "bdc2e28b2ea0",
-          "title": "最新议程与嘉宾阵容公布！2027中国AIoT产业年会，11月27日深圳见",
-          "desc": "2026年11月27日，2027中国AIoT产业年会暨创新私董会将在深圳柏悦酒店举行",
-          "source": "量子位",
-          "date": "2026-11-24",
-          "dateLabel": "11月24日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/512411.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "3e528850b9d3",
-          "title": "叙事时代丨第20届中国投资年会·有限合伙人峰会在沪成功举办",
-          "desc": "探讨未来产业布局与结构性新周期下的资产配置机遇。",
-          "source": "量子位",
-          "date": "2026-11-24",
-          "dateLabel": "11月24日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/512387.html",
-          "image": "",
-          "color": "#7c3aed"
-        }
-      ]
     }
   ],
   "sourcesData": [
@@ -2878,6 +2860,6 @@
       "region": "cn"
     }
   ],
-  "updateTime": "2026-12-27 16:10",
-  "totalNews": 178
+  "updateTime": "2026-12-28 17:20",
+  "totalNews": 177
 }
