@@ -1,6 +1,132 @@
 {
   "newsData": [
     {
+      "date": "2026-12-29",
+      "dateLabel": "12月29日",
+      "id": "d29",
+      "items": [
+        {
+          "id": "3658815d9e5e",
+          "title": "2026 年美国数据中心建设许可数量同比激增 83%，弗吉尼亚州独占近半",
+          "desc": "IT之家 12 月 29 日消息，据 Tom's Hardware 报道，研究与许可追踪网站 MLQ.ai 的数据显示（数据截至 12 月 24 日），2026 年美国数据中心建设许可数量同比激增 83%，从 2025 年的 1138 份跃升至 2080 份。其中近半数位于弗吉尼亚州，若加上得克萨斯州与亚利桑那州，这三个州合计占到全美许可总量的约 82%。这些许可涵盖新建、扩建以及消防安全等各类市",
+          "source": "IT之家",
+          "date": "2026-12-29",
+          "dateLabel": "12月29日",
+          "tags": [
+            "research",
+            "policy"
+          ],
+          "url": "https://www.ithome.com/1/049/231.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/f509477f-95ef-43b2-9a4c-bd549a6e939f.jpg?x-bce-process=image/format,f_auto",
+          "color": "#d97706"
+        },
+        {
+          "id": "0fe549f6cc56",
+          "title": "惠科首个 M-LED 芯片制造基地在四川南充点亮，一期计划投资 31 亿元",
+          "desc": "IT之家 12 月 29 日消息，惠科 (HKC) 今日宣布，其位于四川南充的全色系 M-LED 新型显示芯片项目一期正式点亮。该项目是企业首个 M-LED 芯片制造基地，规划占地 475 亩，其中一期计划投资 31 亿元。IT之家了解到，南充惠科芯晶显示科技有限公司聚焦色系 M-LED 新型显示芯片的研发与制造，覆盖外延生长、芯片制造与封装等关键工艺。其一期主要建设 4 英寸全色系 M-LED ",
+          "source": "IT之家",
+          "date": "2026-12-29",
+          "dateLabel": "12月29日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/049/230.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/eb722ae2-178c-4138-b650-150ebab7cd35.png",
+          "color": "#d97706"
+        },
+        {
+          "id": "53b02e6e8592",
+          "title": "12 月第十次故障：DeepSeek 网页与 API 性能下降约 34 分钟，服务恢复后短时间内再次遇到问题",
+          "desc": "IT之家 12 月 29 日消息，2026 年 12 月 29 日，DeepSeek 服务状态页面发布事件报告，确认网页与 API 出现性能下降，事件状态已标记为“已解决”，服务已恢复。但在此次故障解决后半小时左右，DeepSeek 再次出现网页 / API 性能下降的问题，目前已定位原因，正在实施修复。根据状态页面记录，此次性能下降发生于北京时间 12 月 29 日 15 时 25 分至 15 ",
+          "source": "IT之家",
+          "date": "2026-12-29",
+          "dateLabel": "12月29日",
+          "tags": [
+            "model",
+            "business",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/049/229.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/57f2eb45-e6c6-40e1-9b11-0b6c58e90afc.png?x-bce-process=image/format,f_auto",
+          "color": "#d97706"
+        },
+        {
+          "id": "a3114dadaf25",
+          "title": "摩尔线程创始人张建中称中美 AI 算力 1:7，差距必须通过芯片去填补",
+          "desc": "IT之家 12 月 29 日消息，摩尔线程创始人、董事长兼 CEO 张建中在摩尔线程 MUSA 开发者大会上表示，预计 2027 年 5 万亿以上参数的模型才能参与竞争，10 万亿以上参数的模型才可能跻身全球前三，而美国与中国的 AI 算力是 7:1，这个差距必须通过芯片去填补。据IT之家今日早些时候报道，在今天的摩尔线程 MUSA 开发者大会上，摩尔线程多款新品发布：摩尔线程“庐山”工程第一片晶",
+          "source": "IT之家",
+          "date": "2026-12-29",
+          "dateLabel": "12月29日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/049/227.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/c34e8610-10c5-443a-8b22-723a8361e986.jpg",
+          "color": "#d97706"
+        },
+        {
+          "id": "92c8bed78c02",
+          "title": "深度 deepin 27 系统前瞻：锚定 Agent OS，计划向 ChatGPT、Claude、WorkBuddy 等智能体开放系统上下文与安全能力",
+          "desc": "IT之家 12 月 29 日消息，深度操作系统昨日发布 deepin 27 前瞻，提出打造面向各类 AI Agent 的操作系统安全底座 ——Agent OS。该方案围绕系统上下文、任务执行、权限管理、记忆和安全审计等能力展开，希望通过操作系统层面的统一管理，让不同 Agent 在获得系统能力的同时，受到可追踪、可撤销的权限约束。据深度 deepin 官方介绍，小 U 同学已经历多个版本迭代：1.",
+          "source": "IT之家",
+          "date": "2026-12-29",
+          "dateLabel": "12月29日",
+          "tags": [
+            "model",
+            "business",
+            "policy"
+          ],
+          "url": "https://www.ithome.com/1/049/223.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/e6372812-16f1-4465-8ecc-9fedf63c6462.jpg",
+          "color": "#d97706"
+        },
+        {
+          "id": "aeaff56c0be6",
+          "title": "马斯克：特斯拉 Cybercab 将迎来多项小改进，包括加装上下车扶手",
+          "desc": "IT之家 12 月 29 日消息，对于一台车身低矮的双座自动驾驶出租车来说，Cybercab 上下车并非对所有人都轻松方便。特斯拉 Cybercab 工程负责人埃里克 · 厄尔利（Eric Earley）证实，该车即将配备辅助上下车的扶手，目前研发已进入收尾阶段。此前，首位提走私人版 Cybercab 的车主马特 · 霍尔姆（Matt Holm）在社交媒体分享了一段母亲首次乘车上车的视频。有网友在",
+          "source": "IT之家",
+          "date": "2026-12-29",
+          "dateLabel": "12月29日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/049/171.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/5823fd8e-2010-411d-80ec-595cb64208c7.png?x-bce-process=image/format,f_auto",
+          "color": "#d97706"
+        },
+        {
+          "id": "5546565c7515",
+          "title": "就差高刷屏：消息称苹果 iPhone 18e 模具升级，或增设相机控制按钮",
+          "desc": "IT之家 12 月 29 日消息，博主 @数码闲聊站 今日发文，爆料了 iPhone Air 2、iPhone 18 标准版和 iPhone 18e 的部分信息。25 年底就超前瞻过 iPhone Air 2，48Mp 双摄增加一颗超广角，其它就是换 2nm 芯加大电池；iPhone 18 / iPhone 18e 基本也就这样了，e 升级模具，疑似加了拍照键，就看会不会违背祖训升级高刷，如果全加",
+          "source": "IT之家",
+          "date": "2026-12-29",
+          "dateLabel": "12月29日",
+          "tags": [
+            "policy"
+          ],
+          "url": "https://www.ithome.com/1/049/170.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/658188be-ae26-4920-91cf-d36ca000ad78.png",
+          "color": "#d97706"
+        },
+        {
+          "id": "0cee317af213",
+          "title": "公安部刑侦局：银企直联遭 AI 攻击，请企事业单位立即排查安全风险",
+          "desc": "IT之家 12 月 29 日消息，公安部刑侦局官方微信公众号今日发布《银企直联遭 AI 攻击，请企事业单位立即排查安全风险》一文。IT之家附全文内容如下：近日，网络黑客借助 AI 攻击全球金融系统，多家支付机构的银企直联业务端口遭到入侵，已有企业账户资金被盗。黑客借助 AI 工具批量扫描企业 OA、ERP 系统，查找系统漏洞，获取控制权限，伪造付款指令，盗窃企业资金。犯罪分子往往在周末、节假日、夜",
+          "source": "IT之家",
+          "date": "2026-12-29",
+          "dateLabel": "12月29日",
+          "tags": [
+            "business",
+            "policy"
+          ],
+          "url": "https://www.ithome.com/1/049/169.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/b866d8e5-fe55-4326-8fbf-4e84a335cf3c.png",
+          "color": "#d97706"
+        }
+      ]
+    },
+    {
       "date": "2026-12-28",
       "dateLabel": "12月28日",
       "id": "d28",
@@ -91,34 +217,6 @@
           "url": "https://www.qbitai.com/2026/12/519877.html",
           "image": "",
           "color": "#7c3aed"
-        },
-        {
-          "id": "ad17384981a0",
-          "title": "芯片涨价与客户压价双重夹击，韩国显示产业协会预计 2027 年全球显示市场恐原地踏步",
-          "desc": "IT之家 12 月 28 日消息，据韩联社于韩国时间 12 月 28 日发布的报道，韩国显示产业协会于 12 月 28 日发布《以 2026 年十大关键词展望 2027 年显示产业》报告，预计 2027 年全球显示市场规模仅为 1,296 亿美元（IT之家注：现汇率约合 8,664.67 亿元人民币），同比微增 0.1%，几乎与今年持平。报告指出，尽管以折叠屏手机为代表的高端产品需求有所增长，但中",
-          "source": "IT之家",
-          "date": "2026-12-28",
-          "dateLabel": "12月28日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/048/549.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/14e4df39-37ea-4612-a72a-2e33437cfa6c.jpg?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
-        },
-        {
-          "id": "b0ef298081f4",
-          "title": "七彩虹预热《凡人修仙传》动画联名 iGame 硬件，包含整机、显卡",
-          "desc": "IT之家 12 月 28 日消息，七彩虹 (Colorful) 近日宣布将与《凡人修仙传》动画展开 PC 硬件领域的联名合作。IT之家注意到，此次联名由七彩虹高端子品牌 iGame 承担，将推出联名主机方案、NVIDIA（英伟达）GeForce RTX 50 系列显卡等系列产品。相关阅读：《一加 16〈凡人修仙传〉动画联名礼盒 12 月 30 日正式限量开售：269 元，加赠周边礼包》《致态 | ",
-          "source": "IT之家",
-          "date": "2026-12-28",
-          "dateLabel": "12月28日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/048/542.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/30e076b2-6896-4d34-bb6b-b5ed22360e55.png",
-          "color": "#d97706"
         }
       ]
     },
@@ -2785,56 +2883,6 @@
           "color": "#d97706"
         }
       ]
-    },
-    {
-      "date": "2026-11-25",
-      "dateLabel": "11月25日",
-      "id": "d25",
-      "items": [
-        {
-          "id": "92bd4e2027f0",
-          "title": "我以为这是摄影作品，你告诉我这是最新的国产AI？！",
-          "desc": "商汤SenseNova U1.6",
-          "source": "量子位",
-          "date": "2026-11-25",
-          "dateLabel": "11月25日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/512748.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "e466f66a7350",
-          "title": "丢个故事就行！直出15分钟AI短片，家里二舅也能上手",
-          "desc": "丢个故事就行！直出15分钟AI短片，家里二舅也能上手",
-          "source": "量子位",
-          "date": "2026-11-25",
-          "dateLabel": "11月25日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/11/512727.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "c45650240174",
-          "title": "零基础也能做开发，智元灵心平台一年孵化超3万个机器人智能体",
-          "desc": "智元推出行业首个开放且完整的具身智能生态技术体系AIMA",
-          "source": "量子位",
-          "date": "2026-11-25",
-          "dateLabel": "11月25日",
-          "tags": [
-            "research"
-          ],
-          "url": "https://www.qbitai.com/2026/11/512715.html",
-          "image": "",
-          "color": "#7c3aed"
-        }
-      ]
     }
   ],
   "sourcesData": [
@@ -2860,6 +2908,6 @@
       "region": "cn"
     }
   ],
-  "updateTime": "2026-12-28 17:20",
-  "totalNews": 177
+  "updateTime": "2026-12-29 17:04",
+  "totalNews": 180
 }
