@@ -1,88 +1,179 @@
 {
   "newsData": [
     {
+      "date": "2026-12-31",
+      "dateLabel": "12月31日",
+      "id": "d31",
+      "items": [
+        {
+          "id": "272068a0e1c4",
+          "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+          "desc": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+          "source": "量子位",
+          "date": "2026-12-31",
+          "dateLabel": "12月31日",
+          "tags": [
+            "model"
+          ],
+          "url": "https://www.qbitai.com/2026/12/520277.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "676af111cd81",
+          "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+          "desc": "让前沿模型真正服务于生产",
+          "source": "量子位",
+          "date": "2026-12-31",
+          "dateLabel": "12月31日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.qbitai.com/2026/12/520260.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "de3e69bfefe2",
+          "title": "“我爸刷 AI 短剧刷魔怔了”：父亲把亲女儿当“心机女”、把女婿当“抢房贼”",
+          "desc": "IT之家 12 月 31 日消息，广州日报本月报道，AI 短剧正越来越多地占据部分老年人的日常生活。有人每天观看四五个小时，有人刷到凌晨一两点。还有人把剧中的婆媳矛盾、家产争夺和“逆袭”情节带入现实，与家人产生隔阂。案例一：68 岁阿姨每天花四五个小时刷短剧68 岁的徐姨几年前从北方来到南方，帮忙照看孙辈。随着孙辈长大，电视被占用，她转向手机，看短剧的时间从每天一两个小时增至四五个小时。她曾向儿子",
+          "source": "IT之家",
+          "date": "2026-12-31",
+          "dateLabel": "12月31日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/050/412.htm",
+          "image": "",
+          "color": "#d97706"
+        },
+        {
+          "id": "62bb2ddf7311",
+          "title": "《金融时报》：2027 年将成 AI 硬件之年，苹果、OpenAI 等竞逐智能手机替代赛道",
+          "desc": "IT之家 12 月 31 日消息，英国《金融时报》今日发文称，2027 年全球市场将迎来一大批搭载 AI 技术的新设备，各大厂商希望借此让虚拟助手走出智能手机，融入人们日常生活的更多场景。AI 硬件有望成为明年 1 月在美国拉斯维加斯举行的 CES 国际消费电子展的一大看点。备受期待的苹果智能眼镜和 OpenAI 首款消费电子设备预计也将在明年陆续亮相。过去 20 年里，智能手机不断整合相机、音乐",
+          "source": "IT之家",
+          "date": "2026-12-31",
+          "dateLabel": "12月31日",
+          "tags": [
+            "business",
+            "policy"
+          ],
+          "url": "https://www.ithome.com/1/050/405.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/78bd3f42-323a-4119-931b-7a48bdec00b8.jpg?x-bce-process=image/format,f_auto",
+          "color": "#d97706"
+        },
+        {
+          "id": "2a0fd50a2c0b",
+          "title": "Anthropic CEO 阿莫迪：2027 年将把安全放在首位，哪怕牺牲 AI 模型研发速度",
+          "desc": "IT之家 12 月 31 日消息，Anthropic 联合创始人兼 CEO 达里奥・阿莫迪（Dario Amodei）于美国东部时间 12 月 30 日 18:32（北京时间 12 月 31 日 7:32）在 X 平台发文，宣布将安全列为公司新一年的首要任务，即使这意味着放缓 AI 模型的研发进度。阿莫迪透露，过去几个月里，Anthropic 已将部分最优秀的模型能力研发人员调往安全部门，并已取得",
+          "source": "IT之家",
+          "date": "2026-12-31",
+          "dateLabel": "12月31日",
+          "tags": [
+            "policy",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/050/401.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/11/8754f368-56d1-4d78-bacc-9f610878f30d.jpg?x-bce-process=image/format,f_auto",
+          "color": "#d97706"
+        },
+        {
+          "id": "488a2e9ed929",
+          "title": "Claude 偷偷采集“电脑指纹”，Anthropic 遭用户起诉",
+          "desc": "IT之家 12 月 31 日消息，据 MLQ.ai 报道，两名 Claude 订阅用户于当地时间 2026 年 12 月 30 日向美国加州北区联邦地区法院旧金山分院提起拟议集体诉讼，起诉 Anthropic。案号为 3:26-cv-17205，案件由原告律所 Hall Attorneys 等提交，核心争议直指 Anthropic 于 12 月在 Claude 桌面端暗中运行的隐藏设备检测程序“U",
+          "source": "IT之家",
+          "date": "2026-12-31",
+          "dateLabel": "12月31日",
+          "tags": [
+            "model"
+          ],
+          "url": "https://www.ithome.com/1/050/394.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/10/a5398a76-6db8-4cbf-813a-dfec19636dab.jpg?x-bce-process=image/format,f_auto",
+          "color": "#d97706"
+        },
+        {
+          "id": "14ac998bacf3",
+          "title": "七彩虹将推《凡人修仙传》动画联名 iGame AMD 主板",
+          "desc": "IT之家 12 月 31 日消息，七彩虹 (Colorful) 今日预热了 iGame × 《凡人修仙传》动画联名产品系列中的主板产品。从右上角的图标可以确认，这款主板基于 AMD 芯片组。如果仔细观察预热媒体资源中的这款主板，可以发现其右上角散热装甲处印有《凡人修仙传》主题图案，同时其外形规格至少达到 Micro-ATX 水平。结合主板电池位置、左下角电容排布，内存插槽反光、右下侧单一 SATA",
+          "source": "IT之家",
+          "date": "2026-12-31",
+          "dateLabel": "12月31日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/050/392.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/f24779e1-196a-4e2b-a087-9ce3fa869724.png",
+          "color": "#d97706"
+        },
+        {
+          "id": "ea1303d5dd3a",
+          "title": "从发现金到雇居民当说客，美国数据中心开发商想方设法化解建设阻力",
+          "desc": "IT之家 12 月 31 日消息，据英国《金融时报》当地时间今日报道，随着美国各地反对 AI 基础设施建设的声浪日益高涨，数据中心开发商正投入数百万美元改善与当地社区的关系，甚至直接向居民发放现金，以争取他们对项目建设的支持。黑石集团旗下数据中心开发商 QTS 联席首席执行官塔格・格里森（Tag Greason）发现，就连自己 87 岁的母亲都开始过问公司项目的用水问题，这让他意识到，公众对数据中",
+          "source": "IT之家",
+          "date": "2026-12-31",
+          "dateLabel": "12月31日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/050/391.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/4/f0ab67e6-9e71-4d95-ac65-31fa692dae0a.png?x-bce-process=image/format,f_auto",
+          "color": "#d97706"
+        }
+      ]
+    },
+    {
       "date": "2026-12-30",
       "dateLabel": "12月30日",
       "id": "d30",
       "items": [
         {
-          "id": "c863f82543db",
-          "title": "华尔街预计美国五大科技巨头明年资本支出达 1.2 万亿美元，超标普 500 其余企业总和",
-          "desc": "IT之家 12 月 30 日消息，据英国《金融时报》今日报道，华尔街预计，亚马逊、谷歌母公司 Alphabet、Meta、微软和甲骨文五家美国科技巨头 2027 年资本支出合计将达到 1.2 万亿美元（IT之家注：现汇率约合 8.02 万亿元人民币），凸显出 AI 投资热潮对美国经济增长及资本市场的重要性。根据金融数据提供商 Visible Alpha 的预测，这五家企业明年的资本支出预计将超过标",
-          "source": "IT之家",
+          "id": "f41ee093e9ce",
+          "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+          "desc": "鸡蛋大小，5毫米精度，30米测距不衰减",
+          "source": "量子位",
           "date": "2026-12-30",
           "dateLabel": "12月30日",
           "tags": [
             "business"
           ],
-          "url": "https://www.ithome.com/1/049/863.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/10/8c00d2ac-9b57-4c51-b694-b481ac1f8f5c.png?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
-        },
-        {
-          "id": "8a8a64e9de44",
-          "title": "说话时也能听用户说，蚂蚁集团开源全双工语音模型 LLaDA3.0-Live",
-          "desc": "IT之家 12 月 30 日消息，蚂蚁集团昨日（29 日）开源中英双语全双工语音模型 LLaDA3.0-Live。它在说话时也能听用户说；用户插话，它可以停下来听；用户只应一声“嗯”，它可以接着讲。听：流式音频编码器每 400 毫秒处理一段新声音。即使 AI 正在播放回复，新的语音也会继续送进来。判断：Thinker 结合刚听到的声音和对话上下文，决定继续听、暂时安静、正式回答，还是简短附和。它采",
-          "source": "IT之家",
-          "date": "2026-12-30",
-          "dateLabel": "12月30日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.ithome.com/1/049/854.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/e227ace9-dcbe-4ff7-8760-35c0f88d5b1f.jpg?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
-        },
-        {
-          "id": "e4ef078d7fda",
-          "title": "上海：到 2030 年实现 L4 级自智网络，智能算力规模力争突破 500EFlops、互联网国际出口带宽力争突破 15Tbps",
-          "desc": "IT之家 12 月 30 日消息，上海市经济和信息化委员会 12 月 29 日印发《上海市新型信息基础设施高质量发展行动方案（2027-2030 年）》。其中提出，到 2030 年形成“万兆接入、千星互联、百 E 计算、十 T 出口”的基础设施服务能力。《方案》明确，上海到 2030 年要实现 L4 级自智网络（IT之家注：L4 级自智网络指网络在限定范围内具备自动感知、决策与闭环优化能力），并持",
-          "source": "IT之家",
-          "date": "2026-12-30",
-          "dateLabel": "12月30日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.ithome.com/1/049/849.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/8941f7cc-3f46-4179-be48-0c02913d0a7e.jpg",
-          "color": "#d97706"
-        },
-        {
-          "id": "75898f2d2da3",
-          "title": "韩国 179 人空难两周年中期报告公布：两侧发动机均发现鸟击痕迹",
-          "desc": "IT之家 12 月 30 日消息，韩国济州航空 7C2216 号航班空难发生两周年之际，韩国航空铁路事故调查委员会（航铁委，ARAIB）于 2026 年 12 月 29 日公布事故中期调查报告。报告显示，失事客机在复飞过程中遭遇鸟击，随后出现电力供应中断，最终以机腹着陆的方式冲出跑道，与机场航向台设施相撞并发生爆炸、起火。2024 年 12 月 29 日，从泰国曼谷飞往韩国的济州航空 7C2216",
-          "source": "IT之家",
-          "date": "2026-12-30",
-          "dateLabel": "12月30日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/049/827.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/c6f2fa39-5044-4800-8d0d-5243d12830e8.jpg",
-          "color": "#d97706"
-        },
-        {
-          "id": "0df26cf3bef7",
-          "title": "上海：适时启动 6G 商用，到 2030 年本市企业运营在轨卫星力争超 3000 颗",
-          "desc": "IT之家 12 月 30 日消息，上海市经济信息化委印发《上海市新型信息基础设施高质量发展行动方案（2027-2030 年）》。IT之家注意到，《方案》指出推进 6G 发展。推进 6G 创新发展部省协同试点各项任务，建设国家级 6G 通感算智一体化示范区，开展 6G 规模组网试验，适时启动 6G 商用。《方案》还提到加快卫星互联网组网部署。推动低轨、中轨星座加速部署，探索多轨星座联动和算力星座规划",
-          "source": "IT之家",
-          "date": "2026-12-30",
-          "dateLabel": "12月30日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.ithome.com/1/049/826.htm",
+          "url": "https://www.qbitai.com/2026/12/520243.html",
           "image": "",
-          "color": "#d97706"
+          "color": "#7c3aed"
         },
         {
-          "id": "60ae43ad2de7",
-          "title": "全球首个原生全双工全模态智能体模型，面壁智能 MiniCPM-o 5.5 正式开源",
-          "desc": "IT之家 12 月 30 日消息，面壁智能官方今日宣布，MiniCPM-o 5.5 正式开源。据介绍，这也是全球首个原生全双工全模态智能体模型（35B-A3B MoE），支持“边听边看边说，边思考边行动”。支持实时语音回应、静默操作与智能 UI 呈现。边聊边在后台推进任务，随时打断、随时调整。根据看到的实时画面，触发 IoT 设备与机器人。据IT之家此前报道，面壁智能 12 月 23 日在 Tec",
-          "source": "IT之家",
+          "id": "eaa2f09d8955",
+          "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+          "desc": "10余款新品齐发，开发者突破100万",
+          "source": "量子位",
+          "date": "2026-12-30",
+          "dateLabel": "12月30日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/520127.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "d8a44f41c228",
+          "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+          "desc": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+          "source": "量子位",
+          "date": "2026-12-30",
+          "dateLabel": "12月30日",
+          "tags": [
+            "research"
+          ],
+          "url": "https://www.qbitai.com/2026/12/520116.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "09b07ebb26f9",
+          "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+          "desc": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
+          "source": "量子位",
           "date": "2026-12-30",
           "dateLabel": "12月30日",
           "tags": [
@@ -90,37 +181,54 @@
             "business",
             "cn"
           ],
-          "url": "https://www.ithome.com/1/049/823.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/c59e9bff-c7ac-4e3e-ad37-f4687df1e1d0.jpg",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2026/12/520106.html",
+          "image": "",
+          "color": "#7c3aed"
         },
         {
-          "id": "c1e4085e0502",
-          "title": "安卓版 Skydive？谷歌 Gemini Live 新功能曝光：让 AI 直接操控安卓应用",
-          "desc": "IT之家 12 月 30 日消息，科技媒体 Android Authority 今日发文，报道称其在拆解安卓版 Google App 17.88 版本后，发现谷歌可能在给 Gemini Live 谋划新功能，让 AI 能够直接操控安卓应用，听起来似乎有些像 OpenAI 的 Skydive。据报道，谷歌在聊天输入栏的 Gemini Live 快捷入口旁新增了鼠标指针形状的按钮，长按后会显示“Sta",
-          "source": "IT之家",
+          "id": "92291e749af4",
+          "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+          "desc": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
+          "source": "量子位",
           "date": "2026-12-30",
           "dateLabel": "12月30日",
           "tags": [
-            "model"
+            "research",
+            "business",
+            "cn"
           ],
-          "url": "https://www.ithome.com/1/049/817.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/36dfa0b8-89b8-478d-b124-8d48d0ccfd24.jpg",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2026/12/520099.html",
+          "image": "",
+          "color": "#7c3aed"
         },
         {
-          "id": "01b7b4cbf037",
-          "title": "美国 AI 数据中心与居民争水：100MW 设施日耗水约 200 万升可抵 6500 户家庭用量，微软赞助人工海狸水坝推进生态修复",
-          "desc": "IT之家 12 月 30 日消息，据《金融时报》今日报道，美国 AI 数据中心扩张正在加剧当地水资源竞争。数据显示，亚马逊、微软、谷歌、Meta 在美国运营的数据中心中，近四分之三位于水资源高度紧张地区及其周边。而四家公司在美国规划中的站点里，约四分之一处于“极高”水资源压力区域。随着这些科技巨头不断建设大型数据中心，企业开始通过修复河流、建设湿地、改善供水管网等项目抵消用水量，但相关做法也引发争",
-          "source": "IT之家",
+          "id": "d616c8517bff",
+          "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
+          "desc": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
+          "source": "量子位",
           "date": "2026-12-30",
           "dateLabel": "12月30日",
           "tags": [
             "business"
           ],
-          "url": "https://www.ithome.com/1/049/816.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/1ad68fec-68fc-4f2d-a37b-66ce6ff4e626.png?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2026/12/520088.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "998de4d5cfa3",
+          "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+          "desc": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列",
+          "source": "量子位",
+          "date": "2026-12-30",
+          "dateLabel": "12月30日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2026/12/520085.html",
+          "image": "",
+          "color": "#7c3aed"
         }
       ]
     },
@@ -130,9 +238,9 @@
       "id": "d29",
       "items": [
         {
-          "id": "570b94f37664",
-          "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
-          "desc": "国产算力快速适配",
+          "id": "eaff0e43925c",
+          "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
+          "desc": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会",
           "source": "量子位",
           "date": "2026-12-29",
           "dateLabel": "12月29日",
@@ -140,51 +248,7 @@
             "business",
             "cn"
           ],
-          "url": "https://www.qbitai.com/2026/12/520025.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "a1a739c9dd41",
-          "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
-          "desc": "OpenAI又把编程门槛打下来了！",
-          "source": "量子位",
-          "date": "2026-12-29",
-          "dateLabel": "12月29日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/12/520014.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "291b4281107d",
-          "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
-          "desc": "教机器人新本领，只需三步",
-          "source": "量子位",
-          "date": "2026-12-29",
-          "dateLabel": "12月29日",
-          "tags": [
-            "research",
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/12/519999.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "a2470f2731f0",
-          "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
-          "desc": "“Agent一天，地上一年”",
-          "source": "量子位",
-          "date": "2026-12-29",
-          "dateLabel": "12月29日",
-          "tags": [
-            "model",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/12/519988.html",
+          "url": "https://www.qbitai.com/2026/12/520070.html",
           "image": "",
           "color": "#7c3aed"
         }
@@ -2698,132 +2762,6 @@
           "color": "#7c3aed"
         }
       ]
-    },
-    {
-      "date": "2026-11-27",
-      "dateLabel": "11月27日",
-      "id": "d27",
-      "items": [
-        {
-          "id": "417861b1fdba",
-          "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
-          "desc": "一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。",
-          "source": "量子位",
-          "date": "2026-11-27",
-          "dateLabel": "11月27日",
-          "tags": [
-            "research"
-          ],
-          "url": "https://www.qbitai.com/2026/11/513352.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "4d3725330a3a",
-          "title": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
-          "desc": "商汤大装置Token工厂获得中国信通院Token工厂智算能力评估“全栈服务型·领先级”评级认证",
-          "source": "量子位",
-          "date": "2026-11-27",
-          "dateLabel": "11月27日",
-          "tags": [
-            "research",
-            "policy",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/513346.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "8cf8809a6d67",
-          "title": "韦东奕再获大奖！攻克近140年数学难题，获两位院士共同提名",
-          "desc": "淡泊名利，实至名归🎉",
-          "source": "量子位",
-          "date": "2026-11-27",
-          "dateLabel": "11月27日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/11/513320.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "c4b1e9e9d451",
-          "title": "DeepSeek APP突然更新账单，网友：要收费了？",
-          "desc": "网页App双端亮出聊天账单",
-          "source": "量子位",
-          "date": "2026-11-27",
-          "dateLabel": "11月27日",
-          "tags": [
-            "model",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/513305.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "05bc3f169cc5",
-          "title": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
-          "desc": "地图能随时修，记忆能跨任务用",
-          "source": "量子位",
-          "date": "2026-11-27",
-          "dateLabel": "11月27日",
-          "tags": [
-            "research",
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/513227.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "68d2ddad9d84",
-          "title": "钛动科技 × 腾讯云达成战略合作，用AI打开企业全球增长新空间",
-          "desc": "企业需要有用的 AI",
-          "source": "量子位",
-          "date": "2026-11-27",
-          "dateLabel": "11月27日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/513194.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "2931081620ec",
-          "title": "蚂蚁灵波发布LingBot-Map 2.0，模型自己修正“空间记忆”，把地图画更准",
-          "desc": "11 月 27 日，蚂蚁灵波科技发布流式三维重建模型 LingBot-Map 2.0",
-          "source": "量子位",
-          "date": "2026-11-27",
-          "dateLabel": "11月27日",
-          "tags": [
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/513211.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "a8a062762c5d",
-          "title": "20个AI Agents组队，4天狂跑350次实验，超越ClickBench最佳公开成绩",
-          "desc": "Quickwit查询总耗时降31%，最高降87%",
-          "source": "量子位",
-          "date": "2026-11-27",
-          "dateLabel": "11月27日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/11/513163.html",
-          "image": "",
-          "color": "#7c3aed"
-        }
-      ]
     }
   ],
   "sourcesData": [
@@ -2849,6 +2787,6 @@
       "region": "cn"
     }
   ],
-  "updateTime": "2026-12-30 16:58",
-  "totalNews": 176
+  "updateTime": "2026-12-31 16:57",
+  "totalNews": 172
 }
