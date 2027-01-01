@@ -1,6 +1,132 @@
 {
   "newsData": [
     {
+      "date": "2027-01-01",
+      "dateLabel": "1月1日",
+      "id": "d01",
+      "items": [
+        {
+          "id": "d5b3e215ae11",
+          "title": "大水冲了龙王庙：安全厂商内部 AI 攻防演练失控，真把自家开源代码库给“黑”了",
+          "desc": "IT之家 1 月 1 日消息，安全公司 StepSecurity 今天（1 月 1 日）发布博文，披露开源安全工具厂商 ProjectDiscovery 的多个 GitHub 仓库出现 CI 密钥泄露事件。IT之家注：CI 是“持续集成”（Continuous Integration）的简称，指开发者每次提交代码后，系统自动完成构建、测试等检查的做法。它的目的是尽早发现问题，减少人工重复操作。本次",
+          "source": "IT之家",
+          "date": "2027-01-01",
+          "dateLabel": "1月1日",
+          "tags": [
+            "model",
+            "business",
+            "policy",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/050/784.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2027/1/f0baae7a-cdde-49ef-b075-9ba28db9528d.png?x-bce-process=image/format,f_auto",
+          "color": "#d97706"
+        },
+        {
+          "id": "b37d7a1841fc",
+          "title": "美国白宫出手，OpenAI、Anthropic 等头部科技公司已聘请独立机构监管 AI",
+          "desc": "IT之家 1 月 1 日消息，据 Semafor 当地时间周四援引美国国家情报总监 Jay Clayton（杰伊 · 克莱顿）的消息报道，OpenAI、Anthropic、Meta 及其他美国主要科技公司已聘请独立机构，对其 AI 安全性进行监测，这是今年早些时候科技公司与白宫签署的非约束性协议的一部分。作为白宫超级智能（Super Intelligence）协议签署方，这些公司还指定了内部审核团",
+          "source": "IT之家",
+          "date": "2027-01-01",
+          "dateLabel": "1月1日",
+          "tags": [
+            "policy"
+          ],
+          "url": "https://www.ithome.com/1/050/780.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2027/1/b667256c-9690-4701-972b-05ab8cad371a.jpg",
+          "color": "#d97706"
+        },
+        {
+          "id": "1ab8b5e6d416",
+          "title": "微软重制版 Bliss 壁纸被吐槽，网友毒舌“好好的草坡变成了绿色牙膏广告拍摄地”",
+          "desc": "IT之家 1 月 1 日消息，科技媒体 Windows Latest 今天（1 月 1 日）发布博文，报道称尽管微软确认新版 Bliss 壁纸全程没有使用 AI，但在社交媒体上用户并不买账，相关讨论的热度至今不减，且负面评论居多。IT之家注：Bliss 是 Windows XP 的默认壁纸，是无数人开机时的共同记忆：蓝天白云下，一座宁静的绿色草坡。微软在最新重制版中保留原图的配色，再融入 Wind",
+          "source": "IT之家",
+          "date": "2027-01-01",
+          "dateLabel": "1月1日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/050/778.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2027/1/62aaac61-0dae-4770-9091-13e570ffd505.jpg",
+          "color": "#d97706"
+        },
+        {
+          "id": "fb13898d2a05",
+          "title": "东风奕派 2026 年交付整车 20.6 万辆，出口累计同比增长 12%",
+          "desc": "IT之家 1 月 1 日消息，东风奕派汽车科技公司（简称“东风奕派”）今日公布最新交付数据：2026 年累计交付整车 206,568 辆，出口累计同比增长 12%。综合IT之家此前报道，东风奕派与火山引擎于 2026 年 12 月签署战略合作协议，双方将围绕智能网联汽车联合研发、AI 技术应用、营销推广、全场景算力及数据支撑五大领域展开合作。东风奕派计划将豆包座舱、星驰辅助驾驶、宁德时代电池聚合于",
+          "source": "IT之家",
+          "date": "2027-01-01",
+          "dateLabel": "1月1日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/050/775.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2027/1/d66e9571-ae85-4b39-9b93-53ebd1715d56.png",
+          "color": "#d97706"
+        },
+        {
+          "id": "7c5ff1f04e07",
+          "title": "AI 基建需求暴涨，韩国 12 月半导体出口首破 700 亿美元同比增 258.5%",
+          "desc": "IT之家 1 月 1 日消息，韩国产业通商部 1 月 1 日发布《2026 年 12 月及年度进出口动向》，2026 年 12 月半导体出口额达 744.5 亿美元（IT之家注：现汇率约合 4,970.51 亿元人民币），同比增长 258.5%，单一品目单月首次突破 700 亿美元（现汇率约合 4,673.41 亿元人民币），并刷新月度历史最高纪录。官方介绍称，12 月半导体出口增长主要受 AI ",
+          "source": "IT之家",
+          "date": "2027-01-01",
+          "dateLabel": "1月1日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/050/773.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/6/6a2a8579-c360-47a1-a704-1aa7c6eff8b4.jpg?x-bce-process=image/watermark,text_QUnnlJ_miJA,type_RlpMYW5UaW5nSGVpU0JHQg==,size_28,color_ffffffdd,skw_1,skc_00000051,g_7,blr_50,bls_50,x_11,y_11",
+          "color": "#d97706"
+        },
+        {
+          "id": "5fa9f1e80c53",
+          "title": "Zen 6 处理器 CES 2027 预期升温，AMD 先行推送 Ryzen 芯片组驱动修复多种 Bug",
+          "desc": "IT之家 1 月 1 日消息，据 Neowin 今日报道，在 CES 2027 即将开幕之际，AMD 已发布新版锐龙芯片组驱动 8.12.22.220，为用户带来多项涉及电源管理、平台安全、远程管理等功能的错误修复。根据 AMD 官方更新日志，新版驱动适用于 64 位 Win10 和 Win11 系统，覆盖 AM4、AM5 平台，以及锐龙 Threadripper 平台。本次更新涉及 I2C 总线",
+          "source": "IT之家",
+          "date": "2027-01-01",
+          "dateLabel": "1月1日",
+          "tags": [
+            "business",
+            "policy"
+          ],
+          "url": "https://www.ithome.com/1/050/771.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2027/1/828da304-8ca3-4a3c-8641-afcb0539a2dd.jpg?x-bce-process=image/format,f_auto",
+          "color": "#d97706"
+        },
+        {
+          "id": "b58550a15dcf",
+          "title": "国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众都是 AI，由爱奇艺打造",
+          "desc": "IT之家 1 月 1 日消息，2026 年 12 月 31 日晚，各大平台的跨年晚会受到广泛关注。据极目新闻今日报道，安徽卫视跨年晚会全程使用 AI。在晚会开始前，就已经注明“本节目由 AI 生成制作，画面为节目艺术呈现”，而这场 AI 跨年晚会实际上也是由爱奇艺制作，名为《纳逗 Pro 2026-2027 爱奇艺跨年晚会》，晚会同步在爱奇艺播出。社交平台上，不少网友发布晚会片段：AI 主持人报幕",
+          "source": "IT之家",
+          "date": "2027-01-01",
+          "dateLabel": "1月1日",
+          "tags": [
+            "model",
+            "business",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/050/766.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2027/1/63e2844c-8196-4944-8c16-10cc2307b2e6.jpg",
+          "color": "#d97706"
+        },
+        {
+          "id": "1c076c2717bc",
+          "title": "微软：2027 年将是 Windows Server 2028 大有看头的一年",
+          "desc": "IT之家 1 月 1 日消息，继 2026 年 11 月公布 Windows Server 2028 预览版后，微软趁着岁末年初再度为新系统预热，宣称 2027 年将是 Windows Server 2028 的“重头年”，AI、安全、存储和虚拟化等方面均有重大升级。当地时间 12 月 31 日，微软在最新博文中介绍了 Windows Server 2028 的多项改进，其中一大变化是默认启用更严",
+          "source": "IT之家",
+          "date": "2027-01-01",
+          "dateLabel": "1月1日",
+          "tags": [
+            "policy"
+          ],
+          "url": "https://www.ithome.com/1/050/765.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2027/1/c6eed88a-e6b2-408c-a6ec-bc15265c9aaf.jpg",
+          "color": "#d97706"
+        }
+      ]
+    },
+    {
       "date": "2026-12-31",
       "dateLabel": "12月31日",
       "id": "d31",
@@ -2696,72 +2822,6 @@
           "color": "#7c3aed"
         }
       ]
-    },
-    {
-      "date": "2026-11-28",
-      "dateLabel": "11月28日",
-      "id": "d28",
-      "items": [
-        {
-          "id": "3b05353d7f6f",
-          "title": "200亿美元…史上最贵AI自媒体",
-          "desc": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
-          "source": "量子位",
-          "date": "2026-11-28",
-          "dateLabel": "11月28日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/11/513577.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "3f4ce0457ddc",
-          "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
-          "desc": "这两天转投Gemini的有福了！",
-          "source": "量子位",
-          "date": "2026-11-28",
-          "dateLabel": "11月28日",
-          "tags": [
-            "model"
-          ],
-          "url": "https://www.qbitai.com/2026/11/513555.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "1c50bd5c7b39",
-          "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-          "desc": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
-          "source": "量子位",
-          "date": "2026-11-28",
-          "dateLabel": "11月28日",
-          "tags": [
-            "model",
-            "research",
-            "business",
-            "cn"
-          ],
-          "url": "https://www.qbitai.com/2026/11/513535.html",
-          "image": "",
-          "color": "#7c3aed"
-        },
-        {
-          "id": "fe9823b01208",
-          "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
-          "desc": "这还只是热身",
-          "source": "量子位",
-          "date": "2026-11-28",
-          "dateLabel": "11月28日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/11/513507.html",
-          "image": "",
-          "color": "#7c3aed"
-        }
-      ]
     }
   ],
   "sourcesData": [
@@ -2787,6 +2847,6 @@
       "region": "cn"
     }
   ],
-  "updateTime": "2026-12-31 16:57",
-  "totalNews": 172
+  "updateTime": "2027-01-01 17:18",
+  "totalNews": 176
 }
