@@ -1,128 +1,239 @@
 {
   "newsData": [
     {
+      "date": "2027-01-02",
+      "dateLabel": "1月2日",
+      "id": "d02",
+      "items": [
+        {
+          "id": "c0273ba799ec",
+          "title": "Grok 5 首批 3D 编程盲测成绩力压Opus 5.6、GPT-6.3 登顶：马斯克宣布扩大 10 倍内测规模，Epic CEO 称其比谷歌 Gemini 4 Neon 更可靠",
+          "desc": "IT之家 1 月 2 日消息，马斯克于当地时间 1 月 1 日宣布，Grok 5 Beta 的测试规模正从 1000 人扩大至 1 万人，团队每天都会多次修复 Bug，本周晚些时候还将为大家带来更好的游戏画面和音效。与此同时，首批开发者及测试用户的体验反馈也陆续出炉。Epic Games 创始人兼 CEO 蒂姆 · 斯威尼（Tim Sweeney）今日在 X 平台上分享了自己的使用感受，马斯克随后",
+          "source": "IT之家",
+          "date": "2027-01-02",
+          "dateLabel": "1月2日",
+          "tags": [
+            "model",
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/050/968.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2027/1/73f57af0-1bba-47a4-bc21-eab0ef39e61e.png",
+          "color": "#d97706"
+        },
+        {
+          "id": "aee24354c293",
+          "title": "美国俄亥俄州立大学大力加码 AI，校长坦言学生是时代的“小白鼠”",
+          "desc": "IT之家 1 月 2 日消息，当地时间 2025 年 12 月 28 日，据《华尔街日报》报道，为了不被时代淘汰，俄亥俄州立大学校长拉维 · 贝拉姆孔达决定加码推广 AI。尽管承认把 AI 引入大学课堂存在诸多隐患，贝拉姆孔达仍认为高校应该主动拥抱 AI。“学生们确实成了小白鼠，可把他们当小白鼠的不是我，而是这个时代。我们不能等上四年，盼着一切尘埃落定后能有什么灵丹妙药。根本就没有这样的灵丹妙药，",
+          "source": "IT之家",
+          "date": "2027-01-02",
+          "dateLabel": "1月2日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/050/962.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2025/5/064cca50-2baa-40ab-bbcb-39b4e830a8a2.jpg?x-bce-process=image/watermark,text_QUnnlJ_miJA,type_RlpMYW5UaW5nSGVpU0JHQg==,size_28,color_ffffffdd,skw_1,skc_00000051,g_7,blr_50,bls_50,x_11,y_11",
+          "color": "#d97706"
+        },
+        {
+          "id": "e5b4146a196f",
+          "title": "OpenAI 被曝单季亏损 135 亿美元，有投资人私下讨论换掉 CEO 奥尔特曼",
+          "desc": "IT之家 1 月 2 日消息，据《金融时报》当地时间 2026 年 12 月 28 日报道，OpenAI 正在冲刺 2027 年上半年的 IPO 计划，但部分投资人已私下讨论更换首席执行官萨姆 · 奥尔特曼（Sam Altman）的可能性，联合创始人兼总裁格雷格 · 布罗克曼（Greg Brockman）被视为最有可能的接班人。一位风险投资人向《金融时报》表示：“萨姆不受信任。如果公司想要重建信任",
+          "source": "IT之家",
+          "date": "2027-01-02",
+          "dateLabel": "1月2日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/050/961.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2027/1/4ff148cb-3746-4334-9cd4-96bb6889f333.png",
+          "color": "#d97706"
+        },
+        {
+          "id": "1542f064813f",
+          "title": "旧手机再就业：数十部谷歌 Pixel 组成机架设备，整合 640GB 内存、80 颗 TPU",
+          "desc": "IT之家 1 月 2 日消息，当地时间 1 日，据外媒 TechRadar 报道，美国手机集群硬件供应商 Cellhasher 近日展示了一台疑似由 80 部回收谷歌 Pixel 手机组装而成的机架式设备。据悉，连里面用哪款手机，都是谷歌亲自指定的。Cellhasher 在 X 平台晒出了一张机架托盘内密密麻麻排满手机主板的照片。整套设备拥有 640 个线程、640GB 内存、10.24TB 存储",
+          "source": "IT之家",
+          "date": "2027-01-02",
+          "dateLabel": "1月2日",
+          "tags": [
+            "business",
+            "policy"
+          ],
+          "url": "https://www.ithome.com/1/050/956.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2027/1/f665e83d-5b34-4aae-aabe-b4b94cece625.png",
+          "color": "#d97706"
+        },
+        {
+          "id": "153bdae87215",
+          "title": "英伟达 RTX 2070 Super 显卡成功开核，CUDA 核心数追平 RTX 2080 Super",
+          "desc": "IT之家 1 月 2 日消息，近期，一款免费工具 nv-uefi-unlocker 横空出世，可以帮助用户解锁 GPU 中被屏蔽的核心。继成功“开核”英伟达 RTX 40 系列和 GTX 1650 显卡之后，有玩家利用该工具再下一城，证明 RTX 2070 Super 仍有不小的性能潜力可挖。2026 年 12 月 31 日，GitHub 用户 jmas1023-boop 宣布成功让一张索泰 RT",
+          "source": "IT之家",
+          "date": "2027-01-02",
+          "dateLabel": "1月2日",
+          "tags": [
+            "business"
+          ],
+          "url": "https://www.ithome.com/1/050/954.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2027/1/e083fe40-cbb6-4892-ba2c-ac5f35cb90dd.jpg",
+          "color": "#d97706"
+        },
+        {
+          "id": "cf6a21932a96",
+          "title": "AI 录音设备厂商 Plaud 确认数据泄露，部分用户转写与摘要被访问",
+          "desc": "IT之家 1 月 2 日消息，AI 录音设备厂商 Plaud 于 2026 年 12 月 31 日在该公司的安全公告页上确认，部分用户的录音、转写文字和 AI 摘要被未授权方访问，受影响人数尚未公布。据官方公告，Plaud 于 2026 年 12 月 15 日发现其 AWS 云存储的“有限部分”存在疑似未授权活动；随后，公司启动调查、切断访问、通报执法部门，并聘请独立网络安全团队介入。2026 年",
+          "source": "IT之家",
+          "date": "2027-01-02",
+          "dateLabel": "1月2日",
+          "tags": [
+            "policy"
+          ],
+          "url": "https://www.ithome.com/1/050/952.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/3776da19-b7f8-4b39-856c-eeaf3740d813.jpg",
+          "color": "#d97706"
+        },
+        {
+          "id": "b9c1a27090ca",
+          "title": "直面 AI 网络攻防战：FydeOS 将浏览器与系统更新解耦，用户可快速部署安全补丁",
+          "desc": "IT之家 1 月 2 日消息，FydeOS 于 2026 年（去年）12 月 28 日在官网发文，宣布在 v23.2 版本中重点调整了浏览器与操作系统之间的架构关系，实现浏览器和 fyDroid Android 子系统独立于操作系统升级。用户无需等待新版本操作系统发布，即可单独获取浏览器功能更新。在 AI 技术快速发展当下，如今大量黑客利用恶意网页脚本试图入侵用户端，传统浏览器随系统大版本更新已难",
+          "source": "IT之家",
+          "date": "2027-01-02",
+          "dateLabel": "1月2日",
+          "tags": [
+            "research",
+            "business",
+            "policy"
+          ],
+          "url": "https://www.ithome.com/1/050/949.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2027/1/0078fb13-0223-4256-8ee9-c0fd3f2fa151.jpg",
+          "color": "#d97706"
+        },
+        {
+          "id": "f1a2e36e584e",
+          "title": "马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人",
+          "desc": "IT之家 1 月 2 日消息，特斯拉 CEO 埃隆 · 马斯克与图灵奖得主杨立昆，常常会打起“嘴仗”。不过，时间来到美国当地时间 1 日（北京时间 1 月 2 日凌晨），两人在 X 平台讨论人形机器人 Optimus 的技术架构时达成共识：没有任何 AI 大模型能实时控制机器人。马斯克写道：“没有哪个大模型能把运行功耗和延迟压得足够低，低到可以实时控制机器人。”随后，他又介绍了一套与大模型截然不同",
+          "source": "IT之家",
+          "date": "2027-01-02",
+          "dateLabel": "1月2日",
+          "tags": [
+            "model",
+            "research",
+            "cn"
+          ],
+          "url": "https://www.ithome.com/1/050/945.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2027/1/1d7cf6af-8974-4279-b7e9-b4534bb7f6db.png",
+          "color": "#d97706"
+        }
+      ]
+    },
+    {
       "date": "2027-01-01",
       "dateLabel": "1月1日",
       "id": "d01",
       "items": [
         {
-          "id": "d5b3e215ae11",
-          "title": "大水冲了龙王庙：安全厂商内部 AI 攻防演练失控，真把自家开源代码库给“黑”了",
-          "desc": "IT之家 1 月 1 日消息，安全公司 StepSecurity 今天（1 月 1 日）发布博文，披露开源安全工具厂商 ProjectDiscovery 的多个 GitHub 仓库出现 CI 密钥泄露事件。IT之家注：CI 是“持续集成”（Continuous Integration）的简称，指开发者每次提交代码后，系统自动完成构建、测试等检查的做法。它的目的是尽早发现问题，减少人工重复操作。本次",
-          "source": "IT之家",
+          "id": "1c5ea9d22177",
+          "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+          "desc": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
+          "source": "量子位",
           "date": "2027-01-01",
           "dateLabel": "1月1日",
           "tags": [
             "model",
-            "business",
-            "policy",
-            "cn"
-          ],
-          "url": "https://www.ithome.com/1/050/784.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2027/1/f0baae7a-cdde-49ef-b075-9ba28db9528d.png?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
-        },
-        {
-          "id": "b37d7a1841fc",
-          "title": "美国白宫出手，OpenAI、Anthropic 等头部科技公司已聘请独立机构监管 AI",
-          "desc": "IT之家 1 月 1 日消息，据 Semafor 当地时间周四援引美国国家情报总监 Jay Clayton（杰伊 · 克莱顿）的消息报道，OpenAI、Anthropic、Meta 及其他美国主要科技公司已聘请独立机构，对其 AI 安全性进行监测，这是今年早些时候科技公司与白宫签署的非约束性协议的一部分。作为白宫超级智能（Super Intelligence）协议签署方，这些公司还指定了内部审核团",
-          "source": "IT之家",
-          "date": "2027-01-01",
-          "dateLabel": "1月1日",
-          "tags": [
-            "policy"
-          ],
-          "url": "https://www.ithome.com/1/050/780.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2027/1/b667256c-9690-4701-972b-05ab8cad371a.jpg",
-          "color": "#d97706"
-        },
-        {
-          "id": "1ab8b5e6d416",
-          "title": "微软重制版 Bliss 壁纸被吐槽，网友毒舌“好好的草坡变成了绿色牙膏广告拍摄地”",
-          "desc": "IT之家 1 月 1 日消息，科技媒体 Windows Latest 今天（1 月 1 日）发布博文，报道称尽管微软确认新版 Bliss 壁纸全程没有使用 AI，但在社交媒体上用户并不买账，相关讨论的热度至今不减，且负面评论居多。IT之家注：Bliss 是 Windows XP 的默认壁纸，是无数人开机时的共同记忆：蓝天白云下，一座宁静的绿色草坡。微软在最新重制版中保留原图的配色，再融入 Wind",
-          "source": "IT之家",
-          "date": "2027-01-01",
-          "dateLabel": "1月1日",
-          "tags": [
             "business"
           ],
-          "url": "https://www.ithome.com/1/050/778.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2027/1/62aaac61-0dae-4770-9091-13e570ffd505.jpg",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2027/01/520632.html",
+          "image": "",
+          "color": "#7c3aed"
         },
         {
-          "id": "fb13898d2a05",
-          "title": "东风奕派 2026 年交付整车 20.6 万辆，出口累计同比增长 12%",
-          "desc": "IT之家 1 月 1 日消息，东风奕派汽车科技公司（简称“东风奕派”）今日公布最新交付数据：2026 年累计交付整车 206,568 辆，出口累计同比增长 12%。综合IT之家此前报道，东风奕派与火山引擎于 2026 年 12 月签署战略合作协议，双方将围绕智能网联汽车联合研发、AI 技术应用、营销推广、全场景算力及数据支撑五大领域展开合作。东风奕派计划将豆包座舱、星驰辅助驾驶、宁德时代电池聚合于",
-          "source": "IT之家",
+          "id": "60b429c16692",
+          "title": "把AI训疯的研究，顶会ICLR给全满分",
+          "desc": "岁月静好的数据也能训出“降临派”AI。",
+          "source": "量子位",
           "date": "2027-01-01",
           "dateLabel": "1月1日",
           "tags": [
-            "business"
+            "research"
           ],
-          "url": "https://www.ithome.com/1/050/775.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2027/1/d66e9571-ae85-4b39-9b93-53ebd1715d56.png",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2027/01/520618.html",
+          "image": "",
+          "color": "#7c3aed"
         },
         {
-          "id": "7c5ff1f04e07",
-          "title": "AI 基建需求暴涨，韩国 12 月半导体出口首破 700 亿美元同比增 258.5%",
-          "desc": "IT之家 1 月 1 日消息，韩国产业通商部 1 月 1 日发布《2026 年 12 月及年度进出口动向》，2026 年 12 月半导体出口额达 744.5 亿美元（IT之家注：现汇率约合 4,970.51 亿元人民币），同比增长 258.5%，单一品目单月首次突破 700 亿美元（现汇率约合 4,673.41 亿元人民币），并刷新月度历史最高纪录。官方介绍称，12 月半导体出口增长主要受 AI ",
-          "source": "IT之家",
+          "id": "b8c3b8151f92",
+          "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+          "desc": "16张卡单月抠出10万利润",
+          "source": "量子位",
           "date": "2027-01-01",
           "dateLabel": "1月1日",
           "tags": [
+            "research",
             "business",
             "cn"
           ],
-          "url": "https://www.ithome.com/1/050/773.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/6/6a2a8579-c360-47a1-a704-1aa7c6eff8b4.jpg?x-bce-process=image/watermark,text_QUnnlJ_miJA,type_RlpMYW5UaW5nSGVpU0JHQg==,size_28,color_ffffffdd,skw_1,skc_00000051,g_7,blr_50,bls_50,x_11,y_11",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2027/01/520603.html",
+          "image": "",
+          "color": "#7c3aed"
         },
         {
-          "id": "5fa9f1e80c53",
-          "title": "Zen 6 处理器 CES 2027 预期升温，AMD 先行推送 Ryzen 芯片组驱动修复多种 Bug",
-          "desc": "IT之家 1 月 1 日消息，据 Neowin 今日报道，在 CES 2027 即将开幕之际，AMD 已发布新版锐龙芯片组驱动 8.12.22.220，为用户带来多项涉及电源管理、平台安全、远程管理等功能的错误修复。根据 AMD 官方更新日志，新版驱动适用于 64 位 Win10 和 Win11 系统，覆盖 AM4、AM5 平台，以及锐龙 Threadripper 平台。本次更新涉及 I2C 总线",
-          "source": "IT之家",
-          "date": "2027-01-01",
-          "dateLabel": "1月1日",
-          "tags": [
-            "business",
-            "policy"
-          ],
-          "url": "https://www.ithome.com/1/050/771.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2027/1/828da304-8ca3-4a3c-8641-afcb0539a2dd.jpg?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
-        },
-        {
-          "id": "b58550a15dcf",
-          "title": "国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众都是 AI，由爱奇艺打造",
-          "desc": "IT之家 1 月 1 日消息，2026 年 12 月 31 日晚，各大平台的跨年晚会受到广泛关注。据极目新闻今日报道，安徽卫视跨年晚会全程使用 AI。在晚会开始前，就已经注明“本节目由 AI 生成制作，画面为节目艺术呈现”，而这场 AI 跨年晚会实际上也是由爱奇艺制作，名为《纳逗 Pro 2026-2027 爱奇艺跨年晚会》，晚会同步在爱奇艺播出。社交平台上，不少网友发布晚会片段：AI 主持人报幕",
-          "source": "IT之家",
+          "id": "edc7a69d0042",
+          "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+          "desc": "刚道歉又翻车了……",
+          "source": "量子位",
           "date": "2027-01-01",
           "dateLabel": "1月1日",
           "tags": [
             "model",
-            "business",
-            "cn"
+            "policy"
           ],
-          "url": "https://www.ithome.com/1/050/766.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2027/1/63e2844c-8196-4944-8c16-10cc2307b2e6.jpg",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2027/01/520542.html",
+          "image": "",
+          "color": "#7c3aed"
         },
         {
-          "id": "1c076c2717bc",
-          "title": "微软：2027 年将是 Windows Server 2028 大有看头的一年",
-          "desc": "IT之家 1 月 1 日消息，继 2026 年 11 月公布 Windows Server 2028 预览版后，微软趁着岁末年初再度为新系统预热，宣称 2027 年将是 Windows Server 2028 的“重头年”，AI、安全、存储和虚拟化等方面均有重大升级。当地时间 12 月 31 日，微软在最新博文中介绍了 Windows Server 2028 的多项改进，其中一大变化是默认启用更严",
-          "source": "IT之家",
+          "id": "1dcd5eec218d",
+          "title": "OpenAI也在偷偷回传用户隐私数据……",
+          "desc": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。",
+          "source": "量子位",
           "date": "2027-01-01",
           "dateLabel": "1月1日",
           "tags": [
+            "model",
             "policy"
           ],
-          "url": "https://www.ithome.com/1/050/765.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2027/1/c6eed88a-e6b2-408c-a6ec-bc15265c9aaf.jpg",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2027/01/520518.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "678c0e141578",
+          "title": "中科院「返老还童」新研究：少吃三成，多个器官衰老指标改善",
+          "desc": "每天摄入的热量少了，身体里的什么变了？",
+          "source": "量子位",
+          "date": "2027-01-01",
+          "dateLabel": "1月1日",
+          "tags": [
+            "research",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2027/01/520502.html",
+          "image": "",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "e6d222bd734f",
+          "title": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
+          "desc": "Siri这下怕是真要提前退休了。",
+          "source": "量子位",
+          "date": "2027-01-01",
+          "dateLabel": "1月1日",
+          "tags": [
+            "business",
+            "cn"
+          ],
+          "url": "https://www.qbitai.com/2027/01/520456.html",
+          "image": "",
+          "color": "#7c3aed"
         }
       ]
     },
@@ -132,118 +243,48 @@
       "id": "d31",
       "items": [
         {
-          "id": "272068a0e1c4",
-          "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
-          "desc": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+          "id": "17900a2458b5",
+          "title": "这年头具身大模型的就业面，属实有点广了啊…",
+          "desc": "模型能力用于新的行业作业任务",
           "source": "量子位",
           "date": "2026-12-31",
           "dateLabel": "12月31日",
           "tags": [
-            "model"
+            "model",
+            "policy"
           ],
-          "url": "https://www.qbitai.com/2026/12/520277.html",
+          "url": "https://www.qbitai.com/2026/12/520408.html",
           "image": "",
           "color": "#7c3aed"
         },
         {
-          "id": "676af111cd81",
-          "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
-          "desc": "让前沿模型真正服务于生产",
+          "id": "81476d14755f",
+          "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+          "desc": "「我们真是一群弱智。」",
           "source": "量子位",
           "date": "2026-12-31",
           "dateLabel": "12月31日",
           "tags": [
             "business"
           ],
-          "url": "https://www.qbitai.com/2026/12/520260.html",
+          "url": "https://www.qbitai.com/2026/12/520409.html",
           "image": "",
           "color": "#7c3aed"
         },
         {
-          "id": "de3e69bfefe2",
-          "title": "“我爸刷 AI 短剧刷魔怔了”：父亲把亲女儿当“心机女”、把女婿当“抢房贼”",
-          "desc": "IT之家 12 月 31 日消息，广州日报本月报道，AI 短剧正越来越多地占据部分老年人的日常生活。有人每天观看四五个小时，有人刷到凌晨一两点。还有人把剧中的婆媳矛盾、家产争夺和“逆袭”情节带入现实，与家人产生隔阂。案例一：68 岁阿姨每天花四五个小时刷短剧68 岁的徐姨几年前从北方来到南方，帮忙照看孙辈。随着孙辈长大，电视被占用，她转向手机，看短剧的时间从每天一两个小时增至四五个小时。她曾向儿子",
-          "source": "IT之家",
-          "date": "2026-12-31",
-          "dateLabel": "12月31日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/050/412.htm",
-          "image": "",
-          "color": "#d97706"
-        },
-        {
-          "id": "62bb2ddf7311",
-          "title": "《金融时报》：2027 年将成 AI 硬件之年，苹果、OpenAI 等竞逐智能手机替代赛道",
-          "desc": "IT之家 12 月 31 日消息，英国《金融时报》今日发文称，2027 年全球市场将迎来一大批搭载 AI 技术的新设备，各大厂商希望借此让虚拟助手走出智能手机，融入人们日常生活的更多场景。AI 硬件有望成为明年 1 月在美国拉斯维加斯举行的 CES 国际消费电子展的一大看点。备受期待的苹果智能眼镜和 OpenAI 首款消费电子设备预计也将在明年陆续亮相。过去 20 年里，智能手机不断整合相机、音乐",
-          "source": "IT之家",
+          "id": "aacd35a59533",
+          "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+          "desc": "唐诗、宋词、元曲、明清小说、AI短剧。",
+          "source": "量子位",
           "date": "2026-12-31",
           "dateLabel": "12月31日",
           "tags": [
             "business",
-            "policy"
-          ],
-          "url": "https://www.ithome.com/1/050/405.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/78bd3f42-323a-4119-931b-7a48bdec00b8.jpg?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
-        },
-        {
-          "id": "2a0fd50a2c0b",
-          "title": "Anthropic CEO 阿莫迪：2027 年将把安全放在首位，哪怕牺牲 AI 模型研发速度",
-          "desc": "IT之家 12 月 31 日消息，Anthropic 联合创始人兼 CEO 达里奥・阿莫迪（Dario Amodei）于美国东部时间 12 月 30 日 18:32（北京时间 12 月 31 日 7:32）在 X 平台发文，宣布将安全列为公司新一年的首要任务，即使这意味着放缓 AI 模型的研发进度。阿莫迪透露，过去几个月里，Anthropic 已将部分最优秀的模型能力研发人员调往安全部门，并已取得",
-          "source": "IT之家",
-          "date": "2026-12-31",
-          "dateLabel": "12月31日",
-          "tags": [
-            "policy",
             "cn"
           ],
-          "url": "https://www.ithome.com/1/050/401.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/11/8754f368-56d1-4d78-bacc-9f610878f30d.jpg?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
-        },
-        {
-          "id": "488a2e9ed929",
-          "title": "Claude 偷偷采集“电脑指纹”，Anthropic 遭用户起诉",
-          "desc": "IT之家 12 月 31 日消息，据 MLQ.ai 报道，两名 Claude 订阅用户于当地时间 2026 年 12 月 30 日向美国加州北区联邦地区法院旧金山分院提起拟议集体诉讼，起诉 Anthropic。案号为 3:26-cv-17205，案件由原告律所 Hall Attorneys 等提交，核心争议直指 Anthropic 于 12 月在 Claude 桌面端暗中运行的隐藏设备检测程序“U",
-          "source": "IT之家",
-          "date": "2026-12-31",
-          "dateLabel": "12月31日",
-          "tags": [
-            "model"
-          ],
-          "url": "https://www.ithome.com/1/050/394.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/10/a5398a76-6db8-4cbf-813a-dfec19636dab.jpg?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
-        },
-        {
-          "id": "14ac998bacf3",
-          "title": "七彩虹将推《凡人修仙传》动画联名 iGame AMD 主板",
-          "desc": "IT之家 12 月 31 日消息，七彩虹 (Colorful) 今日预热了 iGame × 《凡人修仙传》动画联名产品系列中的主板产品。从右上角的图标可以确认，这款主板基于 AMD 芯片组。如果仔细观察预热媒体资源中的这款主板，可以发现其右上角散热装甲处印有《凡人修仙传》主题图案，同时其外形规格至少达到 Micro-ATX 水平。结合主板电池位置、左下角电容排布，内存插槽反光、右下侧单一 SATA",
-          "source": "IT之家",
-          "date": "2026-12-31",
-          "dateLabel": "12月31日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/050/392.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/f24779e1-196a-4e2b-a087-9ce3fa869724.png",
-          "color": "#d97706"
-        },
-        {
-          "id": "ea1303d5dd3a",
-          "title": "从发现金到雇居民当说客，美国数据中心开发商想方设法化解建设阻力",
-          "desc": "IT之家 12 月 31 日消息，据英国《金融时报》当地时间今日报道，随着美国各地反对 AI 基础设施建设的声浪日益高涨，数据中心开发商正投入数百万美元改善与当地社区的关系，甚至直接向居民发放现金，以争取他们对项目建设的支持。黑石集团旗下数据中心开发商 QTS 联席首席执行官塔格・格里森（Tag Greason）发现，就连自己 87 岁的母亲都开始过问公司项目的用水问题，这让他意识到，公众对数据中",
-          "source": "IT之家",
-          "date": "2026-12-31",
-          "dateLabel": "12月31日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.ithome.com/1/050/391.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/4/f0ab67e6-9e71-4d95-ac65-31fa692dae0a.png?x-bce-process=image/format,f_auto",
-          "color": "#d97706"
+          "url": "https://www.qbitai.com/2026/12/520392.html",
+          "image": "",
+          "color": "#7c3aed"
         }
       ]
     },
@@ -2801,27 +2842,6 @@
           "color": "#7c3aed"
         }
       ]
-    },
-    {
-      "date": "2026-11-29",
-      "dateLabel": "11月29日",
-      "id": "d29",
-      "items": [
-        {
-          "id": "ff1f137cfbeb",
-          "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
-          "desc": "辍学并加入AI实验室",
-          "source": "量子位",
-          "date": "2026-11-29",
-          "dateLabel": "11月29日",
-          "tags": [
-            "business"
-          ],
-          "url": "https://www.qbitai.com/2026/11/513767.html",
-          "image": "",
-          "color": "#7c3aed"
-        }
-      ]
     }
   ],
   "sourcesData": [
@@ -2847,6 +2867,6 @@
       "region": "cn"
     }
   ],
-  "updateTime": "2027-01-01 17:18",
-  "totalNews": 176
+  "updateTime": "2027-01-02 16:47",
+  "totalNews": 177
 }
